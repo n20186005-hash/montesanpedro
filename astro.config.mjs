@@ -10,6 +10,6 @@ const site = configuredSite.trim() || undefined;
 export default defineConfig({
   site,
   output: 'static',
-  integrations: site ? [sitemap()] : [],
+  integrations: site ? [sitemap({filter:(url)=>!url.endsWith('/404/')&&!url.endsWith('/404')})] : [],
   vite: { plugins: [tailwindcss()] }
 });

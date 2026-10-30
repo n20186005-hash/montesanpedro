@@ -1,57 +1,9 @@
-import {
-  ATTRACTION_FULL_NAME,
-  CITY_NAME,
-  STATE_PROVINCE,
-  COUNTRY_NAME,
-  COUNTRY_CODE_2LETTER,
-  POSTAL_CODE,
-  STREET_ADDRESS,
-  PLUS_CODE,
-  LATITUDE,
-  LONGITUDE,
-  MAPS_SHARE_URL,
-  GOVT_TOURISM_URL
-} from '../data/site';
+import {ATTRACTION_FULL_NAME,CITY_NAME,STATE_PROVINCE,COUNTRY_CODE_2LETTER,GOVT_TOURISM_URL} from '../data/site';
 import type { Content } from '../i18n';
 
 /** JSON-LD TouristAttraction + Park. A mesma entidade (#attraction) en todos os idiomas. */
 export function attractionSchema(canonical: string, ogImage: string) {
-  return {
-    '@context': 'https://schema.org',
-    '@type': ['TouristAttraction', 'Park'],
-    '@id': `${canonical}#attraction`,
-    name: ATTRACTION_FULL_NAME,
-    alternateName: [
-      `${CITY_NAME} ${ATTRACTION_FULL_NAME}`,
-      'Monte San Pedro',
-      `Parque do ${ATTRACTION_FULL_NAME}`,
-      `${ATTRACTION_FULL_NAME} (${CITY_NAME})`
-    ],
-    description: `Visitor guide to ${ATTRACTION_FULL_NAME} in ${CITY_NAME}, ${STATE_PROVINCE}, ${COUNTRY_NAME}: Atlantic viewpoints, the Cúpula Atlántica, Vickers guns, history, access and reviews.`,
-    url: canonical,
-    image: [ogImage],
-    isAccessibleForFree: true,
-    publicAccess: true,
-    address: {
-      '@type': 'PostalAddress',
-      streetAddress: STREET_ADDRESS,
-      addressLocality: CITY_NAME,
-      addressRegion: STATE_PROVINCE,
-      postalCode: POSTAL_CODE,
-      addressCountry: COUNTRY_CODE_2LETTER
-    },
-    geo: { '@type': 'GeoCoordinates', latitude: LATITUDE, longitude: LONGITUDE },
-    hasMap: MAPS_SHARE_URL,
-    sameAs: [MAPS_SHARE_URL, GOVT_TOURISM_URL],
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
-        opens: '00:00',
-        closes: '23:59'
-      }
-    ]
-  };
+ return {'@context':'https://schema.org','@type':'WebPage','@id':canonical+'#webpage',url:canonical,name:ATTRACTION_FULL_NAME,image:ogImage,about:{'@type':'Park','@id':'https://montesanpedro.com/#park',name:ATTRACTION_FULL_NAME,address:{'@type':'PostalAddress',addressLocality:CITY_NAME,addressRegion:STATE_PROVINCE,addressCountry:COUNTRY_CODE_2LETTER}},citation:GOVT_TOURISM_URL};
 }
 
 /** JSON-LD FAQPage a partir das FAQ do idioma activo. */

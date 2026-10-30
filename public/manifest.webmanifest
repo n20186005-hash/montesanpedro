@@ -8,11 +8,19 @@
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "display_override": ["standalone", "minimal-ui", "browser"],
+  "display_override": [
+    "standalone",
+    "minimal-ui",
+    "browser"
+  ],
   "orientation": "any",
   "background_color": "#071f28",
   "theme_color": "#071f28",
-  "categories": ["travel", "navigation", "lifestyle"],
+  "categories": [
+    "travel",
+    "navigation",
+    "lifestyle"
+  ],
   "icons": [
     {
       "src": "/icon-192.png",
@@ -49,7 +57,7 @@
     {
       "name": "Opinións de Google Maps",
       "short_name": "Opinións",
-      "description": "Valoracións de usuarios sincronizadas desde Google Maps",
+      "description": "Instantánea manual datada de Google Maps",
       "url": "/#opinions"
     }
   ]

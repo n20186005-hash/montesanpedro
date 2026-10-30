@@ -1,26 +1,29 @@
 ---
-import {
-  ATTRACTION_FULL_NAME, CITY_NAME, STATE_PROVINCE, COUNTRY_NAME,
-  POSTAL_CODE, STREET_ADDRESS, PLUS_CODE, LATITUDE, LONGITUDE,
-  MAPS_SHARE_URL, MAPS_EMBED_SRC, GOVT_TOURISM_URL, GALICIA_TOURISM_URL,
-  TRANVIAS_URL, sources, RATING_VALUE_LABEL, RATING_COUNT_LABEL,
-  RATING_SOURCE_NOTE, REVIEWS_SOURCE_NOTE, SITE_NAME
-} from '../data/site';
+import {ATTRACTION_FULL_NAME,CITY_NAME,STATE_PROVINCE,COUNTRY_NAME,POSTAL_CODE,STREET_ADDRESS,MAPS_SHARE_URL,GOVT_TOURISM_URL,GALICIA_TOURISM_URL,TRANVIAS_URL} from '../data/site';
 import { locales, pagePath, type Locale } from '../i18n';
 import type { Content } from '../i18n';
 
 interface Props { locale: Locale; content: Content; }
 const { locale, content } = Astro.props;
 
+const ui = {
+ gl: {menu:'Menú',nav:'Navegación principal',home:'Volver ao inicio',gun:'Canóns Vickers no parque, fotografía de 2015',dome:'Exterior da Cúpula Atlántica, fotografía de 2015',changed:'Fotografía histórica; redimensionada e recomprimida, recorte visual segundo o dispositivo.',source:'Fonte',park:'Parque e antiga batería costeira',maps:'Abrir Google Maps',reviews:'opinións',licence:'Licenza',privacy:'Documentación de privacidade e medición'},
+ es: {menu:'Menú',nav:'Navegación principal',home:'Volver al inicio',gun:'Cañones Vickers en el parque, fotografía de 2015',dome:'Exterior de la Cúpula Atlántica, fotografía de 2015',changed:'Fotografía histórica; redimensionada y recomprimida, recorte visual según el dispositivo.',source:'Fuente',park:'Parque y antigua batería costera',maps:'Abrir Google Maps',reviews:'reseñas',licence:'Licencia',privacy:'Documentación de privacidad y medición'},
+ en: {menu:'Menu',nav:'Main navigation',home:'Back to top',gun:'Vickers guns in the park, 2015 photograph',dome:'Cúpula Atlántica exterior, 2015 photograph',changed:'Historical photograph; resized and recompressed, display crop varies with device.',source:'Source',park:'Park and former coastal battery',maps:'Open Google Maps',reviews:'reviews',licence:'Licence',privacy:'Privacy and measurement documentation'}
+}[locale];
+const gunSource='https://commons.wikimedia.org/wiki/File:Los_ca%C3%B1ones_del_Monte_San_Pedro_(19748169143).jpg';
+const domeSource='https://commons.wikimedia.org/wiki/File:C%C3%BApula_Atl%C3%A1ntica,_Parque_de_San_Pedro,_La_Coru%C3%B1a,_Espa%C3%B1a,_2015-09-25,_DD_131.JPG';
+const reviewCount=locale==='en'?'12,458':'12.458';
+const ratingLabel=locale==='en'?'4.7':'4,7';
 const langSwitcher = locales.filter((l) => l !== locale);
 const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
 ---
 <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#071f28]/90 text-white backdrop-blur-xl">
   <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-3 lg:px-8">
-    <a href="#inicio" class="flex items-center gap-3" aria-label="Volver ao inicio">
+    <a href="#inicio" class="flex items-center gap-3" aria-label={ui.home}>
       <img src="/logo.svg" alt={ATTRACTION_FULL_NAME} width="200" height="50" class="h-10 w-auto" />
     </a>
-    <nav class="hidden gap-5 text-sm font-semibold md:flex" aria-label="Navegación principal">
+    <nav class="hidden gap-5 text-sm font-semibold xl:flex" aria-label={ui.nav}>
       <a href="#historia" class="hover:text-[#d4c6a8]">{content.nav.historia}</a>
       <a href="#visita" class="hover:text-[#d4c6a8]">{content.nav.visita}</a>
       <a href="#chegar" class="hover:text-[#d4c6a8]">{content.nav.chegar}</a>
@@ -34,11 +37,12 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
       ))}
     </div>
   </div>
+  <details class="mobile-menu xl:hidden"><summary>{ui.menu}</summary><nav aria-label={ui.nav}>{Object.entries(content.nav).map(([k,v])=><a href={'#'+({historia:'historia',visita:'visita',chegar:'chegar',arredores:'arredores',opinions:'reviews',faq:'faq'}[k])}>{v}</a>)}</nav></details>
 </header>
 
 <main id="inicio">
   <section class="relative min-h-[92vh] overflow-hidden bg-[#071f28] text-white">
-    <img src="/images/canons-vickers.jpg" alt={`${ATTRACTION_FULL_NAME} - Canóns Vickers sobre o Atlántico na Coruña, España`} class="absolute inset-0 h-full w-full object-cover" loading="eager" decoding="async" />
+    <img src="/images/canons-vickers.jpg" alt={ui.gun} class="absolute inset-0 h-full w-full object-cover" width="1600" height="1067" fetchpriority="high" loading="eager" decoding="async" />
     <div class="absolute inset-0 bg-[linear-gradient(90deg,rgba(7,31,40,.96)_0%,rgba(7,31,40,.78)_42%,rgba(7,31,40,.35)_72%,rgba(7,31,40,.6)_100%)]"></div>
     <div class="grain absolute inset-0 opacity-30"></div>
     <div class="relative mx-auto flex min-h-[92vh] max-w-7xl items-end px-5 pb-16 pt-36 lg:px-8 lg:pb-24">
@@ -66,17 +70,17 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
     </div>
   </section>
 
+  <p class="bg-[#071f28] px-5 py-3 text-xs leading-5 text-white/85">Contando Estrelas · 2015-08-02 · <a class="underline" href={gunSource}>{ui.source}</a> · <a class="underline" href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. {ui.changed}</p>
   <section class="bg-[#0b3542] text-white">
     <div class="mx-auto grid max-w-7xl grid-cols-1 gap-px bg-white/10 sm:grid-cols-2 md:grid-cols-4">
       <div class="bg-[#0b3542] p-6">
         <div class="kicker text-white/50">{content.stats.ratingLabel}</div>
-        <div class="mt-2 text-3xl font-bold">{RATING_VALUE_LABEL} / 5</div>
-        <p class="mt-1 text-sm text-white/60">{content.stats.ratingSub}</p>
-        <p class="mt-3 text-xs leading-5 text-white/55">{RATING_SOURCE_NOTE} · <a href={MAPS_SHARE_URL} target="_blank" rel="noopener noreferrer" class="underline decoration-white/30 underline-offset-2 hover:text-white">Ver todas as opinións en Google Maps ↗</a></p>
+        <div class="mt-2 text-3xl font-bold">{ratingLabel} / 5</div>
+        <p class="mt-3 text-xs leading-5 text-white/55">{content.opinions.ctaNote} · <a href={MAPS_SHARE_URL} target="_blank" rel="noopener noreferrer" class="underline decoration-white/30 underline-offset-2 hover:text-white">{content.opinions.ctaText} ↗</a></p>
       </div>
-      <div class="bg-[#0b3542] p-6"><div class="kicker text-white/50">{content.stats.bestLabel}</div><div class="mt-2 text-3xl font-bold">360°</div><p class="mt-1 text-sm text-white/60">{content.stats.bestSub}</p></div>
+      <div class="bg-[#0b3542] p-6"><div class="kicker text-white/50">{content.stats.bestLabel}</div><div class="mt-2 text-3xl font-bold">↗</div><p class="mt-1 text-sm text-white/60">{content.stats.bestSub}</p></div>
       <div class="bg-[#0b3542] p-6"><div class="kicker text-white/50">{content.stats.entryLabel}</div><div class="mt-2 text-3xl font-bold">{content.stats.entrySub}</div><p class="mt-1 text-sm text-white/60">{content.stats.entryNote}</p></div>
-      <div class="bg-[#0b3542] p-6"><div class="kicker text-white/50">{content.stats.timeLabel}</div><div class="mt-2 text-3xl font-bold">1–2 h</div><p class="mt-1 text-sm text-white/60">{content.stats.timeSub}</p></div>
+      <div class="bg-[#0b3542] p-6"><div class="kicker text-white/50">{content.stats.timeLabel}</div><div class="mt-2 text-3xl font-bold">{content.stats.timeSub}</div></div>
     </div>
   </section>
 
@@ -92,13 +96,12 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
       <div class="card rounded-[2rem] p-7">
         <p class="kicker text-[#0b3542]">{content.sobre.kicker}</p>
         <dl class="mt-5 space-y-4 text-sm">
-          <div><dt class="font-bold text-[#071f28]">{content.sobre.ficha.official}</dt><dd class="mt-1 leading-6 text-[#4b6268]">{ATTRACTION_FULL_NAME} (parque e antiga batería costeira)</dd></div>
+          <div><dt class="font-bold text-[#071f28]">{content.sobre.ficha.official}</dt><dd class="mt-1 leading-6 text-[#4b6268]">{ATTRACTION_FULL_NAME} · {ui.park}</dd></div>
           <div><dt class="font-bold text-[#071f28]">{content.sobre.ficha.address}</dt><dd class="mt-1 leading-6 text-[#4b6268]">{STREET_ADDRESS}, {POSTAL_CODE} {CITY_NAME}, {STATE_PROVINCE}, {COUNTRY_NAME}</dd></div>
-          <div><dt class="font-bold text-[#071f28]">{content.sobre.ficha.coords}</dt><dd class="mt-1 leading-6 text-[#4b6268]">{LATITUDE}, {LONGITUDE} · plus code {PLUS_CODE}</dd></div>
-          <div><dt class="font-bold text-[#071f28]">{content.sobre.ficha.rating}</dt><dd class="mt-1 leading-6 text-[#4b6268]">{RATING_VALUE_LABEL} / 5 · {RATING_COUNT_LABEL} opinións</dd></div>
+          <div><dt class="font-bold text-[#071f28]">{content.sobre.ficha.rating}</dt><dd class="mt-1 leading-6 text-[#4b6268]">{ratingLabel} / 5 · {reviewCount} {ui.reviews}</dd></div>
           <div><dt class="font-bold text-[#071f28]">{content.sobre.ficha.entry}</dt><dd class="mt-1 leading-6 text-[#4b6268]">{content.stats.entrySub}</dd></div>
         </dl>
-        <p class="mt-5 border-t border-[#0b3542]/10 pt-4 text-xs leading-5 text-[#61757a]">{RATING_SOURCE_NOTE} · <a href={MAPS_SHARE_URL} target="_blank" rel="noopener noreferrer" class="underline decoration-[#61757a]/40 underline-offset-2">Ver todas as opinións en Google Maps ↗</a></p>
+        <p class="mt-5 border-t border-[#0b3542]/10 pt-4 text-xs leading-5 text-[#61757a]">{content.opinions.ctaNote} · <a href={MAPS_SHARE_URL} target="_blank" rel="noopener noreferrer" class="underline decoration-[#61757a]/40 underline-offset-2">{content.opinions.ctaText} ↗</a></p>
       </div>
     </div>
   </section>
@@ -111,11 +114,10 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
         {content.historia.paragraphs.map((p) => (
           <p class="mt-7 text-lg leading-8 text-[#344d54]">{p}</p>
         ))}
-        <div class="mt-8 border-l-4 border-[#9b5a39] pl-6 text-[#344d54]"><strong class="text-[#071f28]">{content.historia.highlight}</strong> {content.historia.highlightText}</div>
       </div>
       <figure class="overflow-hidden rounded-[2rem] bg-[#071f28] shadow-2xl">
-        <img src="/images/canons-vickers.jpg" alt={`Canóns Vickers do ${ATTRACTION_FULL_NAME} en ${CITY_NAME}, ${COUNTRY_NAME}`} class="aspect-[4/3] h-full w-full object-cover" loading="lazy" />
-        <figcaption class="px-5 py-3 text-xs text-white/65">Foto: Contando Estrelas · CC BY-SA 2.0 · Wikimedia Commons</figcaption>
+        <img src="/images/canons-vickers.jpg" alt={ui.gun} class="aspect-[4/3] h-full w-full object-cover" width="1200" height="800" loading="lazy" />
+        <figcaption class="px-5 py-3 text-xs text-white/85">Contando Estrelas · 2015-08-02 · <a href={gunSource}>{ui.source}</a> · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. {ui.changed}</figcaption>
       </figure>
     </div>
   </section>
@@ -152,8 +154,8 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
   <section class="mx-auto max-w-7xl px-5 py-20 lg:px-8">
     <div class="grid gap-10 lg:grid-cols-2 lg:items-center">
       <figure class="order-2 overflow-hidden rounded-[2rem] bg-[#071f28] lg:order-1">
-        <img src="/images/cupula-atlantica.jpg" alt={`Cúpula Atlántica do ${ATTRACTION_FULL_NAME} en ${CITY_NAME}, ${COUNTRY_NAME}`} class="aspect-[4/3] h-full w-full object-cover" loading="lazy" />
-        <figcaption class="px-5 py-3 text-xs text-white/65">Foto: Diego Delso · CC BY-SA 4.0 · Wikimedia Commons</figcaption>
+        <img src="/images/cupula-atlantica.jpg" alt={ui.dome} class="aspect-[4/3] h-full w-full object-cover" width="1200" height="696" loading="lazy" />
+        <figcaption class="px-5 py-3 text-xs text-white/85">Diego Delso, <a href="https://delso.photo/">delso.photo</a> · 2015-09-25 · <a href={domeSource}>{ui.source}</a> · <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. {ui.changed}</figcaption>
       </figure>
       <div class="order-1 lg:order-2" id="cupula">
         <p class="kicker text-[#9b5a39]">{content.cupula.kicker}</p>
@@ -187,9 +189,7 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
           <div class="rounded-3xl border border-white/15 p-7"><h3 class="text-xl font-bold">{card.title}</h3><p class="mt-3 leading-7 text-white/70">{card.text}</p></div>
         ))}
       </div>
-      <div class="mt-10 overflow-hidden rounded-[2rem] border border-white/15 bg-white/5 p-2">
-        <iframe title={`Mapa de localización do ${ATTRACTION_FULL_NAME} en ${CITY_NAME}`} src={MAPS_EMBED_SRC} width="100%" height="480" style="border:0;border-radius:1.4rem" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-      </div>
+      <p class="mt-10"><a class="inline-block rounded-full border border-white/50 px-6 py-3 font-bold underline" href={MAPS_SHARE_URL} target="_blank" rel="noopener noreferrer">{ui.maps} ↗</a></p>
       <p class="mt-6 text-sm leading-7 text-white/70">
         {content.chegar.mapPre}
         <a href={GOVT_TOURISM_URL} target="_blank" rel="noopener noreferrer" class="font-bold underline decoration-white/30 underline-offset-2 hover:text-[#d4c6a8]">{content.chegar.mapLinkLabel} · {COUNTRY_NAME} / {STATE_PROVINCE} ↗</a>
@@ -227,25 +227,13 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
       <p class="kicker text-[#b9cfc8]">{content.opinions.kicker}</p>
       <h2 class="section-title mt-4 text-4xl font-bold sm:text-5xl">{content.opinions.title}</h2>
       <div class="mt-8 flex flex-wrap items-end gap-x-6 gap-y-3">
-        <p class="text-4xl font-bold">{RATING_VALUE_LABEL} / 5</p>
-        <p class="text-lg text-white/70">{RATING_COUNT_LABEL} opinións en Google Maps</p>
-        <p aria-label={`Valoración media ${RATING_VALUE_LABEL} sobre 5`} class="text-xl tracking-widest text-[#d4c6a8]">★★★★★</p>
+        <p class="text-4xl font-bold">{ratingLabel} / 5</p>
+        <p class="text-lg text-white/70">{reviewCount} {ui.reviews} · Google Maps</p>
       </div>
-      <p class="mt-4 max-w-3xl text-xs leading-6 text-white/60">{REVIEWS_SOURCE_NOTE}</p>
-
-      <div class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-        {content.opinions.reviews.map((review) => (
-          <article class="rounded-3xl border border-white/15 bg-white/5 p-6">
-            <p class="text-sm tracking-widest text-[#d4c6a8]" aria-label={`Valoración ${review.rating} sobre 5`}>{'★'.repeat(review.rating)}{'☆'.repeat(5 - review.rating)}</p>
-            <p class="mt-4 leading-7 text-white/80">“{review.text}”</p>
-            <p class="mt-5 text-xs font-semibold text-white/55">— Google Maps</p>
-          </article>
-        ))}
-      </div>
+      <p class="mt-4 max-w-3xl text-xs leading-6 text-white/60">{content.opinions.ctaNote}</p>
 
       <div class="mt-10 flex flex-wrap items-center gap-4">
         <a href={MAPS_SHARE_URL} target="_blank" rel="noopener noreferrer" class="rounded-full bg-[#d4c6a8] px-6 py-3 text-sm font-bold text-[#071f28] hover:bg-white">{content.opinions.ctaText}</a>
-        <p class="text-xs text-white/55">{content.opinions.ctaNote}</p>
       </div>
     </div>
   </section>
@@ -268,7 +256,7 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
     <p class="mt-4 max-w-3xl leading-7 text-[#52676c]">{content.fontes.intro}</p>
     <p class="mt-3 text-sm font-semibold text-[#0b3542]">{content.fontes.syncNote}</p>
     <ul class="mt-8 grid gap-4 md:grid-cols-2">
-      {sources.map((source) => (
+      {[{name:content.fontes.ctaLabels.tourism,detail:locale==='en'?'Park history, named facilities and lift closure notice.':locale==='es'?'Historia del parque, instalaciones citadas y aviso del ascensor.':'Historia do parque, instalacións citadas e aviso do ascensor.',url:GOVT_TOURISM_URL,linkLabel:ui.source},{name:content.fontes.ctaLabels.bus,detail:locale==='en'?'Operator routes and schedules.':locale==='es'?'Rutas y horarios del operador.':'Rutas e horarios do operador.',url:TRANVIAS_URL,linkLabel:ui.source},{name:content.fontes.ctaLabels.maps,detail:locale==='en'?'Third-party place listing; verify current conditions.':locale==='es'?'Ficha de terceros; confirma las condiciones actuales.':'Ficha de terceiros; confirma as condicións actuais.',url:MAPS_SHARE_URL,linkLabel:ui.source},{name:"MeteoGalicia",detail:locale==='en'?'Official forecasts and warnings.':locale==='es'?'Pronósticos y avisos oficiales.':'Prognósticos e avisos oficiais.',url:"https://www.meteogalicia.gal/",linkLabel:ui.source}].map((source) => (
         <li class="card rounded-3xl p-6">
           <h3 class="font-bold text-[#071f28]">{source.name}</h3>
           <p class="mt-2 text-sm leading-6 text-[#53696e]">{source.detail}</p>
@@ -300,6 +288,7 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
       <details id="termos"><summary class="cursor-pointer font-bold text-white/75">{content.footer.legalLabels[1]}</summary><p class="mt-2 max-w-3xl leading-5">{content.footer.legal.termos}</p></details>
       <details id="cookies"><summary class="cursor-pointer font-bold text-white/75">{content.footer.legalLabels[2]}</summary><p class="mt-2 max-w-3xl leading-5">{content.footer.legal.cookies}</p></details>
     </div>
+    <p class="mt-6 text-sm">{ui.privacy}: <a href="https://policies.google.com/privacy">Google</a> · <a href="https://tools.google.com/dlpage/gaoptout">Google opt-out</a> · <a href="https://developers.cloudflare.com/web-analytics/data-metrics/">Cloudflare Web Analytics</a> · <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a></p>
     <p class="mt-8 border-t border-white/10 pt-6 text-xs text-white/45">{content.footer.bottomNote}</p>
   </div>
 </footer>

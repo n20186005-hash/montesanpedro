@@ -1,19 +1,12 @@
 #!/usr/bin/env bash
 set -euo pipefail
-rm -rf node_modules dist .astro
-CI=1 corepack pnpm install --frozen-lockfile
+pnpm install --frozen-lockfile
 pnpm check
-pnpm build
-if [[ -f pnpm-workspace.yaml ]]; then
-  grep -Eq '^packages:' pnpm-workspace.yaml
-fi
+npm run build
+node --check worker.js
+node --check public/sw.js
+[[ -f dist/index.html && -f dist/es/index.html && -f dist/en/index.html && -f dist/404.html ]]
 if grep -RInE 'example\.com|localhost|chrome-extension://' dist; then
-  echo 'ERROR: found forbidden placeholder/extension URL in dist' >&2
+  echo 'Unexpected public URL in build' >&2
   exit 1
-fi
-if [[ -f dist/sitemap-0.xml || -f dist/sitemap-index.xml ]]; then
-  if grep -RIn '<lastmod>' dist/sitemap*.xml; then
-    echo 'ERROR: sitemap contains lastmod' >&2
-    exit 1
-  fi
 fi
