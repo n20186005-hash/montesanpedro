@@ -2,14 +2,16 @@
 import {ATTRACTION_FULL_NAME,CITY_NAME,STATE_PROVINCE,COUNTRY_NAME,POSTAL_CODE,STREET_ADDRESS,MAPS_SHARE_URL,GOVT_TOURISM_URL,GALICIA_TOURISM_URL,TRANVIAS_URL} from '../data/site';
 import { locales, pagePath, type Locale } from '../i18n';
 import type { Content } from '../i18n';
+import SiteFooter from './SiteFooter.astro';
+import { bensPath, bensIntro } from '../data/bens';
 
 interface Props { locale: Locale; content: Content; }
 const { locale, content } = Astro.props;
 
 const ui = {
- gl: {menu:'Menú',nav:'Navegación principal',home:'Volver ao inicio',gun:'Canóns Vickers no parque, fotografía de 2015',dome:'Exterior da Cúpula Atlántica, fotografía de 2015',changed:'Fotografía histórica; redimensionada e recomprimida, recorte visual segundo o dispositivo.',source:'Fonte',park:'Parque e antiga batería costeira',maps:'Abrir Google Maps',reviews:'opinións',licence:'Licenza',privacy:'Documentación de privacidade e medición'},
- es: {menu:'Menú',nav:'Navegación principal',home:'Volver al inicio',gun:'Cañones Vickers en el parque, fotografía de 2015',dome:'Exterior de la Cúpula Atlántica, fotografía de 2015',changed:'Fotografía histórica; redimensionada y recomprimida, recorte visual según el dispositivo.',source:'Fuente',park:'Parque y antigua batería costera',maps:'Abrir Google Maps',reviews:'reseñas',licence:'Licencia',privacy:'Documentación de privacidad y medición'},
- en: {menu:'Menu',nav:'Main navigation',home:'Back to top',gun:'Vickers guns in the park, 2015 photograph',dome:'Cúpula Atlántica exterior, 2015 photograph',changed:'Historical photograph; resized and recompressed, display crop varies with device.',source:'Source',park:'Park and former coastal battery',maps:'Open Google Maps',reviews:'reviews',licence:'Licence',privacy:'Privacy and measurement documentation'}
+ gl: {menu:'Menú',nav:'Navegación principal',home:'Volver ao inicio',gun:'Canóns Vickers no parque, fotografía de 2015',dome:'Exterior da Cúpula Atlántica, fotografía de 2015',changed:'Fotografía histórica; redimensionada e recomprimida, recorte visual segundo o dispositivo.',source:'Fonte',park:'Parque e antiga batería costeira',maps:'Abrir Google Maps',reviews:'opinións',licence:'Licenza'},
+ es: {menu:'Menú',nav:'Navegación principal',home:'Volver al inicio',gun:'Cañones Vickers en el parque, fotografía de 2015',dome:'Exterior de la Cúpula Atlántica, fotografía de 2015',changed:'Fotografía histórica; redimensionada y recomprimida, recorte visual según el dispositivo.',source:'Fuente',park:'Parque y antigua batería costera',maps:'Abrir Google Maps',reviews:'reseñas',licence:'Licencia'},
+ en: {menu:'Menu',nav:'Main navigation',home:'Back to top',gun:'Vickers guns in the park, 2015 photograph',dome:'Cúpula Atlántica exterior, 2015 photograph',changed:'Historical photograph; resized and recompressed, display crop varies with device.',source:'Source',park:'Park and former coastal battery',maps:'Open Google Maps',reviews:'reviews',licence:'Licence'}
 }[locale];
 const gunSource='https://commons.wikimedia.org/wiki/File:Los_ca%C3%B1ones_del_Monte_San_Pedro_(19748169143).jpg';
 const domeSource='https://commons.wikimedia.org/wiki/File:C%C3%BApula_Atl%C3%A1ntica,_Parque_de_San_Pedro,_La_Coru%C3%B1a,_Espa%C3%B1a,_2015-09-25,_DD_131.JPG';
@@ -217,6 +219,10 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
           {content.arredores.lugares.map((item) => (
             <div class="rounded-3xl bg-[#dfe8e2] p-6"><h4 class="font-bold">{item.name}</h4><p class="mt-2 text-sm leading-6 text-[#52676c]">{item.text}</p></div>
           ))}
+          <div class="rounded-3xl bg-[#dfe8e2] p-6">
+            <h4 class="font-bold"><a href={bensPath(locale)} class="underline underline-offset-4">Parque de Bens</a></h4>
+            <p class="mt-2 text-sm leading-6 text-[#52676c]">{bensIntro[locale]}</p>
+          </div>
         </div>
       </div>
     </div>
@@ -273,22 +279,4 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
   </section>
 </main>
 
-<footer class="bg-[#061a21] px-5 py-12 text-white/70">
-  <div class="mx-auto max-w-7xl lg:px-3">
-    <div class="grid gap-8 md:grid-cols-[1fr_auto] md:items-start">
-      <div><img src="/logo.svg" alt={ATTRACTION_FULL_NAME} width="200" height="50" class="h-11 w-auto" /><p class="mt-4 max-w-xl text-sm leading-6">{content.footer.about}</p></div>
-      <div class="flex flex-wrap gap-4 text-sm">
-        <a href="#privacidade">{content.footer.legalLabels[0]}</a>
-        <a href="#termos">{content.footer.legalLabels[1]}</a>
-        <a href="#cookies">{content.footer.legalLabels[2]}</a>
-      </div>
-    </div>
-    <div class="mt-8 grid gap-3 text-xs text-white/55">
-      <details id="privacidade"><summary class="cursor-pointer font-bold text-white/75">{content.footer.legalLabels[0]}</summary><p class="mt-2 max-w-3xl leading-5">{content.footer.legal.privacidade}</p></details>
-      <details id="termos"><summary class="cursor-pointer font-bold text-white/75">{content.footer.legalLabels[1]}</summary><p class="mt-2 max-w-3xl leading-5">{content.footer.legal.termos}</p></details>
-      <details id="cookies"><summary class="cursor-pointer font-bold text-white/75">{content.footer.legalLabels[2]}</summary><p class="mt-2 max-w-3xl leading-5">{content.footer.legal.cookies}</p></details>
-    </div>
-    <p class="mt-6 text-sm">{ui.privacy}: <a href="https://policies.google.com/privacy">Google</a> · <a href="https://tools.google.com/dlpage/gaoptout">Google opt-out</a> · <a href="https://developers.cloudflare.com/web-analytics/data-metrics/">Cloudflare Web Analytics</a> · <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a></p>
-    <p class="mt-8 border-t border-white/10 pt-6 text-xs text-white/45">{content.footer.bottomNote}</p>
-  </div>
-</footer>
+<SiteFooter locale={locale} footer={content.footer} />

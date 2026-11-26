@@ -1,27 +1,40 @@
 ---
 import '../styles/global.css';
 import { DOMAIN_NAME, SITE_NAME } from '../data/site';
-import { localeMeta, hreflangAlternates, type Locale } from '../i18n';
+import { localeMeta, pagePath, hreflangAlternates, type Locale } from '../i18n';
 import { attractionSchema, faqSchema } from '../lib/schema';
 import type { Content } from '../i18n';
 
-interface Props {
-  locale: Locale;
-  path: string; // '/' | '/es/' | '/en/'
-  content: Content;
-}
+type SocialContent = Pick<Content, 'metaTitle' | 'metaDescription' | 'ogTitle' | 'ogDescription' | 'twitterTitle' | 'twitterDescription'>;
 
-const { locale, path, content } = Astro.props;
+type Props = { locale: Locale } & (
+  | { path: string; content: Content; relatedPark?: never }
+  | { path?: never; content: SocialContent; relatedPark: { slug: string; name: string; source: string } }
+);
+
+const { locale, content, relatedPark } = Astro.props;
+const path = relatedPark ? `${pagePath(locale)}${relatedPark.slug}/` : Astro.props.path;
 
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || `https://${DOMAIN_NAME}`;
 const canonical = `${siteUrl}${path}`;
 const ogImage = `${siteUrl}/og-cover.png`;
 const meta = localeMeta[locale];
 
-const alternates = hreflangAlternates(siteUrl);
+const alternates = hreflangAlternates(siteUrl, relatedPark?.slug);
 
-const attractionJsonLd = attractionSchema(canonical, ogImage);
-const faqJsonLd = faqSchema(content.faq);
+const attractionJsonLd = relatedPark
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'WebPage',
+      '@id': canonical + '#webpage',
+      url: canonical,
+      name: content.metaTitle,
+      inLanguage: locale,
+      about: { '@type': 'Park', '@id': `${siteUrl}/${relatedPark.slug}/#park`, name: relatedPark.name },
+      citation: relatedPark.source
+    }
+  : attractionSchema(canonical, ogImage);
+const faqJsonLd = Astro.props.relatedPark ? undefined : faqSchema(Astro.props.content.faq);
 ---
 <!doctype html>
 <html lang={meta.htmlLang}>
@@ -43,12 +56,14 @@ const faqJsonLd = faqSchema(content.faq);
   <meta property="og:title" content={content.ogTitle} />
   <meta property="og:description" content={content.ogDescription} />
   <meta property="og:url" content={canonical} />
+  {!relatedPark && <>
   <meta property="og:image" content={ogImage} />
   <meta property="og:image:alt" content={locale==='en'?'Stylised illustration of the park and a historic gun':locale==='es'?'Ilustración esquemática del parque y un cañón histórico':'Ilustración esquemática do parque e un canón histórico'} />
-  <meta name="twitter:card" content="summary_large_image" />
+  </>}
+  <meta name="twitter:card" content={relatedPark ? 'summary' : 'summary_large_image'} />
   <meta name="twitter:title" content={content.twitterTitle} />
   <meta name="twitter:description" content={content.twitterDescription} />
-  <meta name="twitter:image" content={ogImage} />
+  {!relatedPark && <meta name="twitter:image" content={ogImage} />}
 
   <!-- PWA -->
   <link rel="manifest" href="/manifest.webmanifest" />
@@ -64,7 +79,7 @@ const faqJsonLd = faqSchema(content.faq);
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180" />
 
   <script type="application/ld+json" set:html={JSON.stringify(attractionJsonLd)} />
-  <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />
+  {faqJsonLd && <script type="application/ld+json" set:html={JSON.stringify(faqJsonLd)} />}
 
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-HXM22WWPKP"></script>
   <script is:inline>

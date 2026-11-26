@@ -17,16 +17,12 @@ export function pagePath(locale: Locale): string {
 }
 
 /** Alternates hreflang para inserir no <head> de cada páxina. */
-export function hreflangAlternates(site: string): { hreflang: string; href: string }[] {
+export function hreflangAlternates(site: string, slug = ''): { hreflang: string; href: string }[] {
   const base = site.replace(/\/$/, '');
-  const map: Record<Locale, string> = {
-    gl: `${base}/`,
-    es: `${base}/es/`,
-    en: `${base}/en/`
-  };
-  const out: {hreflang:string;href:string}[] = locales.map((l) => ({ hreflang: l, href: map[l] }));
-  out.push({ hreflang: 'x-default', href: map.gl });
-  return out;
+  const suffix = slug ? `${slug}/` : '';
+  const alternates = locales.map((locale) => ({ hreflang: String(locale), href: `${base}${pagePath(locale)}${suffix}` }));
+  alternates.push({ hreflang: 'x-default', href: `${base}${pagePath(defaultLocale)}${suffix}` });
+  return alternates;
 }
 
 export interface Content {

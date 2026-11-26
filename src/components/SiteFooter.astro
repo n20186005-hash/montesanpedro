@@ -1,0 +1,31 @@
+---
+import { ATTRACTION_FULL_NAME } from '../data/site';
+import type { Content, Locale } from '../i18n';
+
+interface Props { locale: Locale; footer: Content['footer']; showVisitSnapshot?: boolean; }
+const { locale, footer, showVisitSnapshot = true } = Astro.props;
+const privacyLabel = {
+  gl: 'Documentación de privacidade e medición',
+  es: 'Documentación de privacidad y medición',
+  en: 'Privacy and measurement documentation'
+}[locale];
+---
+<footer class="bg-[#061a21] px-5 py-12 text-white/70">
+  <div class="mx-auto max-w-7xl lg:px-3">
+    <div class="grid gap-8 md:grid-cols-[1fr_auto] md:items-start">
+      <div><img src="/logo.svg" alt={ATTRACTION_FULL_NAME} width="200" height="50" class="h-11 w-auto" /><p class="mt-4 max-w-xl text-sm leading-6">{footer.about}</p></div>
+      <div class="flex flex-wrap gap-4 text-sm">
+        <a href="#privacidade">{footer.legalLabels[0]}</a>
+        <a href="#termos">{footer.legalLabels[1]}</a>
+        <a href="#cookies">{footer.legalLabels[2]}</a>
+      </div>
+    </div>
+    <div class="mt-8 grid gap-3 text-xs text-white/55">
+      <details id="privacidade"><summary class="cursor-pointer font-bold text-white/75">{footer.legalLabels[0]}</summary><p class="mt-2 max-w-3xl leading-5">{footer.legal.privacidade}</p></details>
+      <details id="termos"><summary class="cursor-pointer font-bold text-white/75">{footer.legalLabels[1]}</summary><p class="mt-2 max-w-3xl leading-5">{footer.legal.termos}</p></details>
+      <details id="cookies"><summary class="cursor-pointer font-bold text-white/75">{footer.legalLabels[2]}</summary><p class="mt-2 max-w-3xl leading-5">{footer.legal.cookies}</p></details>
+    </div>
+    <p class="mt-6 text-sm">{privacyLabel}: <a href="https://policies.google.com/privacy">Google</a> · <a href="https://tools.google.com/dlpage/gaoptout">Google opt-out</a> · <a href="https://developers.cloudflare.com/web-analytics/data-metrics/">Cloudflare Web Analytics</a> · <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare</a></p>
+    {showVisitSnapshot && <p class="mt-8 border-t border-white/10 pt-6 text-xs text-white/45">{footer.bottomNote}</p>}
+  </div>
+</footer>
