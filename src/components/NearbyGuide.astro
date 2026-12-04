@@ -9,17 +9,42 @@ const { locale, place } = Astro.props;
 const home = pagePath(locale);
 const text = place.text[locale];
 const map = mapLink(place.name, place.address, place.municipality);
-const [access, advice] = visitAdvice[place.kind][locale];
+const [defaultAccess, advice] = visitAdvice[place.kind][locale];
+const access = place.admission?.[locale] ?? defaultAccess;
 const labels = {
-  gl: { home: 'Guía do Monte de San Pedro', languages: 'Idiomas', map: 'Como chegar', details: 'Información práctica', address: 'Enderezo ou acceso', visit: 'Horario, entrada e visita', route: 'Como organizar o percorrido', transport: 'Transporte', transit: 'Usa o acceso marcado no mapa para calcular a ruta a pé ou en transporte público desde o teu punto de partida.', lodging: 'Onde aloxarse', stay: 'A zona centro da Coruña permite combinar museos e Cidade Vella a pé. Para percorrer a baía a primeira hora, mira aloxamento arredor de Riazor.', reviews: 'Opinións de visitantes', ratings: 'Ver valoracións e comentarios en Google Maps', source: 'Información sobre o lugar', photograph: 'Ficha da fotografía', qa: 'Preguntas frecuentes', questions: ['Que paga a pena ver primeiro?', 'Como planifico a entrada?', 'Que debo ter en conta durante a visita?'], directions: 'Abre a ficha do lugar e comproba o acceso desde o teu punto de partida.' },
-  es: { home: 'Guía del Monte de San Pedro', languages: 'Idiomas', map: 'Cómo llegar', details: 'Información práctica', address: 'Dirección o acceso', visit: 'Horario, entrada y visita', route: 'Cómo organizar el recorrido', transport: 'Transporte', transit: 'Usa el acceso marcado en el mapa para calcular la ruta a pie o en transporte público desde tu punto de partida.', lodging: 'Dónde alojarse', stay: 'El centro de A Coruña permite combinar museos y Ciudad Vieja a pie. Para recorrer la bahía a primera hora, mira alojamiento en Riazor.', reviews: 'Opiniones de visitantes', ratings: 'Ver valoraciones y comentarios en Google Maps', source: 'Información sobre el lugar', photograph: 'Ficha de la fotografía', qa: 'Preguntas frecuentes', questions: ['¿Qué merece la pena ver primero?', '¿Cómo planifico la entrada?', '¿Qué debo tener en cuenta durante la visita?'], directions: 'Abre la ficha del lugar y comprueba el acceso desde tu punto de partida.' },
-  en: { home: 'Monte de San Pedro guide', languages: 'Languages', map: 'Get directions', details: 'Visitor information', address: 'Address or entrance', visit: 'Hours, admission and access', route: 'How to plan your visit', transport: 'Transport', transit: 'Use the entrance shown on the map to plan a walking or public transport route from your starting point.', lodging: 'Where to stay', stay: 'Central A Coruña puts museums and the Old Town within walking distance. For an early walk around the bay, look for a base near Riazor.', reviews: 'Visitor reviews', ratings: 'See ratings and reviews on Google Maps', source: 'About this place', photograph: 'Photograph details', qa: 'Frequently asked questions', questions: ['What should I see first?', 'How do I plan admission?', 'What should I keep in mind during the visit?'], directions: 'Open the location on the map and check the approach from your starting point.' }
+  gl: { home: 'Guía do Monte de San Pedro', languages: 'Idiomas', map: 'Como chegar', details: 'Información práctica', address: 'Enderezo ou acceso', visit: 'Horario, entrada e visita', route: 'Como organizar o percorrido', transport: 'Transporte', lodging: 'Onde aloxarse', stay: 'A zona centro da Coruña permite combinar museos e Cidade Vella a pé. Para percorrer a baía a primeira hora, mira aloxamento arredor de Riazor.', reviews: 'Opinións de visitantes', ratings: 'Ver valoracións e comentarios en Google Maps', photograph: 'Ficha da fotografía', qa: 'Preguntas frecuentes' },
+  es: { home: 'Guía del Monte de San Pedro', languages: 'Idiomas', map: 'Cómo llegar', details: 'Información práctica', address: 'Dirección o acceso', visit: 'Horario, entrada y visita', route: 'Cómo organizar el recorrido', transport: 'Transporte', lodging: 'Dónde alojarse', stay: 'El centro de A Coruña permite combinar museos y Ciudad Vieja a pie. Para recorrer la bahía a primera hora, mira alojamiento en Riazor.', reviews: 'Opiniones de visitantes', ratings: 'Ver valoraciones y comentarios en Google Maps', photograph: 'Ficha de la fotografía', qa: 'Preguntas frecuentes' },
+  en: { home: 'Monte de San Pedro guide', languages: 'Languages', map: 'Get directions', details: 'Visitor information', address: 'Address or entrance', visit: 'Hours, admission and access', route: 'How to plan your visit', transport: 'Transport', lodging: 'Where to stay', stay: 'Central A Coruña puts museums and the Old Town within walking distance. For an early walk around the bay, look for a base near Riazor.', reviews: 'Visitor reviews', ratings: 'See ratings and reviews on Google Maps', photograph: 'Photograph details', qa: 'Frequently asked questions' },
 }[locale];
+const [start, point, finish] = place.walk;
 const extra = {
-  gl: { photo: 'Onde facer unha parada', operator: 'Xestión', official: 'Consultar a información de visita', routeQuestion: 'Como chego desde onde estou?', planQuestion: 'Onde me aloxo para combinar varias visitas?' },
-  es: { photo: 'Dónde hacer una parada', operator: 'Gestión', official: 'Consultar la información de visita', routeQuestion: '¿Cómo llego desde donde estoy?', planQuestion: '¿Dónde me alojo para combinar varias visitas?' },
-  en: { photo: 'Where to pause', operator: 'Operator', official: 'Check visitor information', routeQuestion: 'How do I get there from my starting point?', planQuestion: 'Where can I stay to combine several visits?' }
+  gl: {
+    about: `Sobre ${place.name}`, photo: 'Onde facer fotos e parar', highlights: 'Que observar',
+    source: 'Fonte sobre a xestión', official: 'Información de visita', walk: 'Abrir o itinerario a pé',
+    start: `Comeza en ${start}.`, point: `Continúa por ${point}.`, finish: `Remata en ${finish}.`,
+    approach: `Se chegas en transporte público, busca unha parada preto de ${start}. Para ir directamente ao lugar, marca ${place.address} como acceso.`,
+    questions: [`Que detalle distingue ${place.name}?`, `Como planifico a entrada en ${place.name}?`, `Onde comezo o paseo cara a ${place.name}?`, 'Onde podo facer unha parada ou unha foto?', 'Que teño que ter en conta durante a visita?']
+  },
+  es: {
+    about: `Sobre ${place.name}`, photo: 'Dónde fotografiar y hacer una parada', highlights: 'Qué observar',
+    source: 'Fuente sobre la gestión', official: 'Información de visita', walk: 'Abrir el itinerario a pie',
+    start: `Empieza en ${start}.`, point: `Continúa por ${point}.`, finish: `Termina en ${finish}.`,
+    approach: `Si llegas en transporte público, busca una parada cerca de ${start}. Para ir directamente al lugar, usa ${place.address} como acceso.`,
+    questions: [`¿Qué detalle distingue a ${place.name}?`, `¿Cómo planifico la entrada en ${place.name}?`, `¿Dónde empiezo el paseo hacia ${place.name}?`, '¿Dónde puedo hacer una parada o una foto?', '¿Qué debo tener en cuenta durante la visita?']
+  },
+  en: {
+    about: `About ${place.name}`, photo: 'Where to pause or take a photo', highlights: 'What to look for',
+    source: 'Management information', official: 'Visitor information', walk: 'Open the walking route',
+    start: `Start at ${start}.`, point: `Continue via ${point}.`, finish: `Finish at ${finish}.`,
+    approach: `If you arrive by public transport, look for a stop near ${start}. To go directly to the site, use ${place.address} as your approach.`,
+    questions: [`What should I look for at ${place.name}?`, `How do I plan admission to ${place.name}?`, `Where should I start the walk to ${place.name}?`, 'Where can I pause or take a photograph?', 'What should I keep in mind during the visit?']
+  }
 }[locale];
+const mapArea = `, ${place.municipality}, Galicia, España`;
+const walkingRoute = 'https://www.google.com/maps/dir/?' + new URLSearchParams({
+  api: '1', origin: start + mapArea, destination: finish + mapArea,
+  waypoints: point + mapArea, travelmode: 'walking'
+});
 const title = `${place.name}, ${place.municipality} | ${labels.details}`;
 const description = text.split(/(?<=[.!?])\s/)[0];
 const adjacent = nearbyPlaces.filter(({ slug, kind }) => slug !== place.slug && kind === place.kind).slice(0, 3);
@@ -45,7 +70,7 @@ const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 
             <h1 class="section-title mt-5 text-4xl font-bold sm:text-6xl">{place.name}</h1>
             <p class="mt-3 text-2xl text-white/80">{place.municipality}</p>
             <p class="mt-5 max-w-2xl text-lg leading-8 text-white/85">{description}</p>
-            <a href={map} class="mt-6 inline-block rounded-full bg-[#d4c6a8] px-5 py-3 text-sm font-bold text-[#071f28] hover:bg-white">{labels.map}</a>
+            <a href={map} class="mt-6 inline-block rounded-full bg-[#d4c6a8] px-5 py-3 text-sm font-bold text-[#071f28] hover:bg-white">{labels.map} · {place.name}</a>
           </div>
           {place.photo && <figure>
             <img src={place.photo} alt={`${place.name}, ${place.municipality}`} width="800" height="500" class="max-h-96 w-full rounded-3xl object-contain" />
@@ -55,25 +80,32 @@ const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 
       </header>
       <div class="mx-auto max-w-7xl px-5 py-12 lg:px-8 lg:py-16">
         <div class="max-w-3xl space-y-10 text-[#354e55]">
+          <section class="card rounded-3xl p-6" id="about">
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{extra.about}</h2>
+            <p class="mt-3 leading-8">{place.management[locale]}</p>
+            <p class="mt-3 leading-8">{place.history[locale]}</p>
+            <a href={place.managementSource ?? place.source} class="mt-3 inline-block text-sm underline">{extra.source}</a>
+          </section>
           <section>
-            <h2 class="section-title text-3xl font-bold text-[#071f28]">{labels.source}</h2>
-            {place.operator && <p class="mt-3"><strong>{extra.operator}</strong> · {place.operator}</p>}
-            <p class="mt-3 leading-8">{text}</p>
-            <a href={place.source} class="mt-3 inline-block underline">{place.name}</a>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{extra.highlights}</h2>
+            <p class="mt-3 leading-8">{place.features[locale]}</p>
           </section>
           <section class="card rounded-3xl p-6">
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{labels.details}</h2>
             <dl class="mt-4 space-y-4">
               <div><dt class="font-bold">{labels.address}</dt><dd>{place.address}, {place.municipality}</dd></div>
               <div><dt class="font-bold">{labels.visit}</dt><dd>{access} <a href={place.source} class="underline">{extra.official}</a></dd></div>
-              <div><dt class="font-bold">{labels.transport}</dt><dd>{labels.transit}</dd></div>
+              <div><dt class="font-bold">{labels.transport}</dt><dd>{extra.approach}</dd></div>
             </dl>
           </section>
           <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{labels.route}</h2>
             <ol class="mt-3 list-decimal space-y-2 pl-5 leading-7">
-              <li>{labels.directions}</li><li>{text.slice(description.length).trim()}</li><li>{advice}</li>
+              <li>{extra.start} {description}</li>
+              <li>{extra.point} {text.slice(description.length).trim()}</li>
+              <li>{extra.finish} {advice}</li>
             </ol>
+            <a href={walkingRoute} class="mt-3 inline-block font-semibold underline">{extra.walk}</a>
           </section>
           <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{extra.photo}</h2>
@@ -90,8 +122,8 @@ const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 
           <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{labels.qa}</h2>
             <dl class="mt-4 space-y-4">
-              {[...labels.questions, extra.routeQuestion, extra.planQuestion].map((question, i) => (
-                <div><dt class="font-bold">{question}</dt><dd class="mt-1 leading-7">{[place.detail[locale], access, advice, labels.transit, labels.stay][i]}</dd></div>
+              {extra.questions.map((question, i) => (
+                <div><dt class="font-bold">{question}</dt><dd class="mt-1 leading-7">{[place.features[locale], access, extra.approach, place.detail[locale], advice][i]}</dd></div>
               ))}
             </dl>
           </section>

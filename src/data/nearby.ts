@@ -11,7 +11,12 @@ export interface NearbyPlace {
   text: Record<Locale, string>;
   detail: Record<Locale, string>;
   source: string;
-  operator?: string;
+  management: Record<Locale, string>;
+  managementSource?: string;
+  history: Record<Locale, string>;
+  admission?: Record<Locale, string>;
+  features: Record<Locale, string>;
+  walk: [string, string, string];
   photo?: string;
   photoSource?: string;
 }
