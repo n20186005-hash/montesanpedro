@@ -15,6 +15,8 @@ export interface NearbyPlace {
   managementSource?: string;
   history: Record<Locale, string>;
   admission?: Record<Locale, string>;
+  suggestedMinutes: [number, number];
+  localQuestion: Record<Locale, { question: string; answer: string }>;
   features: Record<Locale, string>;
   walk: [string, string, string];
   photo?: string;

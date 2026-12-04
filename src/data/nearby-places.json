@@ -43,7 +43,25 @@
       "gl": "As entradas véndense en liña e no centro de visitantes (CIAV). Escolle a franxa antes de subir á explanada se queres entrar no faro.",
       "es": "Las entradas se venden en línea y en el centro de visitantes (CIAV). Elige la franja antes de subir a la explanada si quieres entrar al faro.",
       "en": "Tickets are sold online and at the visitor centre (CIAV). Pick a time slot before walking up to the forecourt if you plan to go inside."
-    }
+    },
+    "localQuestion": {
+      "gl": {
+        "question": "Que fago se se esgotan as entradas?",
+        "answer": "Percorre a explanada e baixa a As Lapas para ver a torre sobre a enseada."
+      },
+      "es": {
+        "question": "¿Qué hago si se agotan las entradas?",
+        "answer": "Recorre la explanada y baja a As Lapas para ver la torre sobre la ensenada."
+      },
+      "en": {
+        "question": "What if tickets sell out?",
+        "answer": "Walk around the forecourt, then head down to As Lapas for the view of the tower above the cove."
+      }
+    },
+    "suggestedMinutes": [
+      45,
+      75
+    ]
   },
   {
     "slug": "aquarium-finisterrae",
@@ -88,7 +106,25 @@
       "gl": "Se vas visitar tamén a Domus ou a Casa das Ciencias, compara o bono dos tres museos coa entrada individual no portal da rede municipal.",
       "es": "Si vas a visitar también la Domus o la Casa de las Ciencias, compara el bono de los tres museos con la entrada individual en el portal de la red municipal.",
       "en": "If you are also visiting Domus or Casa das Ciencias, compare the three-museum pass with single admission on the city museum site."
-    }
+    },
+    "localQuestion": {
+      "gl": {
+        "question": "Canto tempo deixo antes do peche?",
+        "answer": "O último acceso é unha hora antes. Entra con máis marxe se queres ver a sala Nautilus e a zona exterior das focas."
+      },
+      "es": {
+        "question": "¿Cuánto margen dejo antes del cierre?",
+        "answer": "El último acceso es una hora antes. Entra con más margen si quieres ver la sala Nautilus y la zona exterior de las focas."
+      },
+      "en": {
+        "question": "How early should I arrive before closing?",
+        "answer": "Last admission is an hour before closing. Allow more time for both the Nautilus room and the outdoor seal area."
+      }
+    },
+    "suggestedMinutes": [
+      90,
+      120
+    ]
   },
   {
     "slug": "domus",
@@ -133,7 +169,25 @@
       "gl": "As entradas ordinarias véndense na recepción. Consulta por separado a MiniDomus se queres incluíla nunha visita con nenos pequenos.",
       "es": "Las entradas ordinarias se venden en recepción. Consulta por separado la MiniDomus si quieres incluirla en una visita con niños pequeños.",
       "en": "Standard tickets are sold at reception. Check MiniDomus separately if you plan to include it on a visit with younger children."
-    }
+    },
+    "localQuestion": {
+      "gl": {
+        "question": "Onde fago unha segunda parada con nenos?",
+        "answer": "Baixa ao paseo e segue cara ao Matadoiro para unha pausa fronte á baía. Reserva a MiniDomus por separado cando o museo o indique."
+      },
+      "es": {
+        "question": "¿Dónde hago una segunda parada con niños?",
+        "answer": "Baja al paseo y sigue hacia el Matadero para hacer una pausa frente a la bahía. Reserva la MiniDomus por separado cuando el museo lo indique."
+      },
+      "en": {
+        "question": "Where can we take a break with children afterwards?",
+        "answer": "Go down to the promenade and walk towards Matadoiro for a break overlooking the bay. Book MiniDomus separately when the museum requires it."
+      }
+    },
+    "suggestedMinutes": [
+      60,
+      90
+    ]
   },
   {
     "slug": "casa-das-ciencias",
@@ -178,13 +232,31 @@
       "gl": "Consulta por separado a sesión do planetario e a visita ás exposicións. O museo detalla cando as entradas se mercan na recepción e cando se reservan por Internet.",
       "es": "Consulta por separado la sesión del planetario y la visita a las exposiciones. El museo indica cuándo se compran en recepción y cuándo se reservan por internet.",
       "en": "Check the planetarium show separately from the exhibition visit. The museum explains when tickets are bought at reception and when they are booked online."
-    }
+    },
+    "localQuestion": {
+      "gl": {
+        "question": "O planetario está incluído na entrada?",
+        "answer": "A sesión leva suplemento e ten prazas limitadas. Escolle a sesión antes de repartir o tempo entre as plantas da exposición."
+      },
+      "es": {
+        "question": "¿El planetario está incluido en la entrada?",
+        "answer": "La sesión lleva suplemento y tiene plazas limitadas. Elige la sesión antes de repartir el tiempo entre las plantas de la exposición."
+      },
+      "en": {
+        "question": "Is the planetarium included in admission?",
+        "answer": "The show costs extra and has limited seats. Pick a session before dividing your time among the exhibition floors."
+      }
+    },
+    "suggestedMinutes": [
+      60,
+      90
+    ]
   },
   {
     "slug": "museo-belas-artes",
     "name": "Museo de Belas Artes da Coruña",
     "kind": "museum",
-    "address": "Rúa Zalaeta",
+    "address": "Rúa Zalaeta, 2 · 15002",
     "municipality": "A Coruña",
     "text": {
       "gl": "Parte do antigo convento das Capuchinas forma parte do museo. Comeza escollendo unhas poucas salas e deixa tempo para a colección de gravados de Goya.",
@@ -219,13 +291,31 @@
       "Praza de España",
       "Rúa Zalaeta",
       "Paseo do Orzán"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Cando podo entrar gratis sen desconto persoal?",
+        "answer": "A entrada pública é gratuíta os sábados pola tarde e os domingos pola mañá."
+      },
+      "es": {
+        "question": "¿Cuándo puedo entrar gratis sin descuento personal?",
+        "answer": "La entrada pública es gratuita los sábados por la tarde y los domingos por la mañana."
+      },
+      "en": {
+        "question": "When is entry free for everyone?",
+        "answer": "Public admission is free on Saturday afternoons and Sunday mornings."
+      }
+    },
+    "suggestedMinutes": [
+      60,
+      90
     ]
   },
   {
     "slug": "castelo-de-san-anton",
     "name": "Castelo de San Antón",
     "kind": "museum",
-    "address": "Paseo Alcalde Francisco Vázquez",
+    "address": "Paseo Alcalde Francisco Vázquez, 2A · 15001",
     "municipality": "A Coruña",
     "text": {
       "gl": "Entra pola pasarela para ver a relación entre a fortaleza e a entrada do porto. No museo arqueolóxico, busca a colección de ourivaría e deixa o paseo exterior para despois.",
@@ -259,6 +349,24 @@
       "O Parrote",
       "Paseo Alcalde Francisco Vázquez",
       "Castelo de San Antón"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Que vexo durante o peche por obras?",
+        "answer": "Fai o paseo polo Parrote e para na beira de terra, antes da pasarela. Desde alí vense os muros baixos e a canle do porto."
+      },
+      "es": {
+        "question": "¿Qué puedo ver durante el cierre por obras?",
+        "answer": "Pasea por el Parrote y detente en tierra, antes de la pasarela. Desde allí se ven los muros bajos y el canal del puerto."
+      },
+      "en": {
+        "question": "What can I see during the works closure?",
+        "answer": "Walk along O Parrote and stop on the mainland before the causeway. You can see the low walls and harbour channel from there."
+      }
+    },
+    "suggestedMinutes": [
+      20,
+      35
     ]
   },
   {
@@ -305,13 +413,31 @@
       "gl": "A entrada é gratuíta e os grupos precisan reserva. O Ministerio de Defensa publica os horarios especiais e os días de peche.",
       "es": "La entrada es gratuita y los grupos necesitan reserva. El Ministerio de Defensa publica los horarios especiales y los días de cierre.",
       "en": "Admission is free and groups must book. The Ministry of Defence posts special hours and closure dates."
-    }
+    },
+    "localQuestion": {
+      "gl": {
+        "question": "Hai que reservar se imos en grupo?",
+        "answer": "Si. Os grupos deben concertar a visita co museo aínda que a entrada sexa gratuíta."
+      },
+      "es": {
+        "question": "¿Hay que reservar si vamos en grupo?",
+        "answer": "Sí. Los grupos deben concertar la visita con el museo aunque la entrada sea gratuita."
+      },
+      "en": {
+        "question": "Do groups need to book?",
+        "answer": "Yes. Groups must book with the museum even though admission is free."
+      }
+    },
+    "suggestedMinutes": [
+      45,
+      75
+    ]
   },
   {
     "slug": "casa-museo-picasso",
     "name": "Casa Museo Picasso",
     "kind": "museum",
-    "address": "Rúa Payo Gómez",
+    "address": "Rúa Payo Gómez, 14 · 15004",
     "municipality": "A Coruña",
     "text": {
       "gl": "A vivenda onde Picasso pasou parte da infancia queda preto da praza de Pontevedra. Comeza polas salas domésticas e fíxate como a distribución do piso axuda a imaxinar a vida da familia na cidade.",
@@ -351,13 +477,31 @@
       "gl": "O museo está no segundo andar sen ascensor. Se as escaleiras condicionan a visita, podes conservar a parada na rúa Payo Gómez e seguir cara a Riazor.",
       "es": "El museo está en un segundo piso sin ascensor. Si las escaleras condicionan la visita, puedes mantener la parada en la calle Payo Gómez y continuar hacia Riazor.",
       "en": "The museum is on the second floor and has no lift. If stairs affect your visit, you can still stop on Rúa Payo Gómez and continue towards Riazor."
-    }
+    },
+    "localQuestion": {
+      "gl": {
+        "question": "A vivenda ten ascensor?",
+        "answer": "O piso da familia está no segundo andar sen ascensor. Se evitas as escaleiras, mantén a parada na fachada e continúa cara á praza de Pontevedra."
+      },
+      "es": {
+        "question": "¿La vivienda tiene ascensor?",
+        "answer": "El piso de la familia está en un segundo piso sin ascensor. Si evitas escaleras, detente ante la fachada y continúa hacia la plaza de Pontevedra."
+      },
+      "en": {
+        "question": "Is there a lift to the apartment?",
+        "answer": "The family apartment is on the second floor with no lift. If you avoid stairs, stop outside and continue towards Praza de Pontevedra."
+      }
+    },
+    "suggestedMinutes": [
+      25,
+      45
+    ]
   },
   {
     "slug": "casa-museo-emilia-pardo-bazan",
     "name": "Casa Museo Emilia Pardo Bazán",
     "kind": "museum",
-    "address": "Rúa Tabernas",
+    "address": "Rúa Tabernas, 11 · 15001",
     "municipality": "A Coruña",
     "text": {
       "gl": "A casa conserva espazos domésticos da escritora e comparte edificio coa Real Academia Galega. Combina as salas co paseo pola rúa Tabernas e a igrexa de Santiago.",
@@ -391,13 +535,31 @@
       "Igrexa de Santiago",
       "Rúa Tabernas",
       "Praza de María Pita"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Como distingo a casa museo doutras sedes culturais?",
+        "answer": "Busca o número 11 da rúa Tabernas. É a mesma sede da Real Academia Galega, preto da igrexa de Santiago."
+      },
+      "es": {
+        "question": "¿Cómo distingo la casa museo de otras sedes culturales?",
+        "answer": "Busca el número 11 de la calle Tabernas. Es la misma sede de la Real Academia Galega, cerca de la iglesia de Santiago."
+      },
+      "en": {
+        "question": "How do I distinguish the museum from other cultural venues?",
+        "answer": "Look for number 11 on Rúa Tabernas. It shares its building with the Royal Galician Academy and is near Santiago church."
+      }
+    },
+    "suggestedMinutes": [
+      30,
+      50
     ]
   },
   {
     "slug": "casa-museo-maria-pita",
     "name": "Casa Museo María Pita",
     "kind": "museum",
-    "address": "Rúa Ferrarías",
+    "address": "Rúa Ferrarías, 28 · 15001",
     "municipality": "A Coruña",
     "text": {
       "gl": "A casa museo sitúa a figura de María Pita no contexto da Coruña de finais do século XVI. Visita primeiro a exposición e despois vai á praza para ver como a cidade lembra a súa historia.",
@@ -432,6 +594,24 @@
       "Rúa Ferrarías",
       "Casa Museo María Pita",
       "Praza de María Pita"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "A casa museo está na praza de María Pita?",
+        "answer": "A exposición está no número 28 da rúa Ferrarías. A praza é outra parada do paseo e nela está a estatua."
+      },
+      "es": {
+        "question": "¿La casa museo está en la plaza de María Pita?",
+        "answer": "La exposición está en el número 28 de la calle Herrerías. La plaza es otra parada del paseo y allí está la estatua."
+      },
+      "en": {
+        "question": "Is the house museum on María Pita Square?",
+        "answer": "The exhibition is at number 28, Rúa Ferrarías. The square is a separate stop where you will find the statue."
+      }
+    },
+    "suggestedMinutes": [
+      30,
+      50
     ]
   },
   {
@@ -472,6 +652,24 @@
       "Rúa Rego de Auga",
       "Praza de María Pita",
       "O Parrote"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Como vexo a praza se chove?",
+        "answer": "Fai a primeira parada baixo os soportais e mira de fronte o pazo municipal. Cruza cara á estatua cando amaine."
+      },
+      "es": {
+        "question": "¿Cómo visito la plaza si llueve?",
+        "answer": "Haz la primera parada bajo los soportales y mira de frente el palacio municipal. Cruza hacia la estatua cuando amaine."
+      },
+      "en": {
+        "question": "How can I see the square in the rain?",
+        "answer": "Start under the arcades, which face City Hall. Cross towards the statue when the rain eases."
+      }
+    },
+    "suggestedMinutes": [
+      15,
+      30
     ]
   },
   {
@@ -513,6 +711,24 @@
       "Obelisco dos Cantóns",
       "Xardíns de Méndez Núñez",
       "A Mariña"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Podo incorporalos a un paseo do porto?",
+        "answer": "Si. Entra desde o Obelisco dos Cantóns, atravesa as avenidas arboradas e continúa cara á Mariña."
+      },
+      "es": {
+        "question": "¿Puedo incorporarlos a un paseo por el puerto?",
+        "answer": "Sí. Entra desde el Obelisco de los Cantones, atraviesa las avenidas arboladas y sigue hacia la Marina."
+      },
+      "en": {
+        "question": "Can I include the gardens in a harbour walk?",
+        "answer": "Yes. Enter from the Cantón obelisk, cross the tree-lined avenues and continue towards La Marina."
+      }
+    },
+    "suggestedMinutes": [
+      25,
+      45
     ]
   },
   {
@@ -553,6 +769,24 @@
       "Rúa de San Carlos",
       "Xardín de San Carlos",
       "Praza de Carlos I"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Que visito antes, a tumba ou o miradoiro?",
+        "answer": "Comeza pola tumba de John Moore no recinto e remata no bordo sobre o porto para ler a antiga posición defensiva."
+      },
+      "es": {
+        "question": "¿Qué visito primero, la tumba o el mirador?",
+        "answer": "Empieza por la tumba de John Moore y termina junto al borde sobre el puerto para entender la antigua posición defensiva."
+      },
+      "en": {
+        "question": "Should I see the tomb or the viewpoint first?",
+        "answer": "Start at John Moore’s tomb and finish at the edge above the harbour to understand the former defensive position."
+      }
+    },
+    "suggestedMinutes": [
+      15,
+      30
     ]
   },
   {
@@ -593,6 +827,24 @@
       "Glorieta de América",
       "Parque de Santa Margarida",
       "Casa das Ciencias"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Como combino o parque co planetario?",
+        "answer": "Se tes unha sesión con hora, sobe primeiro á Casa das Ciencias. Deixa a volta polos camiños e o estanque para despois."
+      },
+      "es": {
+        "question": "¿Cómo combino el parque con el planetario?",
+        "answer": "Si tienes una sesión con hora, sube primero a la Casa de las Ciencias. Deja para después los senderos y el estanque."
+      },
+      "en": {
+        "question": "How do I combine the park with the planetarium?",
+        "answer": "If you have a timed show, head uphill to Casa das Ciencias first. Save the paths and pond for afterwards."
+      }
+    },
+    "suggestedMinutes": [
+      35,
+      60
     ]
   },
   {
@@ -633,6 +885,24 @@
       "Eirís",
       "Parque de Eirís",
       "Eirís"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Como fago unha volta curta con vistas á ría?",
+        "answer": "Escolle a entrada que máis che conveña, sobe ata un claro e volve polo mesmo camiño para evitar unha baixada por outra vertente."
+      },
+      "es": {
+        "question": "¿Cómo hago una vuelta corta con vistas a la ría?",
+        "answer": "Elige la entrada que más te convenga, sube hasta un claro y vuelve por el mismo camino para evitar bajar por otra ladera."
+      },
+      "en": {
+        "question": "How can I take a short walk with estuary views?",
+        "answer": "Choose a convenient entrance, walk up to a clearing and return the same way to avoid descending another slope."
+      }
+    },
+    "suggestedMinutes": [
+      30,
+      60
     ]
   },
   {
@@ -673,6 +943,24 @@
       "Estadio de Riazor",
       "Paseo Marítimo de Riazor",
       "Praia do Orzán"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Podo continuar a Orzán sen pisar a area?",
+        "answer": "Si. Mantente no paseo marítimo e pasa polo tramo xunto ao rompeolas, entre os dous areais."
+      },
+      "es": {
+        "question": "¿Puedo seguir al Orzán sin pisar la arena?",
+        "answer": "Sí. Quédate en el paseo marítimo y pasa junto al rompeolas, entre los dos arenales."
+      },
+      "en": {
+        "question": "Can I walk to Orzán without stepping onto the sand?",
+        "answer": "Yes. Stay on the promenade and pass the breakwater between the two beaches."
+      }
+    },
+    "suggestedMinutes": [
+      25,
+      45
     ]
   },
   {
@@ -714,6 +1002,24 @@
       "Rompeolas de Riazor",
       "Paseo Marítimo do Orzán",
       "Praia do Matadoiro"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Onde xiro se só quero percorrer o Orzán?",
+        "answer": "Usa o rompeolas como límite cara a Riazor e escolle o acceso ao Matadoiro como extremo oposto do paseo."
+      },
+      "es": {
+        "question": "¿Dónde doy la vuelta si solo quiero recorrer el Orzán?",
+        "answer": "Usa el rompeolas como límite hacia Riazor y el acceso al Matadero como extremo opuesto del paseo."
+      },
+      "en": {
+        "question": "Where should I turn around if I only want to walk along Orzán?",
+        "answer": "Use the breakwater as your Riazor-side limit and the Matadoiro access as the other end of the walk."
+      }
+    },
+    "suggestedMinutes": [
+      20,
+      40
     ]
   },
   {
@@ -754,6 +1060,24 @@
       "Praia do Orzán",
       "Praia do Matadoiro",
       "Domus"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Pago a pena baixar cando a marea está alta?",
+        "answer": "Comeza no paseo alto. Se a auga ocupa a parte da area á que queres chegar, queda arriba e continúa cara á Domus."
+      },
+      "es": {
+        "question": "¿Merece la pena bajar con marea alta?",
+        "answer": "Empieza en el paseo alto. Si el agua cubre la parte de la arena a la que quieres llegar, quédate arriba y sigue hacia la Domus."
+      },
+      "en": {
+        "question": "Is it worth going down at high tide?",
+        "answer": "Start on the upper promenade. If the water covers the part of the sand you want to reach, stay up top and continue towards Domus."
+      }
+    },
+    "suggestedMinutes": [
+      10,
+      25
     ]
   },
   {
@@ -794,6 +1118,24 @@
       "Av. de Navarra",
       "Praia das Lapas",
       "Torre de Hércules"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Onde fotografar xuntas a praia e a torre?",
+        "answer": "Para no acceso alto desde a avenida de Navarra. Podes encadrar a enseada e o faro sen baixar á area."
+      },
+      "es": {
+        "question": "¿Dónde fotografío juntas la playa y la torre?",
+        "answer": "Detente en el acceso alto desde la avenida de Navarra. Puedes encuadrar la ensenada y el faro sin bajar a la arena."
+      },
+      "en": {
+        "question": "Where can I photograph the beach and tower together?",
+        "answer": "Stop at the upper approach from Avenida de Navarra. You can frame the cove and lighthouse without going down to the sand."
+      }
+    },
+    "suggestedMinutes": [
+      20,
+      35
     ]
   },
   {
@@ -834,6 +1176,24 @@
       "Rúa San Amaro",
       "Praia de San Amaro",
       "Península da Torre de Hércules"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Como combino San Amaro e a Torre de Hércules?",
+        "answer": "Fai a parada na enseada e remata no paseo costeiro cara á península. Marca a torre como destino á parte se queres subir á explanada."
+      },
+      "es": {
+        "question": "¿Cómo combino San Amaro y la Torre de Hércules?",
+        "answer": "Haz la parada en la ensenada y termina por el paseo costero hacia la península. Marca la torre como destino aparte si quieres subir a la explanada."
+      },
+      "en": {
+        "question": "How do I combine San Amaro with the Tower of Hercules?",
+        "answer": "Stop at the cove, then follow the coastal path towards the headland. Set the tower as a separate destination if you plan to go up to its forecourt."
+      }
+    },
+    "suggestedMinutes": [
+      25,
+      40
     ]
   },
   {
@@ -874,6 +1234,24 @@
       "Os Castros",
       "Paseo da Praia de Oza",
       "Praia de Oza"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "É a mesma baía ca Riazor?",
+        "answer": "Oza mira á ría e á costa de Oleiros. Para chegar directamente, busca a praia polo nome e toma Os Castros como referencia."
+      },
+      "es": {
+        "question": "¿Está en la misma bahía que Riazor?",
+        "answer": "Oza mira a la ría y a la costa de Oleiros. Para llegar directamente, busca la playa por su nombre y toma Os Castros como referencia."
+      },
+      "en": {
+        "question": "Is it in the same bay as Riazor?",
+        "answer": "Oza faces the estuary and the Oleiros shore. To get there directly, look up the beach by name and use Os Castros as a landmark."
+      }
+    },
+    "suggestedMinutes": [
+      25,
+      45
     ]
   },
   {
@@ -914,6 +1292,24 @@
       "Paseo Marítimo de Labañou",
       "Obelisco Millennium",
       "Pé do Monte de San Pedro"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Como o distingo do Obelisco dos Cantóns?",
+        "answer": "O Millennium é o monumento de Labañou xunto ao mar. Para velo de preto, busca a súa ficha no paseo marítimo."
+      },
+      "es": {
+        "question": "¿Cómo lo distingo del Obelisco de los Cantones?",
+        "answer": "El Millennium es el monumento de Labañou junto al mar. Para verlo de cerca, busca su ficha en el paseo marítimo."
+      },
+      "en": {
+        "question": "How do I distinguish it from the Cantón obelisk?",
+        "answer": "Millennium is the seafront monument in Labañou. Search for it by name on the promenade to get a closer look."
+      }
+    },
+    "suggestedMinutes": [
+      10,
+      25
     ]
   },
   {
@@ -954,6 +1350,24 @@
       "Cantón Grande",
       "Obelisco dos Cantóns",
       "Xardíns de Méndez Núñez"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Onde quedamos para ir aos xardíns?",
+        "answer": "Quedade na beirarrúa do Cantón Grande, a carón do reloxo. Desde alí tedes a entrada aos xardíns de Méndez Núñez."
+      },
+      "es": {
+        "question": "¿Dónde quedamos para ir a los jardines?",
+        "answer": "Quedad en la acera del Cantón Grande, junto al reloj. Desde allí tenéis la entrada a los jardines de Méndez Núñez."
+      },
+      "en": {
+        "question": "Where should we meet before visiting the gardens?",
+        "answer": "Meet on the Cantón Grande pavement by the clock. The entrance to Méndez Núñez Gardens is close by."
+      }
+    },
+    "suggestedMinutes": [
+      10,
+      20
     ]
   },
   {
@@ -994,6 +1408,24 @@
       "O Parrote",
       "Igrexa de Santiago",
       "Rúa Tabernas"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Que vexo se hai un oficio?",
+        "answer": "Observa a portada desde o outro lado da rúa e continúa cara a Tabernas. Deixa libre o acceso ao templo."
+      },
+      "es": {
+        "question": "¿Qué puedo ver si hay un oficio?",
+        "answer": "Observa la portada desde el otro lado de la calle y sigue hacia Tabernas. Deja libre el acceso al templo."
+      },
+      "en": {
+        "question": "What can I see if a service is taking place?",
+        "answer": "Look at the portal from across the street and continue towards Tabernas. Keep the entrance clear."
+      }
+    },
+    "suggestedMinutes": [
+      10,
+      25
     ]
   },
   {
@@ -1035,6 +1467,24 @@
       "Praza de Santa María",
       "Colexiata de Santa María do Campo",
       "O Parrote"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Onde vexo á vez a portada e o rosetón?",
+        "answer": "Retrocede ata o bordo da praza de Santa María. Para os relevos, achégate despois á portada sen quedar no paso."
+      },
+      "es": {
+        "question": "¿Dónde veo a la vez la portada y el rosetón?",
+        "answer": "Retrocede hasta el borde de la plaza de Santa María. Para los relieves, acércate luego a la portada sin quedarte en el paso."
+      },
+      "en": {
+        "question": "Where can I see the doorway and rose window together?",
+        "answer": "Step back to the edge of Praza de Santa María. Then approach the doorway for the reliefs, keeping the passage clear."
+      }
+    },
+    "suggestedMinutes": [
+      15,
+      25
     ]
   },
   {
@@ -1080,7 +1530,25 @@
       "gl": "Organiza a visita na praza. A porta e o relevo pódense ver desde o exterior do convento de clausura.",
       "es": "Organiza la visita en la plaza. La puerta y el relieve se pueden ver desde fuera del convento de clausura.",
       "en": "Plan to visit the square. You can see the doorway and relief from outside the enclosed convent."
-    }
+    },
+    "localQuestion": {
+      "gl": {
+        "question": "Pódese entrar no convento?",
+        "answer": "A parada faise na praza pública. Desde alí vense o cruceiro, a porta e o relevo do Xuízo Final."
+      },
+      "es": {
+        "question": "¿Se puede entrar en el convento?",
+        "answer": "La parada se hace en la plaza pública. Desde allí se ven el crucero, la puerta y el relieve del Juicio Final."
+      },
+      "en": {
+        "question": "Can I go inside the convent?",
+        "answer": "Visit the public square. From there you can see the stone cross, doorway and Last Judgment relief."
+      }
+    },
+    "suggestedMinutes": [
+      10,
+      20
+    ]
   },
   {
     "slug": "teatro-rosalia-de-castro",
@@ -1121,6 +1589,24 @@
       "Praza de María Pita",
       "Rúa Rego de Auga",
       "Teatro Rosalía de Castro"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Por onde chego se saio da praza de María Pita?",
+        "answer": "Toma a rúa peonil de Rego de Auga. Para unha función, busca a porta na entrada e deixa tempo por se hai cola."
+      },
+      "es": {
+        "question": "¿Por dónde llego si salgo de la plaza de María Pita?",
+        "answer": "Toma la calle peatonal de Rego de Auga. Para una función, busca la puerta en la entrada y deja tiempo por si hay cola."
+      },
+      "en": {
+        "question": "How do I arrive from María Pita Square?",
+        "answer": "Take pedestrianised Rúa Rego de Auga. For a show, check the door on your ticket and leave time for a queue."
+      }
+    },
+    "suggestedMinutes": [
+      10,
+      20
     ]
   },
   {
@@ -1162,13 +1648,31 @@
       "Glorieta de América",
       "Palacio da Ópera",
       "Parque de Santa Margarida"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Podo pasear polo parque antes dun concerto?",
+        "answer": "Si. Comeza pola Glorieta de América, pero deixa a subida longa para outro momento se vas xusto para a apertura da sala."
+      },
+      "es": {
+        "question": "¿Puedo pasear por el parque antes de un concierto?",
+        "answer": "Sí. Empieza por la glorieta de América, pero deja la subida larga para otro momento si vas justo para la apertura de la sala."
+      },
+      "en": {
+        "question": "Can I walk through the park before a concert?",
+        "answer": "Yes. Start at Glorieta de América, but save the longer uphill walk for another time if the venue is about to open."
+      }
+    },
+    "suggestedMinutes": [
+      10,
+      20
     ]
   },
   {
     "slug": "mercado-de-san-agustin",
     "name": "Mercado de San Agustín",
     "kind": "market",
-    "address": "Praza de San Agustín",
+    "address": "Praza de San Agustín, 1 · 15001",
     "municipality": "A Coruña",
     "text": {
       "gl": "Mira desde a praza a cuberta curva do mercado antes de entrar. Dentro, dá unha volta polos postos para comparar a oferta e deixa os corredores libres nas horas de compra.",
@@ -1203,6 +1707,24 @@
       "Praza de San Agustín",
       "Mercado de San Agustín",
       "Praza de María Pita"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Onde se aprecia mellor a cuberta?",
+        "answer": "Comeza na praza para ver o perfil exterior. Despois percorre a nave central e mira como a cuberta salva o espazo sobre os postos."
+      },
+      "es": {
+        "question": "¿Dónde se aprecia mejor la cubierta?",
+        "answer": "Empieza en la plaza para ver el perfil exterior. Luego recorre la nave central y mira cómo la cubierta salva el espacio sobre los puestos."
+      },
+      "en": {
+        "question": "Where can I best see the roof?",
+        "answer": "Start from the square for the outline. Then walk through the central hall to see how the roof spans the stalls."
+      }
+    },
+    "suggestedMinutes": [
+      25,
+      45
     ]
   },
   {
@@ -1244,6 +1766,24 @@
       "Praia de Riazor",
       "Rúa Manuel Murguía",
       "Estadio ABANCA-RIAZOR"
+    ],
+    "localQuestion": {
+      "gl": {
+        "question": "Que referencia uso para non rodear o estadio en día de partido?",
+        "answer": "Busca na entrada o número de porta e a bancada antes de saír de Riazor. Usa a rúa Manuel Murguía para orientarte."
+      },
+      "es": {
+        "question": "¿Qué referencia uso para no rodear el estadio el día de partido?",
+        "answer": "Busca en la entrada el número de puerta y la grada antes de salir de Riazor. Usa la calle Manuel Murguía para orientarte."
+      },
+      "en": {
+        "question": "How can I avoid circling the stadium on match day?",
+        "answer": "Check the gate number and stand on your ticket before leaving Riazor Beach. Use Rúa Manuel Murguía to get your bearings."
+      }
+    },
+    "suggestedMinutes": [
+      20,
+      35
     ]
   },
   {
@@ -1289,6 +1829,24 @@
       "gl": "Se queres acceder á planta alta, consulta o horario do CEIDA e distingue a súa visita guiada do percorrido exterior pola illa.",
       "es": "Si quieres acceder a la planta alta, consulta el horario del CEIDA y distingue su visita guiada del recorrido exterior por la isla.",
       "en": "For the upper floor, check CEIDA’s opening hours and distinguish its guided visits from a walk around the island."
-    }
+    },
+    "localQuestion": {
+      "gl": {
+        "question": "O castelo está no centro da Coruña?",
+        "answer": "Está en Santa Cruz, Oleiros, na outra beira da ría. Navega ao porto de Santa Cruz e chega á illa pola pasarela."
+      },
+      "es": {
+        "question": "¿El castillo está en el centro de A Coruña?",
+        "answer": "Está en Santa Cruz, Oleiros, en la otra orilla de la ría. Navega al puerto de Santa Cruz y llega a la isla por la pasarela."
+      },
+      "en": {
+        "question": "Is the castle in central A Coruña?",
+        "answer": "It is in Santa Cruz, Oleiros, on the other side of the estuary. Navigate to Santa Cruz harbour and use the footbridge to reach the island."
+      }
+    },
+    "suggestedMinutes": [
+      35,
+      60
+    ]
   }
 ]
