@@ -9,7 +9,7 @@ type SocialContent = Pick<Content, 'metaTitle' | 'metaDescription' | 'ogTitle' |
 
 type Props = { locale: Locale } & (
   | { path: string; content: Content; relatedPark?: never }
-  | { path?: never; content: SocialContent; relatedPark: { slug: string; name: string; source: string } }
+  | { path?: never; content: SocialContent; relatedPark: { slug: string; name: string; source: string; schemaType?: string; photo?: string } }
 );
 
 const { locale, content, relatedPark } = Astro.props;
@@ -17,7 +17,7 @@ const path = relatedPark ? `${pagePath(locale)}${relatedPark.slug}/` : Astro.pro
 
 const siteUrl = Astro.site?.toString().replace(/\/$/, '') || `https://${DOMAIN_NAME}`;
 const canonical = `${siteUrl}${path}`;
-const ogImage = `${siteUrl}/og-cover.png`;
+const ogImage = `${siteUrl}${relatedPark?.photo ?? '/og-cover.png'}`;
 const meta = localeMeta[locale];
 
 const alternates = hreflangAlternates(siteUrl, relatedPark?.slug);
@@ -30,7 +30,7 @@ const attractionJsonLd = relatedPark
       url: canonical,
       name: content.metaTitle,
       inLanguage: locale,
-      about: { '@type': 'Park', '@id': `${siteUrl}/${relatedPark.slug}/#park`, name: relatedPark.name },
+      about: { '@type': relatedPark.schemaType ?? 'Park', '@id': `${siteUrl}/${relatedPark.slug}/#${relatedPark.schemaType ? 'place' : 'park'}`, name: relatedPark.name },
       citation: relatedPark.source
     }
   : attractionSchema(canonical, ogImage);
@@ -64,6 +64,8 @@ const faqJsonLd = Astro.props.relatedPark ? undefined : faqSchema(Astro.props.co
   <meta name="twitter:title" content={content.twitterTitle} />
   <meta name="twitter:description" content={content.twitterDescription} />
   {!relatedPark && <meta name="twitter:image" content={ogImage} />}
+
+  {relatedPark?.photo && <meta property="og:image" content={ogImage} />}
 
   <!-- PWA -->
   <link rel="manifest" href="/manifest.webmanifest" />

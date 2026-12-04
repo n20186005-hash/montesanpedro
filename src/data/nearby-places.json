@@ -1,0 +1,627 @@
+[
+  {
+    "slug": "torre-de-hercules",
+    "name": "Torre de Hércules",
+    "kind": "lighthouse",
+    "address": "Av. de Navarra",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "Comeza pola explanada para distinguir o faro e o seu basamento; o paseo exterior permite ver a torre antes de decidir se sobes. Desde As Lapas podes encadrar a torre coa enseada.",
+      "es": "Empieza en la explanada para distinguir el faro y su basamento; el paseo exterior permite verlo antes de decidir si subes. Desde As Lapas puedes encuadrar la torre con la ensenada.",
+      "en": "Start on the forecourt for a clear look at the lighthouse and its base before deciding whether to climb. From As Lapas you can frame the tower above the cove."
+    },
+    "source": "https://www.torredeherculesacoruna.com/torre/es/visitas/tarifas-y-horarios",
+    "photo": "/images/nearby/torre-de-hercules.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Torre_de_H%C3%A9rcules_2023.jpg",
+    "detail": {
+      "gl": "Se levas pouco tempo, escolle entre a subida á torre e o paseo completo ao redor da península; ambos saen da mesma explanada.",
+      "es": "Si vas con poco tiempo, elige entre subir a la torre y recorrer la península; ambos planes parten de la explanada.",
+      "en": "With limited time, choose between the tower climb and a longer walk around the headland. Both start at the forecourt."
+    }
+  },
+  {
+    "slug": "aquarium-finisterrae",
+    "name": "Aquarium Finisterrae",
+    "kind": "museum",
+    "address": "Paseo Marítimo Alcalde Francisco Vázquez",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "A visita segue o Atlántico baixo cuberto: deixa tempo para a sala Nautilus e para mirar as focas desde a zona exterior aberta ao público. Ao saír, podes continuar cara á Torre de Hércules.",
+      "es": "La visita sigue el Atlántico bajo techo: reserva tiempo para la sala Nautilus y para observar las focas desde la zona exterior abierta al público. Al salir, puedes seguir hacia la Torre de Hércules.",
+      "en": "Explore the Atlantic indoors, allowing time for the Nautilus room and the public outdoor seal viewing area. Continue towards the Tower of Hercules afterwards."
+    },
+    "source": "https://www.coruna.gal/mc2/es/detalle-contenido-texto/horarios-y-precios/contenido/1453914882388?argIdioma=es",
+    "photo": "/images/nearby/aquarium-finisterrae.jpg",
+    "photoSource": "https://www.easyviajar.com/noticias/noticia-2652",
+    "operator": "Museos Científicos Coruñeses · Concello da Coruña",
+    "detail": {
+      "gl": "Se vas con nenos, facede primeiro os tanques que máis lles interesen e deixade a parte exterior para o momento de mellor tempo.",
+      "es": "Con niños, empezad por los tanques que más les interesen y reservad el exterior para el momento de mejor tiempo.",
+      "en": "With children, visit the tanks they are most interested in first and save the outdoor section for the best spell of weather."
+    }
+  },
+  {
+    "slug": "domus",
+    "name": "Domus",
+    "kind": "museum",
+    "address": "Rúa Ángel Rebollo",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "A fachada curva de pedra domina este tramo do paseo. Dentro, os módulos interactivos sobre o corpo humano prestan para unha visita en familia: escollede primeiro os que máis vos interesen.",
+      "es": "La fachada curva de piedra domina este tramo del paseo. Dentro, los módulos interactivos sobre el cuerpo humano dan para una visita en familia: elegid primero los que más os interesen.",
+      "en": "The curved stone facade stands above the seafront. Inside, the hands-on exhibits about the human body make a good family stop. Let the children pick a few activities to try first."
+    },
+    "source": "https://www.coruna.gal/mc2/es/detalle-contenido-texto/horarios-y-precios/contenido/1453914882388?argIdioma=es",
+    "photo": "/images/nearby/domus.jpg",
+    "photoSource": "https://www.traveler.es/viajes-urbanos/articulos/mejor-ciudad-coruna-vigo/10346",
+    "operator": "Museos Científicos Coruñeses · Concello da Coruña",
+    "detail": {
+      "gl": "A fachada e a escalinata vense ben desde o paseo; para entrar, segue o acceso sinalizado na rúa Ángel Rebollo.",
+      "es": "La fachada y la escalinata se ven bien desde el paseo; para entrar, sigue el acceso señalizado en la calle Ángel Rebollo.",
+      "en": "The promenade has a clear view of the facade and steps. Follow the signed approach on Rúa Ángel Rebollo for the entrance."
+    }
+  },
+  {
+    "slug": "casa-das-ciencias",
+    "name": "Casa das Ciencias",
+    "kind": "museum",
+    "address": "Parque de Santa Margarida",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "O planetario ocupa a parte alta da Casa das Ciencias. Escolle a sesión que che interese antes de organizar os experimentos e deixa ao saír tempo para baixar polo parque.",
+      "es": "El planetario ocupa la parte alta de la Casa de las Ciencias. Elige la sesión que te interese antes de organizar los experimentos y deja tiempo para bajar por el parque al salir.",
+      "en": "The planetarium occupies the upper part of the science museum. Pick a show before planning time for the experiments, then take the paths down through the park."
+    },
+    "source": "https://www.coruna.gal/mc2/es/detalle-contenido-texto/horarios-y-precios/contenido/1453914882388?argIdioma=es",
+    "photo": "/images/nearby/casa-das-ciencias.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Casa_das_Ciencias.001_-_A_Coru%C3%B1a.jpg",
+    "operator": "Museos Científicos Coruñeses · Concello da Coruña",
+    "detail": {
+      "gl": "Se só queres ver unha proxección, comproba o idioma e a idade recomendada da sesión antes de subir polo parque.",
+      "es": "Si solo quieres ver una proyección, comprueba el idioma y la edad recomendada de la sesión antes de subir por el parque.",
+      "en": "If you are mainly going for a show, check its language and recommended age before walking up through the park."
+    }
+  },
+  {
+    "slug": "museo-belas-artes",
+    "name": "Museo de Belas Artes da Coruña",
+    "kind": "museum",
+    "address": "Rúa Zalaeta",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "Parte do antigo convento das Capuchinas forma parte do museo. Comeza escollendo unhas poucas salas e deixa tempo para a colección de gravados de Goya.",
+      "es": "Parte del antiguo convento de las Capuchinas forma parte del museo. Empieza eligiendo unas pocas salas y deja tiempo para la colección de grabados de Goya.",
+      "en": "Part of the former Capuchin convent is incorporated into the museum. Pick a few galleries for a first visit and allow time for the collection of Goya prints."
+    },
+    "source": "https://es.wikipedia.org/wiki/Museo_de_Bellas_Artes_de_La_Coru%C3%B1a",
+    "photo": "/images/nearby/museo-belas-artes.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:A_Coru%C3%B1a_-_Museo_de_Bellas_Artes_1.JPG",
+    "detail": {
+      "gl": "Alterna as salas de pintura coas de obra gráfica; pola rúa Zalaeta podes enlazar despois co paseo do Orzán.",
+      "es": "Alterna las salas de pintura con las de obra gráfica; por la calle Zalaeta puedes enlazar después con el paseo del Orzán.",
+      "en": "Alternate painting galleries with works on paper, then use Rúa Zalaeta to continue towards the Orzán promenade."
+    }
+  },
+  {
+    "slug": "castelo-de-san-anton",
+    "name": "Castelo de San Antón",
+    "kind": "museum",
+    "address": "Paseo Alcalde Francisco Vázquez",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "Entra pola pasarela para ver a relación entre a fortaleza e a entrada do porto. No museo arqueolóxico, busca a colección de ourivaría e deixa o paseo exterior para despois.",
+      "es": "Entra por la pasarela para ver la relación entre la fortaleza y la entrada del puerto. En el museo arqueológico, busca la colección de orfebrería y deja el paseo exterior para después.",
+      "en": "Approach along the causeway to see how the fortress guarded the harbour entrance. Look for the goldwork in the archaeology museum, then walk along the waterfront afterwards."
+    },
+    "source": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/a-coruna-in-3-days?argIdioma=es",
+    "photo": "/images/nearby/castelo-de-san-anton.jpg",
+    "photoSource": "https://media-cdn.sygictraveldata.com/media/800x600/612664395a40232133447d33247d3832363137343836",
+    "detail": {
+      "gl": "A vista desde terra deixa ver a planta baixa contra a auga. Deixa a fotografía para a volta se tes unha entrada con hora.",
+      "es": "Desde tierra se aprecia la parte baja del castillo junto al agua. Deja las fotos para el regreso si tienes entrada con hora.",
+      "en": "The shore gives a good view of the lower walls against the water. Save that photo stop for the return if you have timed admission."
+    }
+  },
+  {
+    "slug": "museo-militar",
+    "name": "Museo Histórico Militar da Coruña",
+    "kind": "museum",
+    "address": "Praza de Carlos I",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "O museo está na Cidade Vella, entre o xardín de San Carlos e o Parrote. Na colección, compara uniformes e instrumentos de distintas épocas para entender como cambiou a vida militar.",
+      "es": "El museo está en la Ciudad Vieja, entre el jardín de San Carlos y el Parrote. En la colección, compara uniformes e instrumentos de distintas épocas para entender cómo cambió la vida militar.",
+      "en": "The museum sits in the Old Town between San Carlos Garden and the Parrote waterfront. Compare uniforms and instruments from different periods to see how military life changed."
+    },
+    "source": "https://museo-histrico-militar.wheree.com/",
+    "photo": "/images/nearby/museo-militar.jpg",
+    "photoSource": "https://museo-histrico-militar.wheree.com/",
+    "detail": {
+      "gl": "O xardín de San Carlos está preto e permite continuar a visita ao patrimonio militar ao aire libre, coa tumba de John Moore.",
+      "es": "El jardín de San Carlos queda cerca y permite continuar al aire libre con la historia militar en la tumba de John Moore.",
+      "en": "Nearby San Carlos Garden extends the military history visit outdoors at John Moore's tomb."
+    }
+  },
+  {
+    "slug": "casa-museo-picasso",
+    "name": "Casa Museo Picasso",
+    "kind": "museum",
+    "address": "Rúa Payo Gómez",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "A vivenda onde Picasso pasou parte da infancia queda preto da praza de Pontevedra. Comeza polas salas domésticas e fíxate como a distribución do piso axuda a imaxinar a vida da familia na cidade.",
+      "es": "La vivienda donde Picasso pasó parte de su infancia queda cerca de la plaza de Pontevedra. Empieza por las estancias domésticas y fíjate en cómo la distribución del piso ayuda a imaginar la vida de la familia en la ciudad.",
+      "en": "The flat where Picasso spent part of his childhood is near Praza de Pontevedra. Start in the domestic rooms and notice how the layout helps explain the family's daily life in the city."
+    },
+    "source": "https://www.spain.info/en/discover-spain/picasso-route-coruna/",
+    "photo": "/images/nearby/casa-museo-picasso.jpg",
+    "photoSource": "https://www.spain.info/en/discover-spain/picasso-route-coruna/",
+    "detail": {
+      "gl": "Continúa pola praza de Pontevedra cara a Riazor se queres rematar a visita cun paseo ao mar.",
+      "es": "Continúa por la plaza de Pontevedra hacia Riazor si quieres terminar la visita con un paseo junto al mar.",
+      "en": "Walk via Praza de Pontevedra to Riazor to finish the visit by the sea."
+    }
+  },
+  {
+    "slug": "casa-museo-emilia-pardo-bazan",
+    "name": "Casa Museo Emilia Pardo Bazán",
+    "kind": "museum",
+    "address": "Rúa Tabernas",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "A casa conserva espazos domésticos da escritora e comparte edificio coa Real Academia Galega. Combina as salas co paseo pola rúa Tabernas e a igrexa de Santiago.",
+      "es": "La casa conserva espacios domésticos de la escritora y comparte edificio con la Real Academia Galega. Combina las salas con un paseo por la calle Tabernas y la iglesia de Santiago.",
+      "en": "The writer's former home preserves domestic rooms and shares the building with the Royal Galician Academy. Pair the visit with a stroll along Rúa Tabernas to Santiago church."
+    },
+    "source": "https://academia.gal/casa-museo-emilia-pardo-bazan",
+    "photo": "/images/nearby/casa-museo-emilia-pardo-bazan.jpg",
+    "photoSource": "https://www.farodevigo.es/sociedad/2021/07/13/reforma-rag-obligara-mover-legado-54967802.html",
+    "operator": "Real Academia Galega",
+    "detail": {
+      "gl": "Para un percorrido literario curto, busca primeiro a entrada da casa na rúa Tabernas e regresa por María Pita.",
+      "es": "Para un recorrido literario corto, localiza primero la casa en la calle Tabernas y regresa por María Pita.",
+      "en": "For a short literary walk, start at the house on Rúa Tabernas and return through María Pita."
+    }
+  },
+  {
+    "slug": "casa-museo-maria-pita",
+    "name": "Casa Museo María Pita",
+    "kind": "museum",
+    "address": "Rúa Ferrarías",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "A casa museo sitúa a figura de María Pita no contexto da Coruña de finais do século XVI. Visita primeiro a exposición e despois vai á praza para ver como a cidade lembra a súa historia.",
+      "es": "La casa museo sitúa a María Pita en la Coruña de finales del siglo XVI. Visita primero la exposición y después ve a la plaza para ver cómo la ciudad recuerda su historia.",
+      "en": "The museum places María Pita in the context of late sixteenth-century A Coruña. See the exhibition first, then walk to the square to see how the city commemorates her."
+    },
+    "source": "https://www.minube.com/rincon/casa-museo-de-maria-pita-a71621",
+    "photo": "/images/nearby/casa-museo-maria-pita.jpg",
+    "photoSource": "https://www.minube.com/rincon/casa-museo-de-maria-pita-a71621",
+    "detail": {
+      "gl": "Busca o museo na rúa Ferrarías: a estatua da praza é outro destino e queda para a segunda parada.",
+      "es": "Busca el museo en la calle Ferrarías; la estatua de la plaza queda para la segunda parada.",
+      "en": "Use Rúa Ferrarías for the museum and save the statue in the square for your second stop."
+    }
+  },
+  {
+    "slug": "praza-de-maria-pita",
+    "name": "Praza de María Pita",
+    "kind": "square",
+    "address": "Praza de María Pita",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "Desde os soportais vese de fronte a fachada do Concello. Cruza ata a estatua de María Pita e sae por unha das rúas da Cidade Vella para continuar a pé.",
+      "es": "Desde los soportales se ve de frente la fachada del Ayuntamiento. Cruza hasta la estatua de María Pita y sal por una de las calles de la Ciudad Vieja para seguir a pie.",
+      "en": "The arcades face the ornate City Hall facade. Cross to the statue of María Pita, then use one of the Old Town streets to continue on foot."
+    },
+    "source": "https://es.wikipedia.org/wiki/Plaza_de_Mar%C3%ADa_Pita",
+    "photo": "/images/nearby/praza-de-maria-pita.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Plaza_A_Coru%C3%B1a.JPG",
+    "detail": {
+      "gl": "Para fotografar a fachada enteira, sitúate no lado dos soportais e deixa libre o paso cara ás terrazas.",
+      "es": "Para fotografiar la fachada entera, sitúate en el lado de los soportales y deja libre el paso hacia las terrazas.",
+      "en": "Frame the whole facade from the arcade side, keeping access to the terraces clear."
+    }
+  },
+  {
+    "slug": "xardins-de-mendez-nunez",
+    "name": "Xardíns de Méndez Núñez",
+    "kind": "garden",
+    "address": "Os Cantóns",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "Os xardíns discorren entre Os Cantóns e a zona portuaria. Pasa dos paseos arborados ao reloxo floral e busca os monumentos entre as zonas de descanso.",
+      "es": "Los jardines discurren entre los Cantones y la zona portuaria. Pasa de los paseos arbolados al reloj floral y busca los monumentos entre las zonas de descanso.",
+      "en": "The gardens run between Os Cantóns and the harbour district. Follow the shaded paths to the floral clock and look for monuments between the seating areas."
+    },
+    "source": "https://www.coruna.gal/medioambiente/es/sectores-ambientales/espacios-verdes?argIdioma=es",
+    "photo": "/images/nearby/xardins-de-mendez-nunez.jpg",
+    "photoSource": "https://www.elespanol.com/quincemil/cultura/conoce-tu-ciudad/20221207/jardines-mendez-nunez-coruna-galeria-aire-libre/724178097_0.html",
+    "detail": {
+      "gl": "Atravesa os xardíns de extremo a extremo se vas cara á Mariña; para unha pausa curta, quédate nos bancos dos paseos interiores.",
+      "es": "Atraviesa los jardines de extremo a extremo si vas hacia la Marina; para una pausa breve, quédate en los bancos de los paseos interiores.",
+      "en": "Walk the length of the gardens if you are headed to La Marina. For a shorter pause, use the benches along the inner paths."
+    }
+  },
+  {
+    "slug": "xardin-de-san-carlos",
+    "name": "Xardín de San Carlos",
+    "kind": "garden",
+    "address": "Rúa de San Carlos",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "Este xardín aséntase sobre unha antiga fortificación. Pasa pola tumba de John Moore e remata na beira do xardín, desde onde se entende a súa posición sobre o porto.",
+      "es": "El jardín se asienta sobre una antigua fortificación. Pasa por la tumba de John Moore y termina junto al borde del jardín para entender su posición sobre el puerto.",
+      "en": "The garden occupies a former fortification. Walk past John Moore's tomb and finish at the edge of the garden to see its position above the harbour."
+    },
+    "source": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/the-essentials",
+    "photo": "/images/nearby/xardin-de-san-carlos.jpg",
+    "photoSource": "https://www.coruna.gal/IMG/P_Suceso_1453604241916_1099934327828_1200_1280_U_412725ce9dca935fdddffb97efa0effe.png",
+    "detail": {
+      "gl": "Ao saír, enlaza coa praza de Carlos I para entrar no Museo Histórico Militar ou baixa cara ao Parrote para seguir xunto á auga.",
+      "es": "Al salir, enlaza con la plaza de Carlos I para entrar en el Museo Histórico Militar o baja hacia el Parrote para seguir junto al agua.",
+      "en": "Continue via Praza de Carlos I for the Military Museum or descend towards Parrote for the waterfront."
+    }
+  },
+  {
+    "slug": "parque-de-santa-margarida",
+    "name": "Parque de Santa Margarida",
+    "kind": "garden",
+    "address": "Parque de Santa Margarida",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "As sendas soben ata a Casa das Ciencias entre arborado e espazos abertos. Se o teu plan é o planetario, escolle a entrada que mellor encaixe coa túa ruta e usa o parque para a volta.",
+      "es": "Los senderos suben entre arbolado y espacios abiertos hasta la Casa de las Ciencias. Si vas al planetario, elige la entrada que mejor encaje con tu ruta y aprovecha el parque para la vuelta.",
+      "en": "Paths climb through trees and open spaces to the science museum. If you have a planetarium booking, choose an entrance that suits your approach and leave the park walk for afterwards."
+    },
+    "source": "https://www.coruna.gal/medioambiente/es/sectores-ambientales/espacios-verdes?argIdioma=es",
+    "photo": "/images/nearby/parque-de-santa-margarida.jpg",
+    "photoSource": "https://volandosinfiltrosstravel.files.wordpress.com/2021/07/portada-santa-margarita.jpg",
+    "detail": {
+      "gl": "O parque ten desnivel; usa a Casa das Ciencias como referencia para escoller que parte do percorrido queres facer costa arriba.",
+      "es": "El parque tiene desnivel; usa la Casa de las Ciencias como referencia para decidir qué tramo quieres hacer cuesta arriba.",
+      "en": "The park slopes. Use the science museum as a landmark to choose which stretch you want to walk uphill."
+    }
+  },
+  {
+    "slug": "parque-de-eiris",
+    "name": "Parque de Eirís",
+    "kind": "garden",
+    "address": "Eirís",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "A zona alta abre vistas á ría da Coruña. Para un paseo curto, escolle un dos camiños interiores e fai a volta desde un punto con vistas sen baixar por outra vertente.",
+      "es": "La zona alta abre vistas a la ría de A Coruña. Para un paseo corto, sigue uno de los caminos interiores y vuelve desde un punto con vistas sin bajar por otra ladera.",
+      "en": "From the upper park you can look over A Coruña's estuary. For a short visit, follow an interior path and turn back at a viewpoint without descending another slope."
+    },
+    "source": "https://www.coruna.gal/medioambiente/es/sectores-ambientales/espacios-verdes?argIdioma=es",
+    "photo": "/images/nearby/parque-de-eiris.jpg",
+    "photoSource": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/nature-and-sports/agenda-deportiva/evento-deportivo-detalle/parque-de-eiris/entidad/1149056344524?argIdioma=en",
+    "detail": {
+      "gl": "Para ver mellor a ría, sae a un claro da parte alta; para descansar do vento, regresa polos camiños interiores.",
+      "es": "Para ver mejor la ría, sal a un claro en la parte alta; para resguardarte del viento, vuelve por los caminos interiores.",
+      "en": "Use an open spot in the upper park for an estuary view, then return along the inner paths for shelter from the wind."
+    }
+  },
+  {
+    "slug": "praia-de-riazor",
+    "name": "Praia de Riazor",
+    "kind": "beach",
+    "address": "Paseo Marítimo, Riazor",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "Na beira occidental da baía, a praia abre cara ao Orzán. Comeza no extremo próximo ao estadio e percorre a beirarrúa do paseo para ver a curva da costa desde distintos puntos.",
+      "es": "En la orilla occidental de la bahía, la playa se abre hacia el Orzán. Empieza en el extremo próximo al estadio y sigue la acera del paseo para ver la curva de la costa desde distintos puntos.",
+      "en": "On the western side of the bay, the beach opens towards Orzán. Start near the stadium end and follow the promenade for several views of the curved shore."
+    },
+    "source": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/nature-and-sports/beaches?argIdioma=es",
+    "photo": "/images/nearby/praia-de-riazor.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Praia_de_Riazor.A_Coru%C3%B1a_Galicia.jpg",
+    "detail": {
+      "gl": "Para un paseo de ida, continúa ata Orzán; para unha volta curta, usa a contorna do estadio como punto de regreso.",
+      "es": "Para un paseo de ida, continúa hasta Orzán; para una vuelta corta, usa el entorno del estadio como punto de regreso.",
+      "en": "For a longer walk, continue to Orzán. For a short loop, use the stadium end as your turnaround point."
+    }
+  },
+  {
+    "slug": "praia-do-orzan",
+    "name": "Praia do Orzán",
+    "kind": "beach",
+    "address": "Paseo Marítimo, Orzán",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "O areal ocupa o centro da baía aberta ao Atlántico. A pasarela peonil do paseo permite continuar cara a Riazor ou cara ao Matadoiro sen baixar á area.",
+      "es": "El arenal ocupa el centro de la bahía abierta al Atlántico. El paseo permite continuar hacia Riazor o el Matadero sin bajar a la arena.",
+      "en": "The sand lies in the centre of the Atlantic-facing bay. Follow the promenade towards Riazor or Matadoiro without stepping onto the beach."
+    },
+    "source": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/nature-and-sports/beaches?argIdioma=es",
+    "photo": "/images/nearby/praia-do-orzan.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Praia_orzan.jpg",
+    "detail": {
+      "gl": "Para unha foto da baía, queda na parte alta do paseo, onde podes incluír o arco da praia e os edificios de Riazor.",
+      "es": "Para una foto de la bahía, quédate en lo alto del paseo, donde puedes incluir el arco de la playa y los edificios de Riazor.",
+      "en": "For a bay photograph, stay high on the promenade to include the sweep of the beach and Riazor's skyline."
+    }
+  },
+  {
+    "slug": "praia-do-matadoiro",
+    "name": "Praia do Matadoiro",
+    "kind": "beach",
+    "address": "Paseo Marítimo, Matadoiro",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "A pequena praia queda no extremo do Orzán cara á Domus. Míraa primeiro desde o paseo para escoller entre baixar á area ou seguir cara ao museo.",
+      "es": "La pequeña playa queda en el extremo del Orzán hacia la Domus. Mírala primero desde el paseo para decidir entre bajar a la arena o seguir hacia el museo.",
+      "en": "The small beach sits at the Domus end of Orzán. Look down from the promenade before deciding whether to go onto the sand or continue to the museum."
+    },
+    "source": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/nature-and-sports/beaches?argIdioma=es",
+    "photo": "/images/nearby/praia-do-matadoiro.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Praia_do_Matadoiro_%28A_Coru%C3%B1a%29.jpg",
+    "detail": {
+      "gl": "Mira cara ao Orzán desde o tramo elevado, coa pequena praia en primeiro plano e a baía ao fondo.",
+      "es": "Mira hacia el Orzán desde el tramo elevado, con la pequeña playa en primer plano y la bahía al fondo.",
+      "en": "Look towards Orzán from the elevated walkway, with the small beach in front and the bay behind it."
+    }
+  },
+  {
+    "slug": "praia-das-lapas",
+    "name": "Praia das Lapas",
+    "kind": "beach",
+    "address": "Av. de Navarra, As Lapas",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "O areal recóllese ao pé da península da Torre de Hércules. Podes parar na parte alta do acceso e encadrar a enseada e o faro sen baixar á area.",
+      "es": "El arenal se recoge al pie de la península de la Torre de Hércules. Puedes parar arriba y encuadrar la ensenada con el faro sin bajar a la arena.",
+      "en": "The beach nestles below the Tower of Hercules headland. Stop at the top of the approach to frame the cove and lighthouse without going down to the sand."
+    },
+    "source": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/nature-and-sports/beaches?argIdioma=es",
+    "photo": "/images/nearby/praia-das-lapas.jpg",
+    "photoSource": "https://www.revigorate.com/things-to-do-in-a-coruna-ru.html",
+    "detail": {
+      "gl": "Se vas á torre despois, deixa a praia polo acceso superior e continúa pola contorna da avenida de Navarra.",
+      "es": "Si vas a la torre después, deja la playa por el acceso superior y sigue por el entorno de la avenida de Navarra.",
+      "en": "For the lighthouse afterwards, leave by the upper approach and continue near Avenida de Navarra."
+    }
+  },
+  {
+    "slug": "praia-de-san-amaro",
+    "name": "Praia de San Amaro",
+    "kind": "beach",
+    "address": "Rúa San Amaro",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "A praia queda cara a Adormideiras, ao leste da Torre de Hércules. Desde o paseo, mira a pequena enseada antes de continuar arredor da península.",
+      "es": "La playa queda hacia Adormideras, al este de la Torre de Hércules. Desde el paseo, mira la pequeña ensenada antes de seguir alrededor de la península.",
+      "en": "The beach lies near Adormideras, east of the Tower of Hercules. Look across the small bay from the promenade before continuing around the headland."
+    },
+    "source": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/nature-and-sports/beaches?argIdioma=es",
+    "photo": "/images/nearby/praia-de-san-amaro.jpg",
+    "photoSource": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/nature-and-sports/beaches/playa/san-amaro-beach/entidad/1369271867440?argIdioma=en",
+    "detail": {
+      "gl": "Combina a praia co paseo cara á península para ver a diferenza entre a pequena enseada urbana e a costa aberta.",
+      "es": "Combina la playa con el paseo hacia la península para ver el contraste entre la pequeña ensenada urbana y la costa abierta.",
+      "en": "Pair the beach with the headland walk to see the contrast between the small urban bay and the open coast."
+    }
+  },
+  {
+    "slug": "praia-de-oza",
+    "name": "Praia de Oza",
+    "kind": "beach",
+    "address": "Oza, Os Castros",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "Esta praia queda no lado da ría, separada da baía de Riazor. Achegándote desde Os Castros, usa o paseo para ver a enseada e a costa de Oleiros en fronte.",
+      "es": "Esta playa queda en el lado de la ría, separada de la bahía de Riazor. Al llegar desde Os Castros, usa el paseo para mirar la ensenada y la costa de Oleiros enfrente.",
+      "en": "This beach faces the estuary, away from Riazor Bay. From Os Castros, follow the promenade for views over the inlet to the Oleiros shoreline."
+    },
+    "source": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/nature-and-sports/beaches?argIdioma=es",
+    "photo": "/images/nearby/praia-de-oza.jpg",
+    "photoSource": "https://www.turismo.gal/recurso/-/detalle/30564/oza?ctre=15&langId=es_ES&tp=3",
+    "detail": {
+      "gl": "Para unha foto ampla, busca o punto no paseo desde o que se vexa a curva da area sen baixar polas rochas.",
+      "es": "Para una foto amplia, busca un punto en el paseo desde el que se vea la curva de la arena sin bajar por las rocas.",
+      "en": "For a wide photograph, find a spot on the promenade that takes in the curve of the sand without climbing down the rocks."
+    }
+  },
+  {
+    "slug": "obelisco-millennium",
+    "name": "Obelisco Millennium",
+    "kind": "square",
+    "address": "Paseo Marítimo, Labañou",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "O obelisco do Millennium é unha parada no tramo costeiro de Labañou. Achégate polo paseo para ver os paneis de preto e recúa para sacar a silueta enteira contra o mar.",
+      "es": "El obelisco del Millennium es una parada en el tramo costero de Labañou. Acércate por el paseo para ver los paneles y aléjate para fotografiar la silueta entera contra el mar.",
+      "en": "The Millennium obelisk marks the Labañou stretch of the waterfront. Walk up to see the panels, then step back for a full view of the monument against the sea."
+    },
+    "source": "https://www.coruna.gal/descarga/1453793737467/GUIA-ACCESIBILIDAD-17x24-OK.pdf#page=18",
+    "photo": "/images/nearby/obelisco-millennium.jpg",
+    "photoSource": "https://www.paxinasgalegas.es/fiestas/el-millenium-en-a-coru%C3%B1a-16743.html",
+    "detail": {
+      "gl": "Desde aquí podes seguir pola costa cara a Riazor ou en sentido contrario cara ao pé do Monte de San Pedro.",
+      "es": "Desde aquí puedes seguir por la costa hacia Riazor o en sentido contrario hacia el pie del Monte de San Pedro.",
+      "en": "From here, follow the coast towards Riazor or head the other way towards the foot of Monte de San Pedro."
+    }
+  },
+  {
+    "slug": "obelisco-dos-cantons",
+    "name": "Obelisco dos Cantóns",
+    "kind": "square",
+    "address": "Cantón Grande",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "O reloxo e a columna deste obelisco marcan unha encrucillada nos Cantóns. Usa o monumento como punto de encontro antes de entrar nos xardíns de Méndez Núñez.",
+      "es": "El reloj y la columna de este obelisco marcan un cruce en los Cantones. Usa el monumento como punto de encuentro antes de entrar en los jardines de Méndez Núñez.",
+      "en": "The clock and column mark a junction on Os Cantóns. Use the monument as a meeting point before heading into the Méndez Núñez Gardens."
+    },
+    "source": "https://es.wikipedia.org/wiki/Obelisco_de_La_Coru%C3%B1a",
+    "photo": "/images/nearby/obelisco-dos-cantons.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Obelisco.004_-_A_Coru%C3%B1a.jpg",
+    "detail": {
+      "gl": "Para vela con calma, fai a parada desde a beirarrúa dos Cantóns e continúa despois cara á Mariña.",
+      "es": "Para verla con calma, para en la acera de los Cantones y continúa después hacia la Marina.",
+      "en": "Pause on the Cantón pavement for a closer look, then continue towards La Marina."
+    }
+  },
+  {
+    "slug": "igrexa-de-santiago",
+    "name": "Igrexa de Santiago",
+    "kind": "church",
+    "address": "Rúa do Parrote",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "Comeza no exterior: as figuras da portada románica axudan a entender a relación do templo co Camiño de Santiago. Desde aquí podes seguir cara á rúa Tabernas.",
+      "es": "Empieza fuera: las figuras de la portada románica ayudan a entender la relación del templo con el Camino de Santiago. Desde aquí puedes seguir hacia la calle Tabernas.",
+      "en": "Start outside. The figures carved around the Romanesque doorway help explain the church's ties to the Camino de Santiago. Continue towards Rúa Tabernas afterwards."
+    },
+    "source": "https://www.visitcoruna.com/turismo/es/que-hacer-en-a-coruna/arte-y-cultura/ruta-ciudad-vieja?argIdioma=es",
+    "photo": "/images/nearby/igrexa-de-santiago.jpg",
+    "photoSource": "https://www.elespanol.com/quincemil/cultura/conoce-tu-ciudad/20200831/iglesia-santiago-templo-religioso-antiguo-coruna/517199912_0.html",
+    "detail": {
+      "gl": "Para ver os relevos con calma, para a un lado da porta; o pequeno espazo diante do templo tamén serve para ver a portada enteira.",
+      "es": "Para ver los relieves con calma, para a un lado de la puerta; el pequeño espacio frente al templo permite ver la portada entera.",
+      "en": "Stand to one side of the doorway to study the carvings; the space across from the church gives a full view of the portal."
+    }
+  },
+  {
+    "slug": "colexiata-de-santa-maria",
+    "name": "Colexiata de Santa María do Campo",
+    "kind": "church",
+    "address": "Praza de Santa María",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "A igrexa dá a unha praza pequena da Cidade Vella. Retrocede ao bordo da praza para ver a fachada e achégate despois á portada para observar as figuras labradas.",
+      "es": "La iglesia da a una pequeña plaza de la Ciudad Vieja. Retrocede al borde de la plaza para ver la fachada y acércate después a la portada para observar las figuras talladas.",
+      "en": "The church faces a small Old Town square. Step back to see the facade, then approach the doorway for a closer look at its carvings."
+    },
+    "source": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/art-and-culture/tour-of-ciudad-vieja/detalle-ruta-ciudad-vieja/collegiate-church-of-santa-maria-del-campo/entidad/1149056044267?argIdioma=es",
+    "photo": "/images/nearby/colexiata-de-santa-maria.jpg",
+    "photoSource": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/art-and-culture/tour-of-ciudad-vieja/detalle-ruta-ciudad-vieja/collegiate-church-of-santa-maria-del-campo/entidad/1149056044267?argIdioma=es",
+    "detail": {
+      "gl": "A tradición mariñeira do templo dá sentido a continuar o paseo desde a praza cara ao Parrote.",
+      "es": "La tradición marinera del templo da sentido a continuar desde la plaza hacia el Parrote.",
+      "en": "The church's links with seafarers make the Parrote waterfront a natural next stop from the square."
+    }
+  },
+  {
+    "slug": "convento-de-santa-barbara",
+    "name": "Convento de Santa Bárbara",
+    "kind": "church",
+    "address": "Praza de Santa Bárbara",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "A visita céntrase na praza e na fachada do convento. Achegándote desde a Cidade Vella, detente na praza para ver como o peche do convento define o espazo.",
+      "es": "La visita se centra en la plaza y la fachada del convento. Al llegar desde la Ciudad Vieja, detente en la plaza para ver cómo el cierre del convento define el espacio.",
+      "en": "The visit centres on the square and the convent facade. On arrival through the Old Town, stop in the square to see how the convent enclosure defines the space."
+    },
+    "source": "https://www.coruna.gal/web/es/temas/sociedad-y-bienestar/ocio-y-cultura/equipamientos-de-ocio/equipamiento/convento-y-plaza-de-santa-barbara/entidad/1453705814372?argIdioma=es",
+    "photo": "/images/nearby/convento-de-santa-barbara.jpg",
+    "photoSource": "https://www.coruna.gal/web/es/temas/sociedad-y-bienestar/ocio-y-cultura/equipamientos-de-ocio/equipamiento/convento-y-plaza-de-santa-barbara/entidad/1453705814372?argIdioma=es",
+    "detail": {
+      "gl": "Busca sobre a porta o relevo do Xuízo Final e, desde o lado oposto, xunta na foto o cruceiro e os muros da praza.",
+      "es": "Busca sobre la puerta el relieve del Juicio Final y, desde el lado opuesto, reúne en la foto el crucero y los muros de la plaza.",
+      "en": "Look above the door for the Last Judgment relief, then frame the stone cross and the square walls from the opposite side."
+    }
+  },
+  {
+    "slug": "teatro-rosalia-de-castro",
+    "name": "Teatro Rosalía de Castro",
+    "kind": "theatre",
+    "address": "Rúa Rego de Auga",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "A fachada do teatro dá a unha rúa peonil preto de María Pita. Para ver o interior en uso, escolle unha función e chega con tempo para localizar a túa entrada.",
+      "es": "La fachada del teatro da a una calle peatonal cerca de María Pita. Para ver el interior en uso, elige una función y llega con tiempo para localizar tu acceso.",
+      "en": "The theatre faces a pedestrian street near María Pita. To see the auditorium in use, choose a performance and arrive in time to locate your entrance."
+    },
+    "source": "https://gl.wikipedia.org/wiki/Teatro_Rosal%C3%ADa_de_Castro",
+    "photo": "/images/nearby/teatro-rosalia-de-castro.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Teatro_Rosal%C3%ADa_de_Castro_A_Coru%C3%B1a.jpg",
+    "detail": {
+      "gl": "Para completar a saída ao teatro, cruza a pé desde María Pita pola rúa Rego de Auga e deixa a Mariña para despois da función.",
+      "es": "Para completar el plan de teatro, cruza a pie desde María Pita por la calle Rego de Auga y deja la Marina para después de la función.",
+      "en": "Walk from María Pita along Rúa Rego de Auga and save La Marina for after the show."
+    }
+  },
+  {
+    "slug": "pazo-da-opera",
+    "name": "Palacio da Ópera",
+    "kind": "theatre",
+    "address": "Glorieta de América",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "O auditorio está xunto ao parque de Santa Margarida. Se tes entradas para un concerto, separa o paseo polo parque da chegada ao vestíbulo e comproba o acceso indicado na entrada.",
+      "es": "El auditorio está junto al parque de Santa Margarita. Si tienes entradas para un concierto, separa el paseo por el parque de la llegada al vestíbulo y comprueba el acceso indicado en la entrada.",
+      "en": "The concert hall stands beside Santa Margarida Park. If you hold a concert ticket, allow separate time for the park and check the entrance printed on your ticket."
+    },
+    "source": "https://audiala.com/es/espana/la-coruna/palacio-de-la-opera-la-coruna",
+    "photo": "/images/nearby/pazo-da-opera.jpg",
+    "photoSource": "https://audiala.com/es/espana/la-coruna/palacio-de-la-opera-la-coruna",
+    "detail": {
+      "gl": "Se só pasas para ver o exterior, a explanada diante das columnas dá distancia para encadrar a fachada.",
+      "es": "Si solo pasas para ver el exterior, la explanada frente a las columnas da distancia para encuadrar la fachada.",
+      "en": "If you are passing by for the exterior, the forecourt in front of the columns gives enough room to frame the facade."
+    }
+  },
+  {
+    "slug": "mercado-de-san-agustin",
+    "name": "Mercado de San Agustín",
+    "kind": "market",
+    "address": "Praza de San Agustín",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "Mira desde a praza a cuberta curva do mercado antes de entrar. Dentro, dá unha volta polos postos para comparar a oferta e deixa os corredores libres nas horas de compra.",
+      "es": "Mira desde la plaza la cubierta curva del mercado antes de entrar. Dentro, recorre los puestos para comparar la oferta y deja libres los pasillos en las horas de compra.",
+      "en": "Look at the market's curved roof from the square before going inside. Make a circuit of the stalls to compare what's on offer and keep aisles clear at busy times."
+    },
+    "source": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/cuisine/food-markets/market/mercado-municipal-de-san-agustin/entidad/1144274724064?argIdioma=es",
+    "photo": "/images/nearby/mercado-de-san-agustin.jpg",
+    "photoSource": "https://www.coruna.gal/tourism/en/what-to-do-in-a-coruna/cuisine/food-markets/market/mercado-municipal-de-san-agustin/entidad/1144274724064?argIdioma=es",
+    "detail": {
+      "gl": "O mercado e María Pita quedan preto: remata primeiro a compra e continúa a pé cara á praza e aos soportais.",
+      "es": "El mercado y María Pita están cerca: termina primero la compra y sigue a pie hacia la plaza y los soportales.",
+      "en": "The market is near María Pita. Finish shopping first, then head on foot to the square and arcades."
+    }
+  },
+  {
+    "slug": "estadio-de-riazor",
+    "name": "Estadio ABANCA-RIAZOR",
+    "kind": "stadium",
+    "address": "Rúa Manuel Murguía",
+    "municipality": "A Coruña",
+    "text": {
+      "gl": "O estadio do Dépor está detrás da praia de Riazor. Se vas a un partido, localiza antes a porta impresa na entrada; para ver o exterior, combina a volta ao estadio co paseo marítimo.",
+      "es": "El estadio del Dépor está detrás de la playa de Riazor. Si vas a un partido, localiza primero la puerta de tu entrada; para ver el exterior, combina la vuelta al estadio con el paseo marítimo.",
+      "en": "Dépor's stadium sits behind Riazor Beach. For a match, find the gate printed on your ticket first. For an exterior visit, combine a walk around the ground with the seafront."
+    },
+    "source": "https://www.eldesmarque.com/futbol/primera-rfef/20240512/depor-barcelona-atletic-directo-minuto-a-minuto-sigue-partido-primera-rfef-jornada-36_18_017188265.html",
+    "photo": "/images/nearby/estadio-de-riazor.jpg",
+    "photoSource": "https://www.eldesmarque.com/futbol/primera-rfef/20240512/depor-barcelona-atletic-directo-minuto-a-minuto-sigue-partido-primera-rfef-jornada-36_18_017188265.html",
+    "detail": {
+      "gl": "Para unha foto exterior, busca o nome do estadio desde a rúa ou encadra a súa silueta desde o lado da praia.",
+      "es": "Para una foto exterior, busca el nombre del estadio desde la calle o encuadra su silueta desde el lado de la playa.",
+      "en": "For an exterior photograph, frame the stadium name from the street or its outline from the beach side."
+    }
+  },
+  {
+    "slug": "castelo-de-santa-cruz",
+    "name": "Castelo de Santa Cruz",
+    "kind": "museum",
+    "address": "Paseo Marítimo de Santa Cruz",
+    "municipality": "Oleiros",
+    "text": {
+      "gl": "Desde Porto de Santa Cruz, a pasarela leva á illa do castelo. Fai o achegamento co castelo de fronte e mira despois cara á Coruña desde o paseo de Oleiros.",
+      "es": "Desde el puerto de Santa Cruz, la pasarela lleva a la isla del castillo. Acércate con el castillo de frente y mira después hacia A Coruña desde el paseo de Oleiros.",
+      "en": "From Santa Cruz harbour, the footbridge leads to the castle island. Approach with the castle ahead of you, then look back towards A Coruña from the Oleiros waterfront."
+    },
+    "source": "https://www.ceida.org/es/visitas",
+    "photo": "/images/nearby/castelo-de-santa-cruz.jpg",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Castillo_de_Santa_Cruz2.jpg",
+    "operator": "CEIDA (planta alta)",
+    "detail": {
+      "gl": "Se tes unha visita á sede do CEIDA, consulta o acceso á planta alta por separado do paseo arredor do castelo.",
+      "es": "Si tienes una visita a la sede del CEIDA, consulta el acceso a la planta alta por separado del paseo alrededor del castillo.",
+      "en": "For a visit to the CEIDA premises, check access to the upper floor separately from the walk around the castle."
+    }
+  }
+]
