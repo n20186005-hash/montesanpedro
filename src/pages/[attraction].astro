@@ -1,0 +1,11 @@
+---
+import NearbyGuide from '../components/NearbyGuide.astro';
+import { nearbyPlaces } from '../data/nearby';
+
+export function getStaticPaths() {
+  return nearbyPlaces.map((place) => ({ params: { attraction: place.slug }, props: { place } }));
+}
+
+const { place } = Astro.props;
+---
+<NearbyGuide locale="gl" place={place} />

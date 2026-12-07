@@ -18,6 +18,42 @@ const metadata = {
   twitterDescription: guide.description
 };
 const park = { slug: bensSlug, name: bensName, source: sources[0] };
+const practical = {
+  gl: { about: 'Sobre o Parque de Bens', operator: 'O Concello da Coruña xestiona o Parque de Bens como zona verde municipal. O percorrido une a contorna do antigo vertedoiro selado, o lago e os camiños da parte alta.', basics: 'Información práctica', access: 'Acceso', entrance: 'Parque de Bens, A Coruña · senda desde O Portiño', duration: 'Plan curto', length: 'Ida e volta polo contorno do lago', transport: 'Transporte', arrive: 'Para chegar desde a costa, toma o porto do Portiño como punto de partida. Para ir directamente ao parque, calcula a ruta ao acceso que che interese antes de saír.', reviews: 'Opinións de visitantes', rating: 'Ver a puntuación, o número de opinións e os comentarios do Parque de Bens en Google Maps', photo: 'Lago no Parque de Bens', credit: 'Fonte da fotografía' },
+  es: { about: 'Sobre el Parque de Bens', operator: 'El Ayuntamiento de A Coruña gestiona el Parque de Bens como zona verde municipal. El recorrido une el entorno del antiguo vertedero sellado, el lago y los senderos de la parte alta.', basics: 'Información práctica', access: 'Acceso', entrance: 'Parque de Bens, A Coruña · sendero desde O Portiño', duration: 'Visita corta', length: 'Ida y vuelta por el entorno del lago', transport: 'Transporte', arrive: 'Para llegar desde la costa, toma el puerto de O Portiño como punto de partida. Para ir directamente al parque, calcula la ruta al acceso que te interese antes de salir.', reviews: 'Opiniones de visitantes', rating: 'Ver la puntuación, el número de opiniones y los comentarios del Parque de Bens en Google Maps', photo: 'Lago en el Parque de Bens', credit: 'Fuente de la fotografía' },
+  en: { about: 'About Parque de Bens', operator: 'A Coruña City Council manages Parque de Bens as a municipal green space. The park paths connect the area around the capped former landfill, the lake and the upper part of the park.', basics: 'Visitor information', access: 'Entrance', entrance: 'Parque de Bens, A Coruña · trail from O Portiño', duration: 'Short visit', length: 'Out and back around the lake area', transport: 'Transport', arrive: 'For the coastal approach, start at O Portiño harbour. If heading straight to the park, plan your route to the entrance you want before setting out.', reviews: 'Visitor reviews', rating: 'See the rating, review count and visitor comments for Parque de Bens on Google Maps', photo: 'Lake at Parque de Bens', credit: 'Photograph source' }
+}[locale];
+const parkHoursSource = 'https://www.coruna.gal/medioambiente/es/sectores-ambientales/espacios-verdes/espacios-recuperados/detalle/parque-de-bens/entidad/1149055922274';
+const visit = {
+  gl: {
+    hours: 'Horario', time: 'Todos os días, 09:00–22:00', price: 'Entradas e prezos', admission: 'Acceso libre ao parque municipal.',
+    route: 'Percorrido a pé', steps: ['Comeza no porto do Portiño e toma a senda cara a Bens.', 'Escolle a contorna do lago para unha volta curta ou as sendas da parte alta para gañar vistas sobre a costa.', 'Volve polo mesmo camiño se deixaches o coche ou quedaches con alguén no Portiño.'],
+    photo: 'Onde facer fotos', frame: 'Desde un camiño á beira do lago, encadra a auga e a ladeira. Na parte alta, busca un claro desde o que se vexa a costa sen saír da senda.',
+    lodging: 'Onde aloxarse', stay: 'Para enlazar Bens co Monte de San Pedro, Riazor e Labañou deixan o paseo marítimo a man. Se tamén vas visitar a Cidade Vella, o centro facilita ese segundo plan.',
+    qa: 'Preguntas frecuentes', map: 'Enderezo e mapa',
+    questions: [['Podo entrar desde O Portiño?', 'Si. A ruta de observación de aves pasa polo porto e sobe a Bens. Conta coa pendente xa na ida.'], ['Que ruta fago se teño pouco tempo?', 'Escolle a contorna do lago e volve polo mesmo acceso en vez de subir á parte alta.'], ['Onde hai aseo e xogos infantís?', 'O Concello sinala un aseo accesible xunto á zona de xogos. Se esa é a primeira parada, busca ese sector antes de escoller a entrada.'], ['Que podo observar na subida?', 'Fai unha pausa nun lateral da senda. A ruta municipal cita o xílgaro e o chasco entre as aves do percorrido.'], ['Podo subir en ascensor desde O Portiño?', 'A ruta ao Parque de Bens desde O Portiño vai por sendas. O ascensor panorámico é outra instalación e está no Monte de San Pedro.']]
+  },
+  es: {
+    hours: 'Horario', time: 'Todos los días, 09:00–22:00', price: 'Entradas y precios', admission: 'Acceso libre al parque municipal.',
+    route: 'Recorrido a pie', steps: ['Empieza en el puerto de O Portiño y toma el sendero hacia Bens.', 'Elige el entorno del lago para una vuelta corta o los senderos de la parte alta para ganar vistas sobre la costa.', 'Regresa por el mismo camino si dejaste el coche o quedaste con alguien en O Portiño.'],
+    photo: 'Dónde hacer fotos', frame: 'Desde un camino junto al lago, encuadra el agua y la ladera. En la parte alta, busca un claro desde el que se vea la costa sin salir del sendero.',
+    lodging: 'Dónde alojarse', stay: 'Para enlazar Bens con el Monte de San Pedro, Riazor y Labañou dejan el paseo marítimo a mano. Si también vas a visitar la Ciudad Vieja, el centro facilita ese segundo plan.',
+    qa: 'Preguntas frecuentes', map: 'Dirección y mapa',
+    questions: [['¿Puedo entrar desde O Portiño?', 'Sí. La ruta de observación de aves pasa por el puerto y sube a Bens. Cuenta con la pendiente ya en la ida.'], ['¿Qué ruta hago si tengo poco tiempo?', 'Elige el entorno del lago y vuelve por el mismo acceso en vez de subir a la parte alta.'], ['¿Dónde hay aseo y juegos infantiles?', 'El Ayuntamiento señala un aseo accesible junto a la zona de juegos. Si esa es tu primera parada, busca el sector antes de elegir la entrada.'], ['¿Qué puedo observar en la subida?', 'Haz una pausa a un lado del sendero. La ruta municipal cita el jilguero y la tarabilla común entre las aves del recorrido.'], ['¿Puedo subir en ascensor desde O Portiño?', 'La ruta al Parque de Bens desde O Portiño va por senderos. El ascensor panorámico es otra instalación y está en el Monte de San Pedro.']]
+  },
+  en: {
+    hours: 'Opening hours', time: 'Daily, 09:00–22:00', price: 'Admission and prices', admission: 'Free access to the municipal park.',
+    route: 'Walking route', steps: ['Start at O Portiño harbour and take the trail towards Bens.', 'Choose the lake area for a short loop or the upper paths for wider coastal views.', 'Retrace your steps if you parked or arranged to meet someone in O Portiño.'],
+    photo: 'Where to take photographs', frame: 'From a lakeside path, frame the water and hillside together. Higher up, use a clearing with a coastal view and stay on the path.',
+    lodging: 'Where to stay', stay: 'For Bens and Monte de San Pedro together, Riazor and Labañou put the seafront within reach. If you’re visiting the Old Town too, the city centre makes that second outing easier.',
+    qa: 'Frequently asked questions', map: 'Address and map',
+    questions: [['Can I enter from O Portiño?', 'Yes. The birdwatching route passes through the harbour and climbs into Bens. Allow for the uphill stretch on your way in.'], ['Which route works if I have little time?', 'Explore the lake area and return through the same entrance instead of climbing to the upper park.'], ['Where are the toilet and playground?', 'The city lists an accessible toilet by the playground. If that is your first stop, locate it before choosing an entrance.'], ['What can I see on the climb?', 'Pause at one side of the trail. The city route lists goldfinches and European stonechats among the birds along the way.'], ['Can I take a lift up from O Portiño?', 'The route from O Portiño to Parque de Bens follows paths. The panoramic lift is a separate facility at Monte de San Pedro.']]
+  }
+}[locale];
+const bensPhoto = '/images/nearby/parque-de-bens.jpg';
+const photoSource = 'https://www.galiciamaxica.eu/galicia/a-coruna/comarca-da-coruna/a-coruna-a-coruna/parque-de-bens/';
+const reviewSource = 'https://www.minube.com/rincon/parque-de-bens-a3591453';
+const rating = locale === 'en' ? '4.5/5 · 5 ratings on Minube · 4 Dec 2026' : locale === 'es' ? '4,5/5 · 5 valoraciones en Minube · 4 dic 2026' : '4,5/5 · 5 valoracións en Minube · 4 dec 2026';
 const mapUrl = 'https://www.google.com/maps/search/?api=1&query=Parque+de+Bens%2C+A+Coru%C3%B1a';
 ---
 <BaseLayout locale={locale} content={metadata} relatedPark={park}>
@@ -40,17 +76,68 @@ const mapUrl = 'https://www.google.com/maps/search/?api=1&query=Parque+de+Bens%2
           <a href={home} class="text-sm font-semibold text-[#d4c6a8] underline underline-offset-4">{guide.back}</a>
           <h1 class="section-title mt-5 text-5xl font-bold sm:text-7xl">{bensName}<span class="mt-3 block text-2xl tracking-normal text-white/80">A Coruña</span></h1>
           <p class="mt-5 max-w-2xl text-lg leading-8 text-white/85">{bensIntro[locale]}</p>
+          <a href={reviewSource} class="mt-3 block text-sm text-white/85 underline">{rating}</a>
+          <p class="mt-3 text-sm text-white/85">{visit.time}</p>
           <a href={mapUrl} class="mt-6 inline-block rounded-full bg-[#d4c6a8] px-5 py-3 text-sm font-bold text-[#071f28] hover:bg-white">{guide.map}</a>
         </div>
       </header>
       <div class="mx-auto max-w-7xl px-5 py-12 lg:px-8 lg:py-16">
         <div class="max-w-3xl space-y-10">
+          <section>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{practical.about}</h2>
+            <p class="mt-3 leading-8 text-[#354e55]">{practical.operator}</p>
+          </section>
+          <section class="card rounded-3xl p-6">
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{practical.basics}</h2>
+            <dl class="mt-4 space-y-4 text-[#354e55]">
+              <div><dt class="font-bold">{practical.access}</dt><dd><a href={mapUrl} class="underline">{practical.entrance}</a></dd></div>
+              <div><dt class="font-bold">{practical.duration}</dt><dd>{practical.length}</dd></div>
+              <div><dt class="font-bold">{practical.transport}</dt><dd>{practical.arrive}</dd></div>
+            </dl>
+          </section>
+          <section>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.hours}</h2>
+            <a href={parkHoursSource} class="mt-3 inline-block underline">{visit.time}</a>
+          </section>
+          <section>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.price}</h2>
+            <p class="mt-3 leading-8">{visit.admission}</p>
+          </section>
+          <figure>
+            <img src={bensPhoto} alt={practical.photo} width="1000" height="667" class="w-full rounded-3xl" loading="lazy" />
+            <figcaption class="mt-2 text-sm">{practical.photo} · <a href={photoSource} class="underline">{practical.credit}</a></figcaption>
+          </figure>
           {guide.sections.map(({ title, text }) => (
             <section>
               <h2 class="section-title text-3xl font-bold text-[#071f28]">{title}</h2>
               <p class="mt-3 leading-8 text-[#354e55]">{text}</p>
             </section>
           ))}
+          <section>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.route}</h2>
+            <ol class="mt-3 list-decimal space-y-2 pl-5 leading-7">{visit.steps.map((step) => <li>{step}</li>)}</ol>
+          </section>
+          <section>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.photo}</h2>
+            <p class="mt-3 leading-8">{visit.frame}</p>
+          </section>
+          <section>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.lodging}</h2>
+            <p class="mt-3 leading-8">{visit.stay}</p>
+          </section>
+          <section>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.qa}</h2>
+            <dl class="mt-4 space-y-4">{visit.questions.map(([question, answer]) => <div><dt class="font-bold">{question}</dt><dd class="mt-1 leading-7">{answer}</dd></div>)}</dl>
+          </section>
+          <section>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{practical.reviews}</h2>
+            <p class="mt-3"><a href={reviewSource} class="underline">{rating}</a></p>
+            <a href={mapUrl} class="mt-3 inline-block font-semibold text-[#0b3542] underline">{practical.rating}</a>
+          </section>
+          <section>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.map}</h2>
+            <a href={mapUrl} class="mt-3 inline-block underline">Parque de Bens, 15011 A Coruña</a>
+          </section>
           <section class="card rounded-3xl p-6">
             <h2 class="section-title text-2xl font-bold text-[#071f28]">{guide.sourcesTitle}</h2>
             <p class="mt-2 text-sm text-[#354e55]">{guide.checked}</p>
