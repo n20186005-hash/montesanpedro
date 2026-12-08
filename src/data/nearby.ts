@@ -24,6 +24,7 @@ export interface NearbyPlace {
   walk: [string, string, string];
   photo?: string;
   photoSource?: string;
+  detailPhoto?: { src: string; source: string; alt: Record<Locale, string> };
 }
 export const nearbyPlaces = [...rawPlaces, ...expansion] as NearbyPlace[];
 
@@ -31,9 +32,14 @@ export function nearbyPath(locale: Locale, slug: string): string {
   return `${pagePath(locale)}${slug}/`;
 }
 
+export function placeMapQuery(name: string, address: string, city: string): string {
+  return [...new Set([name, address, city, 'Galicia', 'España'])].join(', ');
+}
+
 export function mapLink(name: string, address: string, city: string): string {
-  return 'https://www.google.com/maps/search/?api=1&query=' +
-    encodeURIComponent(`${name}, ${address}, ${city}, Galicia, España`);
+  return 'https://www.google.com/maps/search/?' + new URLSearchParams({
+    api: '1', query: placeMapQuery(name, address, city)
+  });
 }
 
 export const visitAdvice = {

@@ -27,9 +27,9 @@
       "en": "The Art Nouveau pavilion opened in 1913 and now hosts exhibitions run by the municipal culture service."
     },
     "features": {
-      "gl": "Desde o xardín, encadra a entrada e os adornos da fachada; deixa a visita interior para a franxa de apertura da sala.",
-      "es": "Desde el jardín, encuadra la entrada y los adornos de la fachada; deja la visita interior para el horario de la sala.",
-      "en": "Frame the entrance and facade ornament from the gardens, then time the indoor visit for gallery hours."
+      "gl": "Compara os vans acristalados co traballo ornamental do ferro. A planta baixa deixa ver como un pavillón de paseo pode funcionar tamén como sala de arte.",
+      "es": "Compara los huecos acristalados con el trabajo ornamental del hierro. La planta baja permite entender cómo un pabellón de paseo funciona también como sala de arte.",
+      "en": "Compare the glazed openings with the decorative ironwork. At ground level you can see how a promenade pavilion also works as an art gallery."
     },
     "walk": [
       "Xardíns de Méndez Núñez",
@@ -95,9 +95,9 @@
       "en": "The foundation preserves and shares the work of Luís Seoane, whose career connected Galicia and the emigrant community in Argentina."
     },
     "features": {
-      "gl": "Entra pola rúa San Francisco e escolle a exposición antes de ir; na sala, compara como cambian as formas entre obra gráfica e pintura.",
-      "es": "Entra por la calle San Francisco y elige la exposición antes de ir; en la sala, compara cómo cambian las formas entre obra gráfica y pintura.",
-      "en": "Enter from Rúa San Francisco and pick an exhibition before setting out. In the gallery, compare the handling of form in prints and paintings."
+      "gl": "A sede permite pasar do espazo público da Cidade Vella a salas dedicadas á arte contemporánea. Na obra gráfica de Seoane, busca as siluetas e os bloques de cor que fan recoñecibles as figuras.",
+      "es": "La sede conecta el espacio público de la Ciudad Vieja con salas de arte contemporáneo. En la obra gráfica de Seoane, busca las siluetas y los bloques de color que hacen reconocibles las figuras.",
+      "en": "The venue bridges the Old Town streets and contemporary galleries. In Seoane’s prints, look for the silhouettes and blocks of colour that make the figures recognisable."
     },
     "walk": [
       "Xardín de San Carlos",
@@ -133,7 +133,16 @@
       "en": "Free admission."
     },
     "photo": "/images/nearby/fundacion-luis-seoane.webp",
-    "photoSource": "https://commons.wikimedia.org/wiki/File:Fundaci%C3%B3n_Luis_Seoane_Coru%C3%B1a_cartel_Lois_Pereiro.jpg"
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Fundaci%C3%B3n_Luis_Seoane_Coru%C3%B1a_cartel_Lois_Pereiro.jpg",
+    "detailPhoto": {
+      "src": "/images/nearby/fundacion-luis-seoane-detail.webp",
+      "source": "https://ciudadvieja.turismocoruna.com/19223912",
+      "alt": {
+        "gl": "Patio da Fundación Luís Seoane",
+        "es": "Patio de la Fundación Luís Seoane",
+        "en": "Courtyard of the Luís Seoane Foundation"
+      }
+    }
   },
   {
     "slug": "muncyt",
@@ -163,9 +172,9 @@
       "en": "The national museum occupies the glass prism building. A Boeing 747 cockpit is among the large exhibits."
     },
     "features": {
-      "gl": "Desde a praza, fotografía os volumes transparentes do edificio; dentro, vai primeiro ás pezas de maior tamaño se viaxas con nenos.",
-      "es": "Desde la plaza, fotografía los volúmenes transparentes del edificio; dentro, ve primero a las piezas de mayor tamaño si viajas con niños.",
-      "en": "Photograph the glass volumes from the square. If you're visiting with children, start with the largest exhibits."
+      "gl": "O vidro exterior agocha salas con pezas de escalas moi distintas. Na do avión, compara o espazo dos pilotos co tamaño do resto da aeronave; nas vitrinas, atende á función de cada obxecto.",
+      "es": "El vidrio exterior encierra salas con piezas de escalas muy distintas. En la del avión, compara el espacio de los pilotos con el tamaño de la aeronave; en las vitrinas, fíjate en la función de cada objeto.",
+      "en": "The glass exterior encloses galleries with objects on very different scales. At the aircraft exhibit, compare the pilots’ working space with the size of the plane, then look at what each smaller instrument was designed to do."
     },
     "walk": [
       "Paseo Marítimo de Riazor",
@@ -231,9 +240,9 @@
       "en": "The Hijos de Rivera museum sits beside the A Grela brewery and follows the beer-making process."
     },
     "features": {
-      "gl": "Escolle a modalidade da visita antes de saír; a maquinaria e o envasado dan contexto á degustación se a túa entrada a inclúe.",
-      "es": "Elige la modalidad de visita antes de salir; la maquinaria y el envasado dan contexto a la degustación si tu entrada la incluye.",
-      "en": "Choose a tour before you go. The machinery and bottling exhibits provide context for the tasting if your ticket includes one."
+      "gl": "Le a exposición como unha cadea: materias primas, elaboración e envasado. A escala industrial do edificio dá sentido ás máquinas que aparecen no percorrido.",
+      "es": "Lee la exposición como una cadena: materias primas, elaboración y envasado. La escala industrial del edificio da contexto a las máquinas del recorrido.",
+      "en": "Follow the exhibition as a chain from ingredients to brewing and packaging. The industrial scale of the building gives the machinery its context."
     },
     "walk": [
       "A Grela",
@@ -294,9 +303,9 @@
       "en": "The A Coruña headquarters of the Barrié Foundation hosts its art exhibitions and cultural programmes."
     },
     "features": {
-      "gl": "Mira desde os Cantóns como se insire a fachada na fileira de edificios; dentro, deixa máis tempo para a mostra que motivou a visita.",
-      "es": "Desde los Cantones, mira cómo encaja la fachada en la hilera de edificios; dentro, dedica más tiempo a la exposición que motivó tu visita.",
-      "en": "From the Cantons, see how the facade fits into the row of buildings. Inside, give most of your time to the exhibition you came for."
+      "gl": "A sede dos Cantóns combina un acceso urbano estreito con espazos interiores de exposición de maior escala. Compara a iluminación das obras pequenas coa das pezas que se ven desde lonxe.",
+      "es": "La sede de los Cantones combina un acceso urbano estrecho con espacios expositivos interiores de mayor escala. Compara la iluminación de las obras pequeñas con la de las piezas que se ven desde lejos.",
+      "en": "The Cantons venue sets a narrow street entrance against larger exhibition spaces. Compare how small works are lit with pieces meant to be seen from across a room."
     },
     "walk": [
       "Obelisco dos Cantóns",
@@ -362,9 +371,9 @@
       "en": "The Cantons venue is part of Afundación's cultural network and hosts exhibitions, activities and talks."
     },
     "features": {
-      "gl": "Identifica a entrada do número 8 antes de cruzar cara aos xardíns e consulta en que sala se celebra a actividade que escolliches.",
-      "es": "Identifica la entrada del número 8 antes de cruzar hacia los jardines y consulta en qué sala se celebra la actividad que elegiste.",
-      "en": "Locate the entrance at number 8 before crossing to the gardens, and check which room is hosting your event."
+      "gl": "Desde o Cantón Grande, compara o ritmo dos ocos deste edificio co da sede veciña da Fundación Barrié. Cada institución ten entrada e programación propias.",
+      "es": "Desde el Cantón Grande, compara el ritmo de los vanos de este edificio con el de la sede vecina de la Fundación Barrié. Cada institución tiene entrada y agenda propias.",
+      "en": "From Cantón Grande, compare the window rhythm on this building with the neighbouring Barrié Foundation. Each institution has its own entrance and programme."
     },
     "walk": [
       "Obelisco dos Cantóns",
@@ -420,9 +429,9 @@
       "en": "The historical archive holds records from Galician institutions, including the former Royal Court."
     },
     "features": {
-      "gl": "Para investigar, localiza antes as referencias no catálogo. Nun paseo pola Cidade Vella, observa o escudo da fachada desde a praza.",
-      "es": "Para investigar, localiza antes las referencias en el catálogo. En un paseo por la Ciudad Vieja, observa el escudo de la fachada desde la plaza.",
-      "en": "For research, find your references in the catalogue first. On an Old Town walk, look for the coat of arms on the facade from the square."
+      "gl": "A fachada institucional mira ao xardín da antiga fortaleza. O contraste entre o arquivo e o xardín conta dúas formas de conservar a historia: os documentos e o propio lugar.",
+      "es": "La fachada institucional mira al jardín del antiguo recinto defensivo. El contraste entre archivo y jardín muestra dos formas de conservar la historia: los documentos y el propio lugar.",
+      "en": "The institutional facade faces the garden on the old defensive site. The archive and garden preserve history in two different ways: through documents and through the place itself."
     },
     "walk": [
       "Praza de Carlos I",
@@ -478,9 +487,9 @@
       "en": "San Xurxo is a Baroque church near María Pita Square, with its own entrance on Praza do Marqués de San Martín."
     },
     "features": {
-      "gl": "Retrocede ata o bordo da praza para encadrar o eixe da portada e as dúas torres; deixa libre a escalinata.",
-      "es": "Retrocede hasta el borde de la plaza para encuadrar el eje de la portada y las dos torres; deja libre la escalinata.",
-      "en": "Step back to the edge of the square to frame the central doorway and both towers. Keep the steps clear."
+      "gl": "A portada central e as dúas torres organizan unha fachada barroca que se le mellor desde a praza. Mira primeiro a composición completa e logo os detalles arredor da porta.",
+      "es": "La portada central y las dos torres ordenan una fachada barroca que se lee mejor desde la plaza. Mira primero la composición completa y luego los detalles de la entrada.",
+      "en": "The central door and twin towers organise a Baroque facade best read from the square. Look at the whole composition before picking out the details around the doorway."
     },
     "walk": [
       "Praza de María Pita",
@@ -536,9 +545,9 @@
       "en": "The Dominican convent is one of the Old Town's religious foundations. Its church houses the chapel of Our Lady of the Rosary."
     },
     "features": {
-      "gl": "Desde a praza, fíxate na posición da torre respecto da fachada. Se hai culto, continúa cara a San Carlos e volve despois.",
-      "es": "Desde la plaza, fíjate en la posición de la torre respecto a la fachada. Si hay culto, continúa hacia San Carlos y vuelve después.",
-      "en": "From the square, notice the position of the tower relative to the facade. During services, continue to San Carlos and return afterwards."
+      "gl": "Observa como a torre e a fachada da igrexa se recortan sobre o conxunto conventual. A praza permite ver nunha mesma parada a escala da igrexa e a das vivendas próximas.",
+      "es": "Observa cómo la torre y la fachada de la iglesia se recortan sobre el conjunto conventual. La plaza permite comparar en una misma parada la escala del templo y la de las viviendas próximas.",
+      "en": "Notice how the church tower and facade rise above the convent buildings. The square lets you compare the scale of the church with that of the nearby houses."
     },
     "walk": [
       "Colexiata de Santa María do Campo",
@@ -564,7 +573,16 @@
       }
     },
     "photo": "/images/nearby/convento-santo-domingo.webp",
-    "photoSource": "https://ciudadvieja.turismocoruna.com/19223306"
+    "photoSource": "https://ciudadvieja.turismocoruna.com/19223306",
+    "detailPhoto": {
+      "src": "/images/nearby/convento-santo-domingo-detail.webp",
+      "source": "https://ciudadvieja.turismocoruna.com/19223306",
+      "alt": {
+        "gl": "Portada e torre de Santo Domingo",
+        "es": "Portada y torre de Santo Domingo",
+        "en": "Doorway and tower of Santo Domingo"
+      }
+    }
   },
   {
     "slug": "praza-azcarraga",
@@ -594,9 +612,9 @@
       "en": "The square was once a centre of trade in the Old Town. A fountain and trees now mark the middle of the space."
     },
     "features": {
-      "gl": "Achega a fonte ao primeiro plano desde unha esquina e deixa sitio no encadre para as copas das árbores.",
-      "es": "Acerca la fuente al primer plano desde una esquina y deja sitio en el encuadre para las copas de los árboles.",
-      "en": "Use a corner of the square to put the fountain in the foreground and leave room for the tree canopy."
+      "gl": "Os camiños de pedra converxen na Fonte do Desexo. Desde a fonte, mira cara aos pasos que unen a antiga praza do mercado coa igrexa de Santiago e a praza da Constitución.",
+      "es": "Los caminos de piedra convergen en la Fuente del Deseo. Desde la fuente, mira hacia los pasos que unen la antigua plaza del mercado con la iglesia de Santiago y la plaza de la Constitución.",
+      "en": "The paved paths meet at the fountain. From there, look for the passages connecting the former market square with Santiago Church and Praza da Constitución."
     },
     "walk": [
       "Igrexa de Santiago",
@@ -652,9 +670,9 @@
       "en": "The palace is a historic military building overlooking Praza da Constitución."
     },
     "features": {
-      "gl": "Mira a fachada desde o lado oposto da praza para distinguir a portada central e a disposición das fiestras. Planifica a parada no exterior.",
-      "es": "Mira la fachada desde el lado opuesto de la plaza para distinguir la portada central y el orden de las ventanas. Plantea la parada en el exterior.",
-      "en": "View the facade from across the square to see the main doorway and the window pattern. Plan this as an exterior stop."
+      "gl": "Divide a fachada en tres alturas e busca onde se concentra a ornamentación: no piso alto, no escudo e no remate sobre o eixe da entrada.",
+      "es": "Divide la fachada en tres alturas y busca dónde se concentra la ornamentación: en el piso alto, el escudo y el remate sobre el eje de la entrada.",
+      "en": "Read the facade as three storeys and see where the ornament gathers: the top floor, the coat of arms and the crown above the entrance axis."
     },
     "walk": [
       "Praza de Azcárraga",
@@ -700,9 +718,9 @@
     },
     "source": "https://www.visitcoruna.com/turismo/es/que-hacer-en-a-coruna/lo-imprescindible/galerias-de-la-marina?argIdioma=es",
     "management": {
-      "gl": "O paseo público dá fronte ás fachadas dos edificios da Mariña.",
-      "es": "El paseo público da frente a las fachadas de los edificios de la Marina.",
-      "en": "The public waterfront overlooks the facades of the Marina buildings."
+      "gl": "A ruta de Turismo da Coruña percorre o paseo público da Mariña. As galerías forman parte das fachadas dos edificios da avenida e obsérvanse desde ese paseo.",
+      "es": "La ruta de Turismo de A Coruña recorre el paseo público de la Marina. Las galerías forman parte de las fachadas de los edificios de la avenida y se observan desde ese paseo.",
+      "en": "A Coruña Tourism’s route follows the public Marina promenade. The balconies belong to the buildings lining the avenue and are viewed from that promenade."
     },
     "history": {
       "gl": "As galerías acristaladas da Mariña converteron as traseiras das casas de Pescadería nunha fachada continua cara ao porto.",
@@ -710,9 +728,9 @@
       "en": "The Marina's glazed balconies turned the backs of the Pescadería houses into a continuous facade facing the harbour."
     },
     "features": {
-      "gl": "Fai a foto desde o paseo do porto para unir varias casas no encadre. De preto, compara as divisións das carpintarías.",
-      "es": "Haz la foto desde el paseo del puerto para reunir varias casas en el encuadre. De cerca, compara las divisiones de las carpinterías.",
-      "en": "Photograph from the harbour promenade to fit several houses together. Up close, compare the patterns of the window frames."
+      "gl": "As galerías pechadas forman un plano claro sobre os soportais. Desde lonxe parece unha soa fachada; ao achegarte, as fiestras e os marcos revelan onde comeza cada casa.",
+      "es": "Las galerías cerradas forman un plano claro sobre los soportales. Desde lejos parecen una sola fachada; al acercarte, ventanas y marcos revelan dónde empieza cada casa.",
+      "en": "The enclosed balconies form a bright plane above the arcades. From afar it reads as one facade, but closer up the frames and windows show where each house begins."
     },
     "walk": [
       "Obelisco dos Cantóns",
@@ -768,9 +786,9 @@
       "en": "The municipal market on Praza de Lugo serves the Ensanche district and is particularly known for fresh seafood."
     },
     "features": {
-      "gl": "Vai cedo para ver os mostradores de peixe en actividade. Para fotografar o entorno, mira tamén os edificios da praza desde fóra.",
-      "es": "Ve temprano para ver los mostradores de pescado en actividad. Para fotografiar el entorno, mira también los edificios de la plaza desde fuera.",
-      "en": "Go early to see the fish counters in full swing. For photographs, look at the buildings around the square from outside."
+      "gl": "O mercado histórico abriu en 1910; o edificio actual dá outro perfil á praza. Compara a fronte contemporánea do mercado coas fachadas das vivendas do Ensanche.",
+      "es": "El mercado histórico abrió en 1910; el edificio actual da otro perfil a la plaza. Compara su frente contemporáneo con las fachadas residenciales del Ensanche.",
+      "en": "The historic market opened in 1910, while the current building gives the square a different profile. Compare its contemporary frontage with the surrounding Ensanche apartment facades."
     },
     "walk": [
       "Praza de Pontevedra",
@@ -796,7 +814,16 @@
       }
     },
     "photo": "/images/nearby/mercado-praza-lugo.webp",
-    "photoSource": "https://www.coruna.gal/mercados/gl/mercados/detalle/mercado-municipal-de-eusebio-da-guarda-plaza-de-lugo/entidad/1144274727110"
+    "photoSource": "https://www.coruna.gal/mercados/gl/mercados/detalle/mercado-municipal-de-eusebio-da-guarda-plaza-de-lugo/entidad/1144274727110",
+    "detailPhoto": {
+      "src": "/images/nearby/mercado-praza-lugo-detail.webp",
+      "source": "https://www.coruna.gal/mercados/gl/mercados/detalle/mercado-municipal-de-eusebio-da-guarda-plaza-de-lugo/entidad/1144274727110",
+      "alt": {
+        "gl": "Corredores do mercado da Praza de Lugo",
+        "es": "Pasillos del mercado de la plaza de Lugo",
+        "en": "Aisles inside the Praza de Lugo market"
+      }
+    }
   },
   {
     "slug": "mercado-monte-alto",
@@ -826,9 +853,9 @@
       "en": "The municipal market serves Monte Alto, on the isthmus leading towards the Tower of Hercules."
     },
     "features": {
-      "gl": "Fai a compra pola mañá antes de continuar cara ao mar. O mercado é unha parada de barrio; deixa libres os corredores se fas fotos.",
-      "es": "Haz la compra por la mañana antes de seguir hacia el mar. Es un mercado de barrio; deja libres los pasillos si haces fotos.",
-      "en": "Shop in the morning before continuing to the seafront. This is a neighbourhood market, so keep the aisles clear if you take photos."
+      "gl": "O mercado dos anos oitenta responde á escala do barrio. Fíxate nas letras da entrada e en como se pasa da rúa aos corredores dos postos.",
+      "es": "El mercado de los años ochenta responde a la escala del barrio. Fíjate en las letras de la entrada y en la transición de la calle a los pasillos de los puestos.",
+      "en": "The 1980s market fits the scale of the neighbourhood. Look for the entrance lettering and notice how the street gives way to the aisles between stalls."
     },
     "walk": [
       "Campo da Leña",
@@ -884,9 +911,9 @@
       "en": "This city park makes a green stop between the residential streets of Os Rosais and Visma."
     },
     "features": {
-      "gl": "Comeza polo lado residencial e mira cara ao alto para decidir canto queres subir. Encadra o parque desde un camiño firme.",
-      "es": "Empieza por el lado residencial y mira hacia arriba para decidir cuánto quieres subir. Encuadra el parque desde un camino firme.",
-      "en": "Start on the residential side and look uphill before choosing how far to climb. Take photographs from a firm path."
+      "gl": "O relevo segue sendo o elemento principal: os camiños cortan a ladeira en varios niveis. Desde Visma, compara a área aberta co bordo residencial.",
+      "es": "El relieve es el elemento principal: los caminos recorren la ladera a distintas alturas. Desde Visma, compara el espacio abierto con el borde residencial.",
+      "en": "The terrain is the main feature: paths cross the slope at different elevations. From Visma, compare the open hillside with the residential edge."
     },
     "walk": [
       "Rúa San Pedro de Visma",
@@ -942,9 +969,9 @@
       "en": "This city park occupies a slope above the port and connects the Os Castros neighbourhood with the waterfront."
     },
     "features": {
-      "gl": "Busca o estanque e observa o porto desde os camiños altos. Se prefires evitar a pendente, escolle un tramo e volve polo mesmo acceso.",
-      "es": "Busca el estanque y observa el puerto desde los caminos altos. Si prefieres evitar la cuesta, elige un tramo y vuelve por el mismo acceso.",
-      "en": "Find the pond and look over the docks from the upper paths. For less walking uphill, choose one section and return through the same entrance."
+      "gl": "O estanque e os camiños altos ofrecen dúas lecturas do parque. A nivel da auga domina o recinto verde; desde arriba aparecen as infraestruturas do porto.",
+      "es": "El estanque y los caminos altos ofrecen dos lecturas del parque. A ras del agua domina el recinto verde; desde arriba aparecen las infraestructuras portuarias.",
+      "en": "The pond and the upper paths offer two views of the park. At water level the green space dominates; higher up the port infrastructure comes into view."
     },
     "walk": [
       "Rúa Alberto García Ferreiro",
@@ -1000,9 +1027,9 @@
       "en": "The municipal park keeps the local place name Vioño alive in the modern neighbourhood."
     },
     "features": {
-      "gl": "Percorre o bordo antes de atravesar o céspede polos camiños. Para unha foto do conxunto, busca un ángulo que amose o contraste entre árbores e bloques.",
-      "es": "Recorre el borde antes de atravesar el césped por los caminos. Para una vista de conjunto, busca el contraste entre árboles y bloques de viviendas.",
-      "en": "Walk along the edge before crossing the lawns on the paths. For a wide shot, look for the contrast between tree cover and the apartment blocks."
+      "gl": "A rede de camiños reparte a visita entre céspede, zonas arboradas e xogos. Ao atravesar o parque, observa como as zonas de estancia quedan separadas dos percorridos de paso.",
+      "es": "La red de caminos reparte la visita entre césped, arbolado y juegos. Al cruzar el parque, observa cómo las zonas de estancia quedan separadas de los recorridos de paso.",
+      "en": "The paths divide the park into lawns, trees and play areas. As you cross, see how places to sit and play are set apart from through routes."
     },
     "walk": [
       "Rúa Revolución Francesa",
@@ -1058,9 +1085,9 @@
       "en": "This municipal park in Catro Camiños surrounds the Fórum Metropolitano and provides a pedestrian route through the neighbourhood."
     },
     "features": {
-      "gl": "Antes ou despois da función, reserva tempo para cruzar o parque. Fotografa a relación entre a fachada do Fórum e os camiños.",
-      "es": "Antes o después de la función, reserva tiempo para cruzar el parque. Fotografía la relación entre la fachada del Fórum y los caminos.",
-      "en": "Allow time before or after a show to cross the park. Photograph how the paths approach the Fórum facade."
+      "gl": "O dragón do parque ofrece un punto de referencia visual. Desde el, segue os camiños ata a fachada do Fórum para ver como o espazo verde e o equipamento cultural se enlazan.",
+      "es": "El dragón del parque sirve de referencia visual. Desde allí, sigue los caminos hasta la fachada del Fórum para ver cómo se conectan el espacio verde y el equipamiento cultural.",
+      "en": "The park’s dragon is a useful landmark. Follow the paths from it towards the Fórum and see how the green space connects to the cultural venue."
     },
     "walk": [
       "Rúa Río Monelos",
@@ -1116,9 +1143,9 @@
       "en": "The Coliseum is a municipal indoor venue for concerts and other large events."
     },
     "features": {
-      "gl": "Identifica a porta da túa localidade antes de entrar na cola. Desde a explanada podes encadrar o volume circular do recinto.",
-      "es": "Identifica la puerta de tu localidad antes de ponerte en la cola. Desde la explanada puedes encuadrar el volumen circular del recinto.",
-      "en": "Find the gate printed on your ticket before joining a queue. Photograph the arena's circular form from the forecourt."
+      "gl": "Desde a explanada, o volume circular e os accesos perimetrais explican como se reparte o público. Identifica o teu sector antes de achegarte ao edificio.",
+      "es": "Desde la explanada, el volumen circular y los accesos perimetrales explican cómo se distribuye el público. Identifica tu sector antes de acercarte al edificio.",
+      "en": "From the forecourt, the circular building and perimeter gates show how crowds are distributed. Identify your sector before approaching the arena."
     },
     "walk": [
       "Avenida de Alfonso Molina",
@@ -1174,9 +1201,9 @@
       "en": "The Fórum is a municipal arts venue offering performances and other cultural services next to Parque Europa."
     },
     "features": {
-      "gl": "Comproba o nome da sala na entrada da función; para orientarte, achega desde os camiños do parque en lugar de bordear todo o edificio.",
-      "es": "Comprueba el nombre de la sala en la entrada de la función; para orientarte, acércate desde los caminos del parque en vez de rodear todo el edificio.",
-      "en": "Check which room your ticket names. Approach from the park paths to get your bearings without circling the building."
+      "gl": "No Fórum, a galería cuberta reúne circulación, luz natural e accesos interiores. Entra desde o Parque Europa para apreciar mellor esa transición.",
+      "es": "En el Fórum, la galería cubierta reúne circulación, luz natural y accesos interiores. Entra desde el Parque Europa para apreciar esa transición.",
+      "en": "At the Fórum, the covered gallery brings circulation, daylight and interior entrances together. Approach from Parque Europa to see that transition."
     },
     "walk": [
       "Parque Europa",
@@ -1202,7 +1229,16 @@
       }
     },
     "photo": "/images/nearby/forum-metropolitano.webp",
-    "photoSource": "https://www.coruna.gal/cultura/gl/espazos/detalle-para-entidade/forum-metropolitano/entidad/1150819520671"
+    "photoSource": "https://www.coruna.gal/cultura/gl/espazos/detalle-para-entidade/forum-metropolitano/entidad/1150819520671",
+    "detailPhoto": {
+      "src": "/images/nearby/forum-metropolitano-detail.webp",
+      "source": "https://www.coruna.gal/cultura/gl/espazos/detalle-para-entidade/forum-metropolitano/entidad/1150819520671",
+      "alt": {
+        "gl": "Vidro e pedra no Fórum Metropolitano",
+        "es": "Vidrio y piedra en el Fórum Metropolitano",
+        "en": "Glass and stone at Fórum Metropolitano"
+      }
+    }
   },
   {
     "slug": "centro-agora",
@@ -1232,9 +1268,9 @@
       "en": "The municipal centre brings together a library and cultural programming spaces near Agra do Orzán."
     },
     "features": {
-      "gl": "Se vas a unha actividade, mira a sala e o horario antes de saír. Na chegada, párate diante da entrada para ver a forma da cuberta.",
-      "es": "Si vas a una actividad, mira la sala y el horario antes de salir. Al llegar, detente frente a la entrada para ver la forma de la cubierta.",
-      "en": "For an event, check its room and time before leaving. On arrival, pause outside the entrance for a view of the roofline."
+      "gl": "A cuberta e os planos acristalados dan forma á entrada. Mira como o vestíbulo distribúe os percorridos á biblioteca e ás actividades culturais.",
+      "es": "La cubierta y los planos acristalados dan forma a la entrada. Observa cómo el vestíbulo distribuye los recorridos hacia la biblioteca y las actividades culturales.",
+      "en": "Roof forms and glazing shape the entrance. Notice how the lobby distributes people towards the library and the cultural spaces."
     },
     "walk": [
       "Rúa da Gramela",
@@ -1290,9 +1326,9 @@
       "en": "The beach at Perillo occupies a sandy spit at the mouth of the Burgo estuary, between the river and the bay."
     },
     "features": {
-      "gl": "Percorre o paseo para ver as dúas caras da lingua de area. Para unha foto ampla, queda no bordo do paseo e mira cara á Coruña.",
-      "es": "Recorre el paseo para ver los dos lados de la lengua de arena. Para una foto amplia, quédate en el paseo y mira hacia A Coruña.",
-      "en": "Walk the promenade to see both sides of the spit. For a wide photograph, stay on the promenade and look towards A Coruña."
+      "gl": "O paseo discorre polo bordo dunha lingua de area. A cara da ría e a cara da baía ofrecen horizontes distintos; compáraas antes de escoller onde parar.",
+      "es": "El paseo bordea una lengua de arena. La cara de la ría y la de la bahía ofrecen horizontes distintos; compáralas antes de elegir dónde parar.",
+      "en": "The promenade follows a sandy spit. The estuary and bay sides open onto different horizons, so compare both before choosing where to stop."
     },
     "walk": [
       "Avenida de Santa Cristina",
@@ -1318,7 +1354,8 @@
       }
     },
     "photo": "/images/nearby/praia-santa-cristina.webp",
-    "photoSource": "https://www.turismoleiros.org/en/sightseeing/beaches"
+    "photoSource": "https://www.turismoleiros.org/en/sightseeing/beaches",
+    "managementSource": "https://www.turismoleiros.org/en/sightseeing/beaches"
   },
   {
     "slug": "praia-bastiagueiro",
@@ -1348,9 +1385,9 @@
       "en": "The beach lies between Santa Cristina and Santa Cruz. Its exposure to the bay helps explain the presence of surf schools."
     },
     "features": {
-      "gl": "Empeza no paseo para ver a ondaxe e escolle despois o acceso sinalizado. Desde un lateral podes incluír a curva enteira do areal.",
-      "es": "Empieza en el paseo para ver el oleaje y elige después el acceso señalizado. Desde un lateral puedes incluir toda la curva del arenal.",
-      "en": "Start on the promenade to see the surf before choosing a marked access. A side view takes in the full curve of the beach."
+      "gl": "Os extremos da praia deixan ver a curvatura da baía e o modo en que a ondada cambia ao achegarse á area. Usa os accesos do paseo para comparar dúas perspectivas.",
+      "es": "Los extremos muestran la curva de la bahía y cómo cambia el oleaje al acercarse a la arena. Usa los accesos del paseo para comparar dos perspectivas.",
+      "en": "The beach ends reveal the curve of the bay and how the surf changes as it reaches the sand. Use the promenade access points to compare two perspectives."
     },
     "walk": [
       "Avenida Ernesto Che Guevara",
@@ -1376,7 +1413,8 @@
       }
     },
     "photo": "/images/nearby/praia-bastiagueiro.webp",
-    "photoSource": "https://www.turismoleiros.org/en/sightseeing/beaches"
+    "photoSource": "https://www.turismoleiros.org/en/sightseeing/beaches",
+    "managementSource": "https://www.turismoleiros.org/en/sightseeing/beaches"
   },
   {
     "slug": "praia-mera",
@@ -1406,9 +1444,9 @@
       "en": "Mera's town beach faces the A Coruña estuary, and its promenade follows the curve of the bay."
     },
     "features": {
-      "gl": "Observa primeiro a enseada desde o paseo. Para fotografar a praia e a poboación xuntas, busca unha vista oblicua desde un extremo.",
-      "es": "Observa primero la ensenada desde el paseo. Para fotografiar la playa y el núcleo urbano juntos, busca una vista oblicua desde un extremo.",
-      "en": "See the cove from the promenade first. For a photograph of the beach with the town behind it, look for an oblique angle at either end."
+      "gl": "A liña de edificios segue a enseada detrás da praia. Unha vista lateral amosa mellor a relación entre a poboación, o paseo e a area ca unha foto frontal.",
+      "es": "La línea de edificios sigue la ensenada detrás de la playa. Una vista lateral muestra mejor la relación entre el pueblo, el paseo y la arena que una foto frontal.",
+      "en": "The buildings follow the curve of the cove behind the beach. A side view shows the relationship between the town, promenade and sand better than a straight-on photograph."
     },
     "walk": [
       "Avenida de Mera",
@@ -1434,7 +1472,8 @@
       }
     },
     "photo": "/images/nearby/praia-mera.webp",
-    "photoSource": "https://www.turismoleiros.org/en/sightseeing/beaches"
+    "photoSource": "https://www.turismoleiros.org/en/sightseeing/beaches",
+    "managementSource": "https://www.turismoleiros.org/en/sightseeing/beaches"
   },
   {
     "slug": "faros-mera",
@@ -1464,9 +1503,9 @@
       "en": "The two towers form a leading line used as a navigational reference at the entrance to the estuary."
     },
     "features": {
-      "gl": "Segue a rúa dos Faros e mira as torres desde puntos distintos para ver como se aliñan. A visita centra o percorrido nos exteriores.",
-      "es": "Sigue la calle de los Faros y mira las torres desde distintos puntos para ver cómo se alinean. La visita se centra en los exteriores.",
-      "en": "Follow Rúa dos Faros and see how the towers line up from different points. This walk concentrates on the exteriors."
+      "gl": "As torres deben lerse como unha parella: a distancia entre elas permite aliñar as luces desde a auga. Desde terra, cambia de posición para ver como esa superposición se desfai.",
+      "es": "Las torres deben leerse como una pareja: la separación permite alinear las luces desde el agua. Desde tierra, cambia de posición para ver cómo desaparece esa superposición.",
+      "en": "Read the towers as a pair: the spacing lets sailors line up the lights from the water. On land, change position to see that apparent overlap disappear."
     },
     "walk": [
       "Rúa dos Faros",
@@ -1532,9 +1571,9 @@
       "en": "A white quartz vein cutting across the cliff gives the headland its name, on the protected Dexo-Serantes coast."
     },
     "features": {
-      "gl": "Segue o sendeiro desde Canide e usa a distancia para que a vea branca contraste coa rocha escura. Volve polo mesmo camiño se sopla vento forte.",
-      "es": "Sigue el sendero desde Canide y usa la distancia para que la veta blanca contraste con la roca oscura. Regresa por el mismo camino si sopla viento fuerte.",
-      "en": "Follow the path from Canide and frame the white vein against the darker rock from a distance. Return by the same path in strong wind."
+      "gl": "O cuarzo distingue este cantil das rochas veciñas. Unha vista afastada desde o camiño fai visible o trazo completo da vea sen achegarse ao bordo.",
+      "es": "El cuarzo distingue este acantilado de las rocas vecinas. Desde el sendero, una vista alejada permite seguir la veta completa sin acercarse al borde.",
+      "en": "Quartz distinguishes this cliff from the neighbouring rock. A distant view from the path reveals more of the vein without approaching the edge."
     },
     "walk": [
       "Canide",
@@ -1590,9 +1629,9 @@
       "en": "The beach opens onto the town cove of Santa Cruz and faces the small island occupied by the castle."
     },
     "features": {
-      "gl": "Desde o paseo, encadra a area e a illa xuntas. Se tamén vas ao castelo, deixa a pasarela para o final do percorrido pola praia.",
-      "es": "Desde el paseo, encuadra la arena y la isla juntas. Si también vas al castillo, deja la pasarela para el final del recorrido por la playa.",
-      "en": "Frame the sand and island together from the promenade. If you are visiting the castle as well, save the footbridge until after the beach."
+      "gl": "O paseo da vila permite ver a pequena illa defensiva e a pasarela nun mesmo encadre. A praia e a fortaleza teñen accesos separados na mesma enseada.",
+      "es": "El paseo permite ver la isla defensiva y la pasarela en un mismo encuadre. La playa y la fortaleza tienen accesos separados en la misma ensenada.",
+      "en": "The promenade frames the fortified island and footbridge together. The beach and fortress have separate approaches around the same cove."
     },
     "walk": [
       "Paseo Marítimo de Santa Cruz",
@@ -1618,7 +1657,8 @@
       }
     },
     "photo": "/images/nearby/praia-santa-cruz.webp",
-    "photoSource": "https://www.turismoleiros.org/en/sightseeing/beaches"
+    "photoSource": "https://www.turismoleiros.org/en/sightseeing/beaches",
+    "managementSource": "https://www.turismoleiros.org/en/sightseeing/beaches"
   },
   {
     "slug": "praia-barranan",
@@ -1648,9 +1688,9 @@
       "en": "Barrañán faces the Atlantic and retains a strip of dunes between the sand and the promenade."
     },
     "features": {
-      "gl": "Usa os accesos habilitados para atravesar as dunas. Desde a pasarela, fotografía a liña de vexetación entre a praia e o interior.",
-      "es": "Usa los accesos habilitados para atravesar las dunas. Desde la pasarela, fotografía la línea de vegetación entre la playa y el interior.",
-      "en": "Use the designated crossings through the dunes. From the boardwalk, photograph the line of vegetation between the beach and the land behind."
+      "gl": "O cambio de vexetación entre o paseo e a area fai visible a duna. Usa a pasarela sinalizada para observar esa transición e deixa libre o paso se paras.",
+      "es": "El cambio de vegetación entre el paseo y la arena hace visible la duna. Usa la pasarela señalizada para observar la transición y deja libre el paso si te detienes.",
+      "en": "The change in vegetation between the promenade and the sand makes the dune visible. Use the marked crossing to see that transition and leave room for others if you stop."
     },
     "walk": [
       "Paseo Marítimo de Barrañán",
@@ -1706,9 +1746,9 @@
       "en": "Alba Beach, also known as Sabón, is on the Arteixo coast and faces the open sea."
     },
     "features": {
-      "gl": "Mira primeiro o estado do mar desde o paseo. Para unha foto de conxunto, encadra a praia desde o acceso antes de baixar.",
-      "es": "Mira primero el estado del mar desde el paseo. Para una foto de conjunto, encuadra la playa desde el acceso antes de bajar.",
-      "en": "Check sea conditions from the promenade first. For an overview photograph, frame the beach from the access path before going down."
+      "gl": "Os cambios de luz sobre a area húmida fan máis visible a liña da marea. O acceso do paseo permite mirar a praia desde arriba antes de decidir se baixar.",
+      "es": "Los cambios de luz sobre la arena húmeda hacen más visible la línea de marea. El acceso del paseo permite ver la playa desde arriba antes de decidir si bajar.",
+      "en": "Changing light on the wet sand makes the tide line easier to see. The promenade access gives you a view from above before you decide to go down."
     },
     "walk": [
       "Paseo Marítimo de Arteixo",
@@ -1764,9 +1804,9 @@
       "en": "Valcovo is a sandy beach on the Arteixo coast between low headlands, on a stretch served by the coastal promenade."
     },
     "features": {
-      "gl": "Para encadrar os dous extremos da enseada, detente na parte alta do acceso. Mantente nos camiños cando a rocha está mollada.",
-      "es": "Para encuadrar los dos extremos de la ensenada, detente en la parte alta del acceso. Mantente en los caminos cuando la roca esté mojada.",
-      "en": "Pause at the top of the access path to frame both ends of the cove. Stay on the paths when the rock is wet."
+      "gl": "As puntas rochosas pechan visualmente a enseada. Desde a cabeceira do acceso podes distinguir a forma do areal e as zonas onde a ondada bate na rocha.",
+      "es": "Las puntas rocosas enmarcan la ensenada. Desde la parte alta del acceso puedes distinguir la forma del arenal y dónde rompen las olas contra la roca.",
+      "en": "Rocky points frame the cove. From the top of the approach you can see the shape of the beach and where the waves meet the rocks."
     },
     "walk": [
       "Paseo Marítimo de Arteixo",
@@ -1822,9 +1862,9 @@
       "en": "The provincial council looks after the manor and its gardens beside the Betanzos estuary."
     },
     "features": {
-      "gl": "No xardín, busca a perspectiva dende o eixe dos parterres cara á fachada. Consulta as condicións das visitas antes de planificar o interior.",
-      "es": "En el jardín, busca la perspectiva desde el eje de los parterres hacia la fachada. Consulta las condiciones de visita antes de planificar el interior.",
-      "en": "In the garden, look along the axis of the formal beds towards the facade. Check visiting arrangements before planning to enter the manor."
+      "gl": "Os parterres recortados marcan un eixe visual entre a casa e a ría. Compara o deseño xeométrico preto da fachada co carácter máis aberto do fondo do xardín.",
+      "es": "Los parterres recortados marcan un eje visual entre la casa y la ría. Compara su geometría cerca de la fachada con el carácter más abierto al fondo del jardín.",
+      "en": "Clipped beds form a visual axis between the house and the estuary. Compare the geometry near the facade with the more open setting at the far end of the garden."
     },
     "walk": [
       "Porta do Pazo de Mariñán",
@@ -1875,9 +1915,9 @@
     },
     "source": "https://www.coruna.gal/turismo/es/que-hacer-en-a-coruna/arte-y-cultura/ruta-ciudad-vieja/detalle-ruta-ciudad-vieja/casa-palacio-cornide/entidad/1453795922157",
     "management": {
-      "gl": "Turismo da Coruña documenta o edificio na súa ruta pola Cidade Vella. A visita deste percorrido faise desde a rúa.",
-      "es": "Turismo de A Coruña documenta el edificio en su ruta por la Ciudad Vieja. La parada de este recorrido se hace desde la calle.",
-      "en": "A Coruña Tourism documents the building on its Old Town route. View it from the street on this walk."
+      "gl": "A Xunta de Galicia declarou a casa Ben de Interese Cultural. A ficha de Turismo da Coruña intégrana na ruta pola Cidade Vella, onde se ve desde a rúa.",
+      "es": "La Xunta de Galicia declaró la casa Bien de Interés Cultural. Turismo de A Coruña la integra en su ruta por la Ciudad Vieja, donde se contempla desde la calle.",
+      "en": "The Xunta de Galicia designated the house a protected cultural property. A Coruña Tourism includes it on the Old Town route, where you can see it from the street."
     },
     "history": {
       "gl": "A casa palaciana do século XVIII substituíu a vivenda na que naceu José Cornide. A fachada barroca mira cara á colexiata.",
@@ -1885,9 +1925,9 @@
       "en": "The eighteenth-century manor replaced the house in which José Cornide was born. Its Baroque facade faces the collegiate church."
     },
     "features": {
-      "gl": "Desde a praza da colexiata, mira a esquina curva e compara as alturas dos balcóns. Deixa a visita no exterior da casa.",
-      "es": "Desde la plaza de la colegiata, mira la esquina curva y compara las alturas de los balcones. Haz la visita desde el exterior de la casa.",
-      "en": "From the church square, look at the rounded corner and compare the balcony heights. Make this an exterior stop."
+      "gl": "A esquina curva e os balcóns axudan a ler o volume desde o adro da colexiata. A perspectiva oblicua permite ver dúas fachadas e a estreiteza da rúa Damas á vez.",
+      "es": "La esquina curva y los balcones ayudan a leer el volumen desde el atrio de la colegiata. La perspectiva oblicua muestra dos fachadas y la estrechez de la calle Damas a la vez.",
+      "en": "The rounded corner and balconies reveal the volume from the church forecourt. An oblique view takes in two facades and the narrowness of Rúa Damas at once."
     },
     "walk": [
       "Colexiata de Santa María do Campo",
@@ -1913,7 +1953,8 @@
       }
     },
     "photo": "/images/nearby/casa-cornide.webp",
-    "photoSource": "https://ciudadvieja.turismocoruna.com/19222902"
+    "photoSource": "https://ciudadvieja.turismocoruna.com/19222902",
+    "managementSource": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-14596"
   },
   {
     "slug": "igrexa-san-nicolas",
@@ -1943,9 +1984,9 @@
       "en": "San Nicolás is a historic parish church in Pescadería, the neighbourhood that grew outside the Old Town."
     },
     "features": {
-      "gl": "Desde a praza da igrexa, busca un ángulo que amose a portada e as torres. Combina a parada coa rúa Real se tes pouco tempo.",
-      "es": "Desde la plaza de la iglesia, busca un ángulo que muestre la portada y las torres. Combina la parada con la calle Real si tienes poco tiempo.",
-      "en": "From the church square, look for an angle that includes the doorway and towers. Pair the stop with Rúa Real if time is short."
+      "gl": "Na portada de San Nicolás, observa o eixe central e a relación coas dúas torres. A praza permite afastarse para tomar a fachada enteira antes de volver ás rúas comerciais.",
+      "es": "En la portada de San Nicolás, observa el eje central y su relación con las dos torres. La plaza permite ver la fachada entera antes de volver a las calles comerciales.",
+      "en": "At San Nicolás, follow the central axis and see how it relates to the two towers. Step back into the square for the full elevation before returning to the shopping streets."
     },
     "walk": [
       "Rúa Real",
@@ -2001,9 +2042,9 @@
       "en": "The military church of San Andrés adds a Gothic Revival facade to this commercial street."
     },
     "features": {
-      "gl": "Usa a beirarrúa oposta para ver a portada e o remate superior dunha vez; evita deter o paso xunto á entrada.",
-      "es": "Usa la acera opuesta para ver la portada y el remate superior de una vez; evita detener el paso junto a la entrada.",
-      "en": "Use the opposite pavement for a view of the doorway and the upper facade together. Keep the approach to the entrance clear."
+      "gl": "Os vans apuntados e o remate vertical fan que a igrexa destaque entre medianeiras. O punto máis claro para ler a composición é a outra beirarrúa, fóra do eixe da porta.",
+      "es": "Los vanos apuntados y el remate vertical hacen que el templo destaque entre medianeras. La mejor lectura de la composición está en la acera de enfrente, fuera del eje de la puerta.",
+      "en": "Pointed openings and a vertical roofline make the church stand out among the adjoining buildings. Read the composition from the opposite pavement, off the entrance axis."
     },
     "walk": [
       "Praza de Pontevedra",

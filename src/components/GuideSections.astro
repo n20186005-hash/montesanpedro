@@ -228,13 +228,13 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
         </div>
       </div>
     </div>
-    <div class="card mt-8 rounded-3xl p-6">
-      <h3 class="section-title text-3xl font-bold text-[#071f28]">{directoryLabel[locale]}</h3>
+    <section class="card mt-8 rounded-3xl p-6" id="nearby-guides" aria-labelledby="nearby-guides-heading">
+      <h3 id="nearby-guides-heading" class="section-title text-3xl font-bold text-[#071f28]">{directoryLabel[locale]}</h3>
       <ul class="mt-5 grid gap-3 text-sm font-semibold text-[#0b3542] sm:grid-cols-2 lg:grid-cols-3">
         <li><a href={nearbyPath(locale, oldTownWalkSlug)} class="underline underline-offset-4">{oldTownWalk[locale].short}</a></li>
         {nearbyPlaces.map((place) => <li><a href={nearbyPath(locale, place.slug)} class="underline underline-offset-4">{place.name}</a></li>)}
       </ul>
-    </div>
+    </section>
   </section>
 
   <section id="reviews" class="bg-[#0b3542] py-20 text-white lg:py-28">

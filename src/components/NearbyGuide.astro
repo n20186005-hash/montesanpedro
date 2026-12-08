@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteFooter from './SiteFooter.astro';
-import { directoryLabel, mapLink, nearbyPath, nearbyPlaces, visitAdvice, type NearbyPlace } from '../data/nearby';
+import { directoryLabel, mapLink, placeMapQuery, nearbyPath, nearbyPlaces, visitAdvice, type NearbyPlace } from '../data/nearby';
 import { oldTownStops, oldTownWalk, oldTownWalkSlug } from '../data/old-town-walk';
 import nearbyRatings from '../data/nearby-ratings.json';
 import { visitorSchedule } from '../data/nearby-visit';
@@ -17,14 +17,19 @@ const schedule = visitorSchedule(place, locale);
 const access = schedule.outdoorVisit ? schedule.hours : (place.admission?.[locale] ?? defaultAccess);
 const outdoorView = schedule.outdoorVisit;
 const visit = {
-  gl: { intro: 'Explorar o lugar', tips: 'Consellos de visita', hours: 'Horario', prices: 'Entradas e prezos', history: 'Descubrir o lugar', background: 'Contexto histórico', rules: 'Durante a visita', type: 'Tipo de lugar', time: 'Tempo orientativo', transit: 'Planificar o traxecto en transporte público', priceQuestion: 'Canto custa a visita?', shortQuestion: 'Que parada escollo se teño pouco tempo?', country: 'Galicia, España', today: 'Horario de visita', categories: ['Faro histórico', 'Museo', 'Parque ou xardín', 'Praza ou monumento', 'Praia urbana', 'Patrimonio relixioso', 'Sala de espectáculos', 'Mercado', 'Estadio'] },
-  es: { intro: 'Explorar el lugar', tips: 'Consejos de visita', hours: 'Horario', prices: 'Entradas y precios', history: 'Descubrir el lugar', background: 'Contexto histórico', rules: 'Durante la visita', type: 'Tipo de lugar', time: 'Tiempo orientativo', transit: 'Planificar en transporte público', priceQuestion: '¿Cuánto cuesta la visita?', shortQuestion: '¿Qué parada elijo si tengo poco tiempo?', country: 'Galicia, España', today: 'Horario de visita', categories: ['Faro histórico', 'Museo', 'Parque o jardín', 'Plaza o monumento', 'Playa urbana', 'Patrimonio religioso', 'Sala de espectáculos', 'Mercado', 'Estadio'] },
-  en: { intro: 'Explore the site', tips: 'Visiting tips', hours: 'Opening hours', prices: 'Admission and prices', history: 'Discover the site', background: 'Historical background', rules: 'During your visit', type: 'Type of site', time: 'Suggested visit time', transit: 'Plan a public transport journey', priceQuestion: 'How much does a visit cost?', shortQuestion: 'Where should I stop if I only have a little time?', country: 'Galicia, Spain', today: 'Visiting hours', categories: ['Historic lighthouse', 'Museum', 'Park or garden', 'Square or monument', 'City beach', 'Religious heritage', 'Performance venue', 'Market', 'Stadium'] }
+  gl: { intro: 'Explorar o lugar', tips: 'Consellos de visita', hours: 'Horario', prices: 'Entradas e prezos', history: 'Descubrir o lugar', background: 'Contexto histórico', rules: 'Durante a visita', type: 'Tipo de lugar', time: 'Tempo orientativo', transit: 'Planificar o traxecto en transporte público', priceQuestion: 'Canto custa a visita?', shortQuestion: 'Que parada escollo se teño pouco tempo?', country: 'Galicia, España', today: 'Horario de visita', categories: ['Faro histórico', 'Museo', 'Parque ou xardín', 'Praza ou monumento', 'Praia', 'Patrimonio relixioso', 'Sala de espectáculos', 'Mercado', 'Estadio'] },
+  es: { intro: 'Explorar el lugar', tips: 'Consejos de visita', hours: 'Horario', prices: 'Entradas y precios', history: 'Descubrir el lugar', background: 'Contexto histórico', rules: 'Durante la visita', type: 'Tipo de lugar', time: 'Tiempo orientativo', transit: 'Planificar en transporte público', priceQuestion: '¿Cuánto cuesta la visita?', shortQuestion: '¿Qué parada elijo si tengo poco tiempo?', country: 'Galicia, España', today: 'Horario de visita', categories: ['Faro histórico', 'Museo', 'Parque o jardín', 'Plaza o monumento', 'Playa', 'Patrimonio religioso', 'Sala de espectáculos', 'Mercado', 'Estadio'] },
+  en: { intro: 'Explore the site', tips: 'Visiting tips', hours: 'Opening hours', prices: 'Admission and prices', history: 'Discover the site', background: 'Historical background', rules: 'During your visit', type: 'Type of site', time: 'Suggested visit time', transit: 'Plan a public transport journey', priceQuestion: 'How much does a visit cost?', shortQuestion: 'Where should I stop if I only have a little time?', country: 'Galicia, Spain', today: 'Visiting hours', categories: ['Historic lighthouse', 'Museum', 'Park or garden', 'Square or monument', 'Beach', 'Religious heritage', 'Performance venue', 'Market', 'Stadium'] }
 }[locale];
-const type = visit.categories[Object.keys(visitAdvice).indexOf(place.kind)];
+const specificTypes = {
+  'arquivo-reino-galicia': { gl: 'Arquivo histórico', es: 'Archivo histórico', en: 'Historical archive' },
+  'seixo-branco': { gl: 'Cantil e sendeiro litoral', es: 'Acantilado y sendero litoral', en: 'Sea cliff and coastal trail' }
+};
+const specificType = specificTypes[place.slug as keyof typeof specificTypes];
+const type = specificType?.[locale] ?? visit.categories[Object.keys(visitAdvice).indexOf(place.kind)];
 const time = place.suggestedMinutes.join('–') + ' min';
 const transitRoute = 'https://www.google.com/maps/dir/?' + new URLSearchParams({
-  api: '1', destination: `${place.name}, ${place.address}, ${place.municipality}, Galicia, España`, travelmode: 'transit'
+  api: '1', destination: placeMapQuery(place.name, place.address, place.municipality), travelmode: 'transit'
 });
 const labels = {
   gl: { home: 'Guía do Monte de San Pedro', languages: 'Idiomas', map: 'Como chegar', details: 'Información práctica', address: 'Enderezo ou acceso', visit: 'Horario, entrada e visita', route: 'Como organizar o percorrido', transport: 'Transporte', lodging: 'Onde aloxarse', stay: 'A zona centro da Coruña permite combinar museos e Cidade Vella a pé. Para percorrer a baía a primeira hora, mira aloxamento arredor de Riazor.', reviews: 'Opinións de visitantes', ratings: 'Ver valoracións e comentarios en Google Maps', photograph: 'Ficha da fotografía', qa: 'Preguntas frecuentes' },
@@ -57,9 +62,12 @@ const extra = {
 }[locale];
 const mapArea = `, ${place.municipality}, Galicia, España`;
 const endsAtPlace = schedule.outdoorVisit || point === finish;
+const placeWaypoint = point === place.name
+  ? placeMapQuery(place.name, place.address, place.municipality)
+  : point + mapArea;
 const walkingRoute = 'https://www.google.com/maps/dir/?' + new URLSearchParams({
-  api: '1', origin: start + mapArea, destination: (endsAtPlace ? point : finish) + mapArea,
-  ...(!endsAtPlace && { waypoints: point + mapArea }), travelmode: 'walking'
+  api: '1', origin: start + mapArea, destination: endsAtPlace ? placeWaypoint : finish + mapArea,
+  ...(!endsAtPlace && { waypoints: placeWaypoint }), travelmode: 'walking'
 });
 const tabernasStop = {
   gl: 'A parada de Porta Real serve a rúa Tabernas. Desde alí segue a pé ata o número 11.',
@@ -96,8 +104,35 @@ const sameMunicipality = sameKind.filter(({ municipality }) => municipality === 
 const adjacent = [...new Set([...routeLinks, ...sameMunicipality.slice(0, 3), ...sameKind.slice(0, 3)])];
 const nearbyBens = start === 'Parque de Bens' || finish === 'Parque de Bens';
 const distinctIntro = text !== place.history[locale];
+const expanded = !distinctIntro && !schedule.outdoorVisit;
+const practical = {
+  gl: {
+    operator: 'Xestión e acceso', first: 'Nome do lugar', history: 'Historia e características do lugar',
+    next: `Que podo visitar despois de ${place.name}?`,
+    continueTo: `Continúa a pé ata ${finish}. Garda a ruta para ter á man o acceso e a seguinte parada.`,
+    returnTo: `Volve polo acceso sinalado en ${place.address} e retoma o percorrido cara a ${start}.`,
+    arrive: `Para chegar directamente, indica ${place.address}, ${place.municipality}, na ruta de transporte. Se xa estás na zona, empeza a pé en ${start}.`
+  },
+  es: {
+    operator: 'Gestión y acceso', first: 'Nombre del lugar', history: 'Historia y características del lugar',
+    next: `¿Qué puedo visitar después de ${place.name}?`,
+    continueTo: `Continúa a pie hasta ${finish}. Guarda la ruta para tener a mano el acceso y la siguiente parada.`,
+    returnTo: `Vuelve por el acceso indicado en ${place.address} y retoma el recorrido hacia ${start}.`,
+    arrive: `Para llegar directamente, indica ${place.address}, ${place.municipality}, en la ruta de transporte. Si ya estás en la zona, empieza a pie en ${start}.`
+  },
+  en: {
+    operator: 'Management and access', first: 'Place name', history: 'History and features',
+    next: `Where can I go after ${place.name}?`,
+    continueTo: `Continue on foot to ${finish}. Save the walking route for the entrance and next stop.`,
+    returnTo: `Return by the access at ${place.address} and retrace your steps towards ${start}.`,
+    arrive: `For a direct journey, set ${place.address}, ${place.municipality}, as your destination. If you are already nearby, start walking from ${start}.`
+  }
+}[locale];
+const afterVisit = endsAtPlace ? practical.returnTo : practical.continueTo;
 const distinctPhotoAdvice = place.features[locale] !== place.detail[locale];
-const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 'Park', square: 'Place', beach: 'Beach', church: 'PlaceOfWorship', theatre: 'PerformingArtsTheater', market: 'Place', stadium: 'StadiumOrArena' }[place.kind];
+const schemaType = place.slug === 'arquivo-reino-galicia' ? 'ArchiveOrganization'
+  : place.slug === 'seixo-branco' ? 'Landform'
+  : { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 'Park', square: 'Place', beach: 'Beach', church: 'PlaceOfWorship', theatre: 'PerformingArtsTheater', market: 'Place', stadium: 'StadiumOrArena' }[place.kind];
 ---
 <BaseLayout locale={locale} content={{ metaTitle: title, metaDescription: description, ogTitle: title, ogDescription: description, twitterTitle: title, twitterDescription: description }} relatedPark={{slug: place.slug, name: place.name, source: place.source, photo: place.photo, schemaType}}>
   <header class="border-b border-white/10 bg-[#071f28] text-white">
@@ -131,8 +166,9 @@ const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 
       </header>
       <div class="mx-auto max-w-7xl px-5 py-12 lg:px-8 lg:py-16">
         <div class="max-w-3xl space-y-10 text-[#354e55]">
-          <section class="card rounded-3xl p-6" id="about">
-            <h2 class="section-title text-3xl font-bold text-[#071f28]">{extra.about}</h2>
+          <section class="card rounded-3xl p-6" id="about" aria-labelledby="about-heading">
+            <h2 id="about-heading" class="section-title text-3xl font-bold text-[#071f28]">{extra.about}</h2>
+            <h3 class="mt-4 text-lg font-bold text-[#071f28]">{practical.operator}</h3>
             <p class="mt-3 leading-8">{place.management[locale]}</p>
             <p class="mt-3 leading-8">{place.history[locale]}</p>
             <a href={place.managementSource ?? place.source} class="mt-3 inline-block text-sm underline">{extra.source}</a>
@@ -147,6 +183,7 @@ const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 
             <h2 class="section-title text-3xl font-bold text-[#071f28]" id="visitor-details">{labels.details}</h2>
             <table aria-labelledby="visitor-details" class="mt-4 w-full text-left text-sm">
               <tbody class="divide-y divide-[#dce5e5]">
+                <tr><th scope="row" class="py-3 pr-4">{practical.first}</th><td class="py-3">{place.name}</td></tr>
                 <tr><th scope="row" class="py-3 pr-4">{visit.type}</th><td class="py-3">{type}</td></tr>
                 <tr><th scope="row" class="py-3 pr-4">{labels.address}</th><td class="py-3">{place.address}, {place.municipality}, {visit.country}</td></tr>
                 <tr><th scope="row" class="py-3 pr-4">{visit.time}</th><td class="py-3">{time}</td></tr>
@@ -164,13 +201,15 @@ const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 
           </section>
           <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{labels.transport}</h2>
-            <p class="mt-3 leading-8">{approach}</p>
+            <p class="mt-3 leading-8">{expanded ? practical.arrive : approach}</p>
             <a class="mt-2 inline-block font-semibold underline" href={transitRoute}>{visit.transit}</a>
           </section>
           {distinctPhotoAdvice && <section>
-            <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.history}</h2>
-            <h3 class="mt-4 text-xl font-bold text-[#071f28]">{visit.background}</h3>
-            <p class="mt-2 leading-8">{place.history[locale]}</p>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{expanded ? practical.history : visit.history}</h2>
+            {!expanded && <>
+              <h3 class="mt-4 text-xl font-bold text-[#071f28]">{visit.background}</h3>
+              <p class="mt-2 leading-8">{place.history[locale]}</p>
+            </>}
             <h3 class="mt-4 text-xl font-bold text-[#071f28]">{extra.highlights}</h3>
             <p class="mt-2 leading-8">{place.features[locale]}</p>
           </section>}
@@ -178,8 +217,8 @@ const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{labels.route}</h2>
             <ol class="mt-3 list-decimal space-y-2 pl-5 leading-7">
               <li>{extra.start} {schedule.outdoorVisit || !distinctIntro ? '' : description}</li>
-              <li>{extra.point} {schedule.outdoorVisit ? outdoorView : distinctIntro ? text.slice(description.length).trim() : place.features[locale]}</li>
-              <li>{schedule.outdoorVisit ? schedule.hours : extra.finish}</li>
+              <li>{extra.point} {schedule.outdoorVisit ? outdoorView : distinctIntro ? text.slice(description.length).trim() : ''}</li>
+              <li>{schedule.outdoorVisit ? schedule.hours : expanded ? afterVisit : extra.finish}</li>
             </ol>
             <a href={walkingRoute} class="mt-3 inline-block font-semibold underline">{extra.walk}</a>
           </section>
@@ -190,6 +229,10 @@ const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 
           <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{extra.photo}</h2>
             <p class="mt-3 leading-8">{place.detail[locale]}</p>
+            {place.detailPhoto && <figure class="mt-5">
+              <img src={place.detailPhoto.src} alt={place.detailPhoto.alt[locale]} loading="lazy" class="w-full rounded-3xl" />
+              <figcaption class="mt-2 text-sm">{place.detailPhoto.alt[locale]} · <a href={place.detailPhoto.source} class="underline">{labels.photograph}</a></figcaption>
+            </figure>}
           </section>
           <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{labels.lodging}</h2>
@@ -206,11 +249,17 @@ const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 
               {[
                 place.localQuestion[locale],
                 { question: visit.priceQuestion, answer: schedule.price },
-                { question: visit.shortQuestion, answer: schedule.outdoorVisit ? outdoorView : description },
-                ...extra.questions.map((question, i) => ({
-                  question,
-                  answer: [place.features[locale], access, approach, place.detail[locale], schedule.outdoorVisit ? outdoorView : advice][i]
-                }))
+                ...(expanded ? [
+                  { question: extra.questions[1], answer: schedule.hours },
+                  { question: extra.questions[2], answer: practical.arrive },
+                  { question: practical.next, answer: afterVisit }
+                ] : [
+                  { question: visit.shortQuestion, answer: schedule.outdoorVisit ? outdoorView : description },
+                  ...extra.questions.map((question, i) => ({
+                    question,
+                    answer: [place.features[locale], access, approach, place.detail[locale], schedule.outdoorVisit ? outdoorView : advice][i]
+                  }))
+                ])
               ].map(({question, answer}) => (
                 <div><dt class="font-bold">{question}</dt><dd class="mt-1 leading-7">{answer}</dd></div>
               ))}
