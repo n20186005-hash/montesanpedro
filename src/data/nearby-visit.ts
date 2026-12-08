@@ -105,11 +105,11 @@ export function visitorSchedule(place: NearbyPlace, locale: Locale) {
   const schedule = schedules[place.slug];
   const fallback = defaults[place.kind];
   const outdoorVisit = schedule?.outdoorVisit?.[locale];
-  const hours = (schedule?.hours ?? fallback.hours)[locale];
+  const hours = (schedule?.hours ?? place.hours ?? fallback.hours)[locale];
   return {
     hours,
-    shortHours: outdoorVisit || !schedule?.hours ? hours : hours.split('. ')[0] + '.',
-    price: (schedule?.price ?? fallback.price)[locale],
+    shortHours: outdoorVisit || !(schedule?.hours ?? place.hours) ? hours : hours.split('. ')[0] + '.',
+    price: (schedule?.price ?? place.price ?? fallback.price)[locale],
     source: schedule?.source ?? place.source,
     outdoorVisit
   };

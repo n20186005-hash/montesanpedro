@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SiteFooter from './SiteFooter.astro';
+import { content, locales, pagePath, type Locale } from '../i18n';
+import { nearbyPath, nearbyPlaces } from '../data/nearby';
+import { oldTownStops, oldTownWalk, oldTownWalkSlug } from '../data/old-town-walk';
+import { visitorSchedule } from '../data/nearby-visit';
+
+const { locale } = Astro.props as { locale: Locale };
+const guide = oldTownWalk[locale];
+const stops = oldTownStops.map((slug) => {
+  const place = nearbyPlaces.find((entry) => entry.slug === slug);
+  if (!place) throw new Error(`Missing Old Town walk stop: ${slug}`);
+  return place;
+});
+const source = visitorSchedule(stops[3], locale).source;
+const garden = visitorSchedule(stops[2], locale);
+const map = 'https://www.google.com/maps/dir/?' + new URLSearchParams({
+  api: '1', origin: 'Praza de María Pita, A Coruña',
+  destination: 'Paseo Alcalde Francisco Vázquez 2, A Coruña',
+  waypoints: 'Praza de Azcárraga, A Coruña|Xardín de San Carlos, A Coruña',
+  travelmode: 'walking'
+});
+const title = guide.title;
+const description = guide.intro;
+---
+<BaseLayout locale={locale} content={{metaTitle: title, metaDescription: description, ogTitle: title, ogDescription: description, twitterTitle: title, twitterDescription: description}} relatedPark={{slug: oldTownWalkSlug, name: title, source, schemaType: 'TouristTrip', photo: stops[0].photo}}>
+  <header class="border-b border-white/10 bg-[#071f28] text-white">
+    <nav class="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3 px-5 py-3 lg:px-8">
+      <a href={pagePath(locale)}><img src="/logo.svg" alt={guide.home} width="200" height="50" class="h-10 w-auto" /></a>
+      <div class="flex gap-2 text-xs font-bold">
+        {locales.filter((language) => language !== locale).map((language) => (
+          <a href={nearbyPath(language, oldTownWalkSlug)} hreflang={language} class="rounded-full border border-white/25 px-2.5 py-1">{language.toUpperCase()}</a>
+        ))}
+      </div>
+    </nav>
+  </header>
+  <main>
+    <header class="bg-[#0b3542] text-white">
+      <div class="mx-auto max-w-7xl px-5 py-14 lg:px-8">
+        <h1 class="section-title max-w-4xl text-4xl font-bold sm:text-6xl">{guide.title}</h1>
+        <p class="mt-5 max-w-2xl text-lg leading-8">{guide.intro}</p>
+        <a href={map} class="mt-6 inline-block rounded-full bg-[#d4c6a8] px-5 py-3 text-sm font-bold text-[#071f28]">{guide.map}</a>
+      </div>
+    </header>
+    <article class="mx-auto max-w-7xl px-5 py-12 lg:px-8">
+      <div class="max-w-3xl space-y-10 text-[#354e55]">
+        <section class="card rounded-3xl p-6">
+          <h2 class="section-title text-3xl font-bold text-[#071f28]">{guide.plan}</h2>
+          <p class="mt-3 leading-8">{guide.shortcut}</p>
+          <p class="mt-3 leading-8">{guide.closure}</p>
+          <a href={source} class="mt-2 inline-block underline">{guide.notice}</a>
+        </section>
+        <section>
+          <h2 class="section-title text-3xl font-bold text-[#071f28]">{guide.stops}</h2>
+          <ol class="mt-5 list-decimal space-y-6 pl-5">
+            {stops.map((place, i) => (
+              <li>
+                <h3 class="text-xl font-bold"><a href={nearbyPath(locale, place.slug)} class="underline">{place.name}</a> · {guide.steps[i][0]}</h3>
+                <p class="mt-2 leading-8">{guide.steps[i][1]}</p>
+                {i === 2 && <a href={garden.source} class="underline">{garden.hours}</a>}
+              </li>
+            ))}
+          </ol>
+        </section>
+      </div>
+    </article>
+  </main>
+  <SiteFooter locale={locale} footer={content[locale].footer} showVisitSnapshot={false} />
+</BaseLayout>

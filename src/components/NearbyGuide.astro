@@ -2,6 +2,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SiteFooter from './SiteFooter.astro';
 import { directoryLabel, mapLink, nearbyPath, nearbyPlaces, visitAdvice, type NearbyPlace } from '../data/nearby';
+import { oldTownStops, oldTownWalk, oldTownWalkSlug } from '../data/old-town-walk';
+import nearbyRatings from '../data/nearby-ratings.json';
 import { visitorSchedule } from '../data/nearby-visit';
 import { content, locales, pagePath, type Locale } from '../i18n';
 
@@ -10,7 +12,7 @@ const { locale, place } = Astro.props;
 const home = pagePath(locale);
 const text = place.text[locale];
 const map = mapLink(place.name, place.address, place.municipality);
-const [defaultAccess, advice] = visitAdvice[place.kind][locale];
+const [defaultAccess, advice] = visitAdvice[place.kind === 'lighthouse' && place.slug !== 'torre-de-hercules' ? 'garden' : place.kind][locale];
 const schedule = visitorSchedule(place, locale);
 const access = schedule.outdoorVisit ? schedule.hours : (place.admission?.[locale] ?? defaultAccess);
 const outdoorView = schedule.outdoorVisit;
@@ -54,17 +56,29 @@ const extra = {
   }
 }[locale];
 const mapArea = `, ${place.municipality}, Galicia, España`;
+const endsAtPlace = schedule.outdoorVisit || point === finish;
 const walkingRoute = 'https://www.google.com/maps/dir/?' + new URLSearchParams({
-  api: '1', origin: start + mapArea, destination: (schedule.outdoorVisit ? point : finish) + mapArea,
-  ...(!schedule.outdoorVisit && {waypoints: point + mapArea}), travelmode: 'walking'
+  api: '1', origin: start + mapArea, destination: (endsAtPlace ? point : finish) + mapArea,
+  ...(!endsAtPlace && { waypoints: point + mapArea }), travelmode: 'walking'
 });
-const airportStop = {
+const tabernasStop = {
   gl: 'A parada de Porta Real serve a rúa Tabernas. Desde alí segue a pé ata o número 11.',
   es: 'La parada de Porta Real da servicio a la calle Tabernas. Desde allí, sigue a pie hasta el número 11.',
   en: 'Porta Real is the stop for Rúa Tabernas. Walk from there to number 11.'
 }[locale];
-const approach = place.slug === 'casa-museo-emilia-pardo-bazan' ? airportStop : extra.approach;
-const review = place.slug === 'aquarium-finisterrae' ? {
+const approach = place.slug === 'casa-museo-emilia-pardo-bazan' ? tabernasStop : extra.approach;
+type Rating = { score: number; count: number; approximate: boolean; platform?: string; source: string; date: string };
+const rating = (nearbyRatings as Record<string, Rating | undefined>)[place.slug];
+const number = new Intl.NumberFormat(locale, { maximumFractionDigits: 1 });
+const date = rating && new Intl.DateTimeFormat(locale, {
+  dateStyle: 'medium', timeZone: 'UTC'
+}).format(new Date(rating.date));
+const review = rating ? {
+  label: `${number.format(rating.score)}/5 · ${rating.approximate ? '≈ ' : ''}${number.format(rating.count)} ${{
+    gl: 'opinións', es: 'opiniones', en: 'reviews'
+  }[locale]} · ${rating.platform ?? 'Top-Rated.Online'} · ${date}`,
+  href: rating.source
+} : place.slug === 'aquarium-finisterrae' ? {
   label: {
     gl: '4,1/5 · 1.522 opinións en Tripadvisor (ficha consultada o 4 de decembro de 2026)',
     es: '4,1/5 · 1.522 opiniones en Tripadvisor (ficha consultada el 4 de diciembre de 2026)',
@@ -74,7 +88,15 @@ const review = place.slug === 'aquarium-finisterrae' ? {
 } : undefined;
 const title = `${place.name}, ${place.municipality} | ${labels.details}`;
 const description = outdoorView ?? text.split(/(?<=[.!?])\s/)[0];
-const adjacent = nearbyPlaces.filter(({ slug, kind }) => slug !== place.slug && kind === place.kind).slice(0, 3);
+const routeLinks = nearbyPlaces.filter(({ slug, name, municipality }) =>
+  slug !== place.slug && municipality === place.municipality && (name === start || name === finish)
+);
+const sameKind = nearbyPlaces.filter(({ slug, kind }) => slug !== place.slug && kind === place.kind);
+const sameMunicipality = sameKind.filter(({ municipality }) => municipality === place.municipality);
+const adjacent = [...new Set([...routeLinks, ...sameMunicipality.slice(0, 3), ...sameKind.slice(0, 3)])];
+const nearbyBens = start === 'Parque de Bens' || finish === 'Parque de Bens';
+const distinctIntro = text !== place.history[locale];
+const distinctPhotoAdvice = place.features[locale] !== place.detail[locale];
 const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 'Park', square: 'Place', beach: 'Beach', church: 'PlaceOfWorship', theatre: 'PerformingArtsTheater', market: 'Place', stadium: 'StadiumOrArena' }[place.kind];
 ---
 <BaseLayout locale={locale} content={{ metaTitle: title, metaDescription: description, ogTitle: title, ogDescription: description, twitterTitle: title, twitterDescription: description }} relatedPark={{slug: place.slug, name: place.name, source: place.source, photo: place.photo, schemaType}}>
@@ -117,7 +139,7 @@ const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 
           </section>
           <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.intro}</h2>
-            <p class="mt-3 leading-8">{schedule.outdoorVisit ? outdoorView : text}</p>
+            {(schedule.outdoorVisit || distinctIntro) && <p class="mt-3 leading-8">{schedule.outdoorVisit ? outdoorView : text}</p>}
             <h3 class="mt-5 text-xl font-bold text-[#071f28]">{visit.tips}</h3>
             <p class="mt-2 leading-8">{access}</p>
           </section>
@@ -145,18 +167,18 @@ const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 
             <p class="mt-3 leading-8">{approach}</p>
             <a class="mt-2 inline-block font-semibold underline" href={transitRoute}>{visit.transit}</a>
           </section>
-          <section>
+          {distinctPhotoAdvice && <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.history}</h2>
             <h3 class="mt-4 text-xl font-bold text-[#071f28]">{visit.background}</h3>
             <p class="mt-2 leading-8">{place.history[locale]}</p>
             <h3 class="mt-4 text-xl font-bold text-[#071f28]">{extra.highlights}</h3>
             <p class="mt-2 leading-8">{place.features[locale]}</p>
-          </section>
+          </section>}
           <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{labels.route}</h2>
             <ol class="mt-3 list-decimal space-y-2 pl-5 leading-7">
-              <li>{extra.start} {schedule.outdoorVisit ? '' : description}</li>
-              <li>{extra.point} {schedule.outdoorVisit ? outdoorView : text.slice(description.length).trim()}</li>
+              <li>{extra.start} {schedule.outdoorVisit || !distinctIntro ? '' : description}</li>
+              <li>{extra.point} {schedule.outdoorVisit ? outdoorView : distinctIntro ? text.slice(description.length).trim() : place.features[locale]}</li>
               <li>{schedule.outdoorVisit ? schedule.hours : extra.finish}</li>
             </ol>
             <a href={walkingRoute} class="mt-3 inline-block font-semibold underline">{extra.walk}</a>
@@ -200,7 +222,11 @@ const schemaType = { museum: 'Museum', lighthouse: 'TouristAttraction', garden: 
           </section>
           <nav aria-label={directoryLabel[locale]} class="card rounded-3xl p-6">
             <a href={home + '#arredores'} class="font-bold underline">{directoryLabel[locale]}</a>
-            {adjacent.length > 0 && <ul class="mt-3 space-y-2">{adjacent.map((other) => <li><a href={nearbyPath(locale, other.slug)} class="underline">{other.name}</a></li>)}</ul>}
+            {oldTownStops.includes(place.slug) && <p class="mt-3"><a href={nearbyPath(locale, oldTownWalkSlug)} class="font-semibold underline">{oldTownWalk[locale].short}</a></p>}
+            {(adjacent.length > 0 || nearbyBens) && <ul class="mt-3 space-y-2">
+              {nearbyBens && <li><a href={nearbyPath(locale, 'parque-de-bens')} class="underline">Parque de Bens</a></li>}
+              {adjacent.map((other) => <li><a href={nearbyPath(locale, other.slug)} class="underline">{other.name}</a></li>)}
+            </ul>}
           </nav>
         </div>
       </div>

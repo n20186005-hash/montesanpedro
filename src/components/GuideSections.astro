@@ -4,6 +4,7 @@ import { locales, pagePath, type Locale } from '../i18n';
 import type { Content } from '../i18n';
 import SiteFooter from './SiteFooter.astro';
 import { bensPath, bensIntro } from '../data/bens';
+import { oldTownWalk, oldTownWalkSlug } from '../data/old-town-walk';
 import { directoryLabel, nearbyPath, nearbyPlaces } from '../data/nearby';
 
 interface Props { locale: Locale; content: Content; }
@@ -230,6 +231,7 @@ const langLabel: Record<Locale, string> = { gl: 'GL', es: 'ES', en: 'EN' };
     <div class="card mt-8 rounded-3xl p-6">
       <h3 class="section-title text-3xl font-bold text-[#071f28]">{directoryLabel[locale]}</h3>
       <ul class="mt-5 grid gap-3 text-sm font-semibold text-[#0b3542] sm:grid-cols-2 lg:grid-cols-3">
+        <li><a href={nearbyPath(locale, oldTownWalkSlug)} class="underline underline-offset-4">{oldTownWalk[locale].short}</a></li>
         {nearbyPlaces.map((place) => <li><a href={nearbyPath(locale, place.slug)} class="underline underline-offset-4">{place.name}</a></li>)}
       </ul>
     </div>

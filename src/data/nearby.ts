@@ -1,4 +1,5 @@
 import rawPlaces from './nearby-places.json';
+import expansion from './nearby-expansion.json';
 import { pagePath, type Locale } from '../i18n';
 
 type PlaceKind = keyof typeof visitAdvice;
@@ -15,6 +16,8 @@ export interface NearbyPlace {
   managementSource?: string;
   history: Record<Locale, string>;
   admission?: Record<Locale, string>;
+  hours?: Record<Locale, string>;
+  price?: Record<Locale, string>;
   suggestedMinutes: [number, number];
   localQuestion: Record<Locale, { question: string; answer: string }>;
   features: Record<Locale, string>;
@@ -22,7 +25,7 @@ export interface NearbyPlace {
   photo?: string;
   photoSource?: string;
 }
-export const nearbyPlaces = rawPlaces as NearbyPlace[];
+export const nearbyPlaces = [...rawPlaces, ...expansion] as NearbyPlace[];
 
 export function nearbyPath(locale: Locale, slug: string): string {
   return `${pagePath(locale)}${slug}/`;
