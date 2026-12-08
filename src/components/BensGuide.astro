@@ -50,6 +50,41 @@ const visit = {
     questions: [['Can I enter from O Portiño?', 'Yes. The birdwatching route passes through the harbour and climbs into Bens. Allow for the uphill stretch on your way in.'], ['Which route works if I have little time?', 'Explore the lake area and return through the same entrance instead of climbing to the upper park.'], ['Where are the toilet and playground?', 'The city lists an accessible toilet by the playground. If that is your first stop, locate it before choosing an entrance.'], ['What can I see on the climb?', 'Pause at one side of the trail. The city route lists goldfinches and European stonechats among the birds along the way.'], ['Can I take a lift up from O Portiño?', 'The route from O Portiño to Parque de Bens follows paths. The panoramic lift is a separate facility at Monte de San Pedro.']]
   }
 }[locale];
+const planning = {
+  gl: {
+    intro: 'Explorar o parque', advice: 'Se queres unha volta curta, vai directamente ao lago. Para enlazar co Portiño, conta coa pendente e reserva tempo para regresar polo mesmo camiño.',
+    features: 'Que observar', view: 'Compara o paseo preto da auga coa parte alta, onde o camiño ábrese á costa. As vistas e os lugares para parar cambian segundo a cota.',
+    type: 'Tipo de lugar', category: 'Parque costeiro municipal', title: 'Nome', rules: 'Durante a visita', keep: 'Mantente nas sendas, deixa paso e observa as aves desde o camiño.',
+    journey: 'Planificar o traxecto en transporte público', walk: 'Abrir o percorrido a pé desde O Portiño',
+    questions: [
+      ['Canto custa entrar?', 'O acceso ao parque é libre.'],
+      ['Onde comezo para combinar Bens co Monte de San Pedro?', 'Empeza no paseo ao pé do Monte, continúa por O Portiño e sobe a Bens. Se xa estás no cumio, conta tamén coa baixada á costa.']
+    ]
+  },
+  es: {
+    intro: 'Explorar el parque', advice: 'Si quieres una vuelta corta, ve directamente al lago. Para enlazar con O Portiño, cuenta con la pendiente y reserva tiempo para regresar por el mismo camino.',
+    features: 'Qué observar', view: 'Compara el paseo junto al agua con la parte alta, donde el camino se abre hacia la costa. Las vistas y los lugares para parar cambian según la altura.',
+    type: 'Tipo de lugar', category: 'Parque costero municipal', title: 'Nombre', rules: 'Durante la visita', keep: 'Mantente en los senderos, deja paso y observa las aves desde el camino.',
+    journey: 'Planificar el trayecto en transporte público', walk: 'Abrir el recorrido a pie desde O Portiño',
+    questions: [
+      ['¿Cuánto cuesta entrar?', 'El acceso al parque es libre.'],
+      ['¿Dónde empiezo para combinar Bens con el Monte de San Pedro?', 'Empieza en el paseo al pie del Monte, continúa por O Portiño y sube a Bens. Si ya estás en la cima, cuenta también con el descenso a la costa.']
+    ]
+  },
+  en: {
+    intro: 'Explore the park', advice: 'For a short visit, go straight to the lake. From O Portiño, allow for the climb and leave time to return by the same path.',
+    features: 'What to look for', view: 'Compare the waterside walk with the upper paths, where the coast comes into view. The outlook and the places to stop change as you gain height.',
+    type: 'Type of site', category: 'Municipal coastal park', title: 'Name', rules: 'During your visit', keep: 'Stay on the paths, leave room for others and watch birds from the trail.',
+    journey: 'Plan the journey by public transport', walk: 'Open the walking route from O Portiño',
+    questions: [
+      ['How much is admission?', 'The park is free to enter.'],
+      ['Where do I start if I want to combine Bens with Monte de San Pedro?', 'Start on the promenade below Monte de San Pedro, continue through O Portiño, and climb to Bens. If you are already at the summit, allow for the descent to the coast first.']
+    ]
+  }
+}[locale];
+const getDirections = (params: Record<string, string>) => 'https://www.google.com/maps/dir/?' + new URLSearchParams({
+  api: '1', destination: 'Parque de Bens, 15011 A Coruña, Galicia', ...params
+});
 const bensPhoto = '/images/nearby/parque-de-bens.jpg';
 const photoSource = 'https://www.galiciamaxica.eu/galicia/a-coruna/comarca-da-coruna/a-coruna-a-coruna/parque-de-bens/';
 const reviewSource = 'https://www.minube.com/rincon/parque-de-bens-a3591453';
@@ -83,17 +118,27 @@ const mapUrl = 'https://www.google.com/maps/search/?api=1&query=Parque+de+Bens%2
       </header>
       <div class="mx-auto max-w-7xl px-5 py-12 lg:px-8 lg:py-16">
         <div class="max-w-3xl space-y-10">
-          <section>
+          <section id="explore">
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{planning.intro}</h2>
+            <p class="mt-3 leading-8">{planning.advice}</p>
+            <h3 class="mt-4 text-xl font-bold">{planning.features}</h3>
+            <p class="mt-2 leading-8">{planning.view}</p>
+          </section>
+          <section id="about">
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{practical.about}</h2>
             <p class="mt-3 leading-8 text-[#354e55]">{practical.operator}</p>
           </section>
-          <section class="card rounded-3xl p-6">
-            <h2 class="section-title text-3xl font-bold text-[#071f28]">{practical.basics}</h2>
-            <dl class="mt-4 space-y-4 text-[#354e55]">
-              <div><dt class="font-bold">{practical.access}</dt><dd><a href={mapUrl} class="underline">{practical.entrance}</a></dd></div>
-              <div><dt class="font-bold">{practical.duration}</dt><dd>{practical.length}</dd></div>
-              <div><dt class="font-bold">{practical.transport}</dt><dd>{practical.arrive}</dd></div>
-            </dl>
+          <section class="card rounded-3xl p-6" id="practical">
+            <h2 id="bens-facts" class="section-title text-3xl font-bold text-[#071f28]">{practical.basics}</h2>
+            <table aria-labelledby="bens-facts" class="mt-4 w-full text-left text-sm">
+              <tbody class="divide-y divide-[#dce5e5]">
+                <tr><th scope="row" class="py-3 pr-4">{planning.title}</th><td class="py-3">{bensName}</td></tr>
+                <tr><th scope="row" class="py-3 pr-4">{planning.type}</th><td class="py-3">{planning.category}</td></tr>
+                <tr><th scope="row" class="py-3 pr-4">{practical.access}</th><td class="py-3"><a href={mapUrl} class="underline">{practical.entrance}</a></td></tr>
+                <tr><th scope="row" class="py-3 pr-4">{practical.duration}</th><td class="py-3">{practical.length}</td></tr>
+                <tr><th scope="row" class="py-3 pr-4">{visit.price}</th><td class="py-3">{visit.admission}</td></tr>
+              </tbody>
+            </table>
           </section>
           <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.hours}</h2>
@@ -102,6 +147,11 @@ const mapUrl = 'https://www.google.com/maps/search/?api=1&query=Parque+de+Bens%2
           <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.price}</h2>
             <p class="mt-3 leading-8">{visit.admission}</p>
+          </section>
+          <section>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{practical.transport}</h2>
+            <p class="mt-3 leading-8">{practical.arrive}</p>
+            <a href={getDirections({ travelmode: 'transit' })} class="mt-2 inline-block underline">{planning.journey}</a>
           </section>
           <figure>
             <img src={bensPhoto} alt={practical.photo} width="1000" height="667" class="w-full rounded-3xl" loading="lazy" />
@@ -116,6 +166,11 @@ const mapUrl = 'https://www.google.com/maps/search/?api=1&query=Parque+de+Bens%2
           <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.route}</h2>
             <ol class="mt-3 list-decimal space-y-2 pl-5 leading-7">{visit.steps.map((step) => <li>{step}</li>)}</ol>
+            <a href={getDirections({ origin: 'Porto do Portiño, A Coruña', travelmode: 'walking' })} class="mt-3 inline-block underline">{planning.walk}</a>
+          </section>
+          <section>
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{planning.rules}</h2>
+            <p class="mt-3 leading-8">{planning.keep}</p>
           </section>
           <section>
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.photo}</h2>
@@ -125,16 +180,16 @@ const mapUrl = 'https://www.google.com/maps/search/?api=1&query=Parque+de+Bens%2
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.lodging}</h2>
             <p class="mt-3 leading-8">{visit.stay}</p>
           </section>
-          <section>
-            <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.qa}</h2>
-            <dl class="mt-4 space-y-4">{visit.questions.map(([question, answer]) => <div><dt class="font-bold">{question}</dt><dd class="mt-1 leading-7">{answer}</dd></div>)}</dl>
-          </section>
-          <section>
+          <section id="reviews">
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{practical.reviews}</h2>
             <p class="mt-3"><a href={reviewSource} class="underline">{rating}</a></p>
             <a href={mapUrl} class="mt-3 inline-block font-semibold text-[#0b3542] underline">{practical.rating}</a>
           </section>
-          <section>
+          <section id="faq">
+            <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.qa}</h2>
+            <dl class="mt-4 space-y-4">{[...visit.questions, ...planning.questions].map(([question, answer]) => <div><dt class="font-bold">{question}</dt><dd class="mt-1 leading-7">{answer}</dd></div>)}</dl>
+          </section>
+          <section id="directions">
             <h2 class="section-title text-3xl font-bold text-[#071f28]">{visit.map}</h2>
             <a href={mapUrl} class="mt-3 inline-block underline">Parque de Bens, 15011 A Coruña</a>
           </section>

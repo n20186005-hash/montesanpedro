@@ -1,0 +1,327 @@
+{
+  "torre-de-hercules": {
+    "gl": "Antes de subir, decide entre a visita interior con escaleiras e o paseo exterior. Se tes pouco tempo, baixa a As Lapas pola vista do faro desde a enseada.",
+    "es": "Antes de subir, elige entre la visita interior con escaleras y el paseo exterior. Con poco tiempo, baja a As Lapas para ver el faro desde la ensenada.",
+    "en": "Before climbing, choose between the tower interior with stairs and the outdoor walk. If time is short, head to As Lapas for the view of the lighthouse from the cove."
+  },
+  "aquarium-finisterrae": {
+    "gl": "Para ver o Nautilus sen présa, fai a visita interior primeiro e deixa os espazos exteriores para despois. Conta a última entrada desde a hora de peche, antes de planificar o paseo ata a Torre.",
+    "es": "Para ver el Nautilus con calma, recorre primero el interior y deja los espacios exteriores para después. Calcula el último acceso a partir de la hora de cierre antes de planificar el paseo hasta la Torre.",
+    "en": "Start indoors to allow time for the Nautilus room, then see the outdoor areas. Work back from closing time to find the last admission before planning the walk to the Tower."
+  },
+  "domus": {
+    "gl": "Desde o paseo, localiza primeiro a fachada curva e logo sobe pola rúa Ángel Rebollo. Coa visita feita, baixa ao Matadoiro para continuar á beira do mar.",
+    "es": "Desde el paseo, localiza primero la fachada curva y sube después por la calle Ángel Rebollo. Tras la visita, baja al Matadero para seguir junto al mar.",
+    "en": "Spot the curved facade from the seafront, then head up Rúa Ángel Rebollo. After the museum, go down to Matadoiro to continue by the water."
+  },
+  "casa-das-ciencias": {
+    "gl": "Se a sesión do planetario é a prioridade, consulta a programación antes de escoller o horario. Deixa o paseo polo parque para antes ou despois da sesión.",
+    "es": "Si la sesión del planetario es la prioridad, consulta la programación antes de elegir el horario. Deja el paseo por el parque para antes o después de la sesión.",
+    "en": "If the planetarium is your priority, check its programme before choosing when to go. Walk through the park before or after your session."
+  },
+  "museo-belas-artes": {
+    "gl": "Con pouco tempo, escolle unha sala da colección permanente ou unha exposición temporal. A parada de Rúa Zalaeta pode continuar polo Orzán sen volver á praza de España.",
+    "es": "Con poco tiempo, elige una sala de la colección permanente o una exposición temporal. Desde la calle Zalaeta puedes continuar hacia el Orzán sin volver a la plaza de España.",
+    "en": "With limited time, pick a permanent collection gallery or a temporary exhibition. From Rúa Zalaeta, continue to Orzán without backtracking through Praza de España."
+  },
+  "castelo-de-san-anton": {
+    "gl": "Durante as obras, remata o percorrido antes da pasarela. Desde ese lado podes encadrar a antiga illa e ver como a fortaleza domina a entrada ao porto interior.",
+    "es": "Durante las obras, termina el recorrido antes de la pasarela. Desde ese lado puedes encuadrar la antigua isla y ver cómo la fortaleza domina la entrada al puerto interior.",
+    "en": "During the works, finish your walk before the causeway. From that side you can frame the former island and see how the fort overlooks the inner harbour entrance."
+  },
+  "museo-militar": {
+    "gl": "Entra desde a praza de Carlos I e escolle primeiro a colección que che interesa. Ao saír, o xardín de San Carlos ofrece unha pausa exterior sen volver ao Parrote.",
+    "es": "Entra desde la plaza de Carlos I y elige primero la colección que te interesa. Al salir, el jardín de San Carlos ofrece una pausa al aire libre sin volver al Parrote.",
+    "en": "Enter from Praza de Carlos I and choose your collection first. Afterwards, take an outdoor break at San Carlos Garden without returning to O Parrote."
+  },
+  "casa-museo-picasso": {
+    "gl": "Busca o portal do número 14 e deixa máis tempo para a vivenda que para a fachada. Se segues cara a Riazor, retoma o paseo desde a praza de Pontevedra.",
+    "es": "Busca el portal del número 14 y dedica más tiempo a la vivienda que a la fachada. Si sigues hacia Riazor, retoma el paseo desde la plaza de Pontevedra.",
+    "en": "Look for doorway number 14 and spend most of your time in the apartment. If continuing to Riazor, resume your walk from Praza de Pontevedra."
+  },
+  "casa-museo-emilia-pardo-bazan": {
+    "gl": "Co interior pechado por obras, fai a parada na rúa Tabernas e usa a visita virtual para coñecer as salas. A igrexa de Santiago é unha boa continuación do paseo exterior.",
+    "es": "Con el interior cerrado por obras, haz la parada en la calle Tabernas y usa la visita virtual para conocer las salas. La iglesia de Santiago es una buena continuación del paseo exterior.",
+    "en": "While the interior is closed for renovation, stop on Rúa Tabernas and use the virtual visit to see the rooms. Continue to Santiago Church for an outdoor stop."
+  },
+  "casa-museo-maria-pita": {
+    "gl": "Reserva a visita á casa na rúa Ferrarías e deixa a praza para despois. Na praza terás perspectiva para ver xuntas a estatua e a fachada municipal.",
+    "es": "Reserva la visita a la casa en la calle Herrerías y deja la plaza para después. En la plaza tendrás perspectiva para ver juntas la estatua y la fachada municipal.",
+    "en": "Visit the house on Rúa Ferrarías first and leave the square for later. In the square you can step back to see the statue and city hall together."
+  },
+  "praza-de-maria-pita": {
+    "gl": "Cruza desde Rego de Auga ata a estatua e volve polos soportais se chove. Para continuar cara ao porto, toma o Parrote desde a Cidade Vella.",
+    "es": "Cruza desde Rego de Auga hasta la estatua y vuelve por los soportales si llueve. Para seguir hacia el puerto, toma el Parrote desde la Ciudad Vieja.",
+    "en": "Cross from Rego de Auga to the statue and return under the arcades if it rains. To continue towards the harbour, go through the Old Town to O Parrote."
+  },
+  "xardins-de-mendez-nunez": {
+    "gl": "Comeza no Obelisco e escolle dous puntos entre os parterres, os monumentos e o Quiosco Alfonso. Sae cara á Mariña para seguir a pé polos soportais.",
+    "es": "Empieza en el Obelisco y elige dos paradas entre los parterres, los monumentos y el Quiosco Alfonso. Sal hacia la Marina para seguir a pie por los soportales.",
+    "en": "Start at the Obelisk and pick two stops among the flowerbeds, monuments and Quiosco Alfonso. Exit towards the Marina to continue under the arcades."
+  },
+  "xardin-de-san-carlos": {
+    "gl": "Entra pola rúa de San Carlos e deixa o miradoiro para o final do xardín. Se atopas a porta pechada, continúa polo exterior cara ao Parrote.",
+    "es": "Entra por la calle de San Carlos y deja el mirador para el final del jardín. Si encuentras la puerta cerrada, continúa por el exterior hacia el Parrote.",
+    "en": "Enter from Rúa de San Carlos and save the viewpoint for the end. If the gate is closed, continue outside towards O Parrote."
+  },
+  "parque-de-santa-margarida": {
+    "gl": "Usa a Glorieta de América como inicio e toma a Casa das Ciencias como referencia no interior. Se tes entrada para o planetario, garda a volta longa polo parque para despois.",
+    "es": "Usa la Glorieta de América como inicio y toma la Casa de las Ciencias como referencia dentro del parque. Si tienes entrada para el planetario, deja la vuelta larga para después.",
+    "en": "Start at Glorieta de América and use Casa das Ciencias as your landmark inside the park. With a planetarium ticket, save the longer park walk for afterwards."
+  },
+  "parque-de-eiris": {
+    "gl": "Escolle a entrada do barrio e marca por onde vas volver antes de subir. Para unha visita curta, quédate nos percorridos próximos ao acceso en vez de atravesar toda a ladeira.",
+    "es": "Elige la entrada del barrio y marca por dónde regresarás antes de subir. Para una visita corta, quédate en los caminos próximos al acceso en lugar de atravesar toda la ladera.",
+    "en": "Choose the neighbourhood entrance and mark where you will return before walking uphill. For a short visit, stay on the paths near that entrance instead of crossing the whole slope."
+  },
+  "praia-de-riazor": {
+    "gl": "Comeza polo extremo do estadio e percorre a curva polo paseo. Para ligar con Orzán, mantente á altura da avenida; baixa á area só na parada que queiras facer.",
+    "es": "Empieza en el extremo del estadio y sigue la curva por el paseo. Para enlazar con Orzán, mantente a la altura de la avenida y baja a la arena solo en la parada que elijas.",
+    "en": "Start at the stadium end and follow the curve along the seafront. Stay on the promenade to reach Orzán, going down to the sand only at your chosen stop."
+  },
+  "praia-do-orzan": {
+    "gl": "Toma a liña da beiramar como ruta principal. Se queres ver tamén o Matadoiro, reserva a baixada á area para unha soa das dúas praias.",
+    "es": "Toma la línea de la costa como ruta principal. Si quieres ver también el Matadero, reserva la bajada a la arena para una sola de las dos playas.",
+    "en": "Use the seafront as your main route. If you want to see Matadoiro too, go down to the sand at just one of the two beaches."
+  },
+  "praia-do-matadoiro": {
+    "gl": "Para unha parada curta entre o Orzán e a Domus, mira a enseada desde a parte alta. Se a auga ocupa boa parte da area, continúa polo paseo.",
+    "es": "Para una parada corta entre el Orzán y la Domus, mira la ensenada desde arriba. Si el agua ocupa gran parte de la arena, continúa por el paseo.",
+    "en": "For a short stop between Orzán and Domus, view the cove from above. If water covers much of the sand, continue along the promenade."
+  },
+  "praia-das-lapas": {
+    "gl": "Pasa primeiro pola beira que dá á avenida de Navarra. Para a fotografía de conxunto, deixa espazo por riba da enseada para incluír a Torre.",
+    "es": "Pasa primero por el borde que da a la avenida de Navarra. Para la foto de conjunto, deja espacio por encima de la ensenada para incluir la Torre.",
+    "en": "Start at the edge facing Avenida de Navarra. For an overview photo, leave space above the cove to include the Tower."
+  },
+  "praia-de-san-amaro": {
+    "gl": "Usa a rúa de San Amaro para chegar á enseada. Se vas seguir ata a Torre, reserva o tempo de praia para a ida e fai o resto desde o paseo.",
+    "es": "Usa la calle de San Amaro para llegar a la ensenada. Si vas a seguir hasta la Torre, dedica tiempo a la playa a la ida y continúa después por el paseo.",
+    "en": "Use Rúa San Amaro to reach the cove. If continuing to the Tower, spend time at the beach on the way and use the promenade for the rest of the walk."
+  },
+  "praia-de-oza": {
+    "gl": "Organiza o paseo desde Os Castros, pola banda interior da ría. Se partes de Riazor, busca a ruta de transporte directamente a Oza antes de iniciar o paseo.",
+    "es": "Organiza el paseo desde Os Castros, en la banda interior de la ría. Si partes de Riazor, busca transporte directo a Oza antes de iniciar el paseo.",
+    "en": "Start in Os Castros on the inner estuary. If coming from Riazor, plan the transport leg directly to Oza before starting the walk."
+  },
+  "obelisco-millennium": {
+    "gl": "Busca o monumento no tramo marítimo de Labañou. Para continuar cara ao Monte, separa a parada no paseo da subida ao parque e deixa tempo para a pendente.",
+    "es": "Busca el monumento en el tramo marítimo de Labañou. Para seguir al Monte, separa la parada en el paseo de la subida al parque y deja tiempo para la cuesta.",
+    "en": "Look for the monument on the Labañou seafront. If continuing to Monte de San Pedro, treat the promenade stop and the uphill walk into the park as separate stages."
+  },
+  "obelisco-dos-cantons": {
+    "gl": "Queda no lado do Cantón Grande antes de entrar nos xardíns. Mira o reloxo antes de afastarte cara á Mariña; vese mellor con certa distancia.",
+    "es": "Queda en el lado del Cantón Grande antes de entrar en los jardines. Mira el reloj antes de alejarte hacia la Marina; se ve mejor con algo de distancia.",
+    "en": "Meet on the Cantón Grande side before entering the gardens. Look up at the clock before walking towards the Marina; it is easier to see from a few steps back."
+  },
+  "igrexa-de-santiago": {
+    "gl": "Achega desde o Parrote e observa a portada antes de decidir se entrar. Se hai culto, continúa pola rúa Tabernas e deixa a visita interior para outro momento.",
+    "es": "Acércate desde el Parrote y observa la portada antes de decidir si entras. Si hay culto, continúa por la calle Tabernas y deja la visita interior para otro momento.",
+    "en": "Approach from O Parrote and look at the doorway before deciding whether to enter. During services, continue along Rúa Tabernas and leave the interior for another time."
+  },
+  "colexiata-de-santa-maria": {
+    "gl": "Sitúate no lado oposto da praza para ver o rosetón e a portada no mesmo eixe. Para continuar pola Cidade Vella, o convento de Santa Bárbara encaixa como parada exterior próxima.",
+    "es": "Sitúate en el lado opuesto de la plaza para ver el rosetón y la portada en un mismo eje. Para continuar por la Ciudad Vieja, el convento de Santa Bárbara encaja como parada exterior cercana.",
+    "en": "Stand across the square to see the rose window and doorway on one axis. For another outdoor stop in the Old Town, continue to Santa Bárbara Convent."
+  },
+  "convento-de-santa-barbara": {
+    "gl": "Planifica a parada na praza: hai espazo para observar o conxunto sen bloquear o acceso. Se buscas outra portada histórica, continúa á colexiata.",
+    "es": "Planifica la parada en la plaza: hay espacio para observar el conjunto sin bloquear el acceso. Si buscas otra portada histórica, continúa a la colegiata.",
+    "en": "Plan to stop in the square, where you can view the complex without blocking the entrance. For another historic doorway, continue to the collegiate church."
+  },
+  "teatro-rosalia-de-castro": {
+    "gl": "A rúa Rego de Auga é o acceso máis directo dende María Pita. En noite de función, fai a parada fotográfica antes da apertura de portas para evitar a cola.",
+    "es": "La calle Rego de Auga es el acceso más directo desde María Pita. En noche de función, haz la parada fotográfica antes de la apertura de puertas para evitar la cola.",
+    "en": "Rúa Rego de Auga is the direct approach from María Pita. On performance nights, take your exterior photo before doors open and the queue forms."
+  },
+  "pazo-da-opera": {
+    "gl": "Para unha función, pon a Glorieta de América como destino e identifica a entrada antes de entrar no parque. Para unha visita exterior, enlaza coa primeira senda de Santa Margarida.",
+    "es": "Para una función, marca la Glorieta de América como destino e identifica la entrada antes de entrar en el parque. Para una visita exterior, enlaza con el primer sendero de Santa Margarita.",
+    "en": "For a show, set Glorieta de América as your destination and locate the venue entrance before entering the park. For an exterior visit, link up with the first Santa Margarida path."
+  },
+  "mercado-de-san-agustin": {
+    "gl": "Mira a cuberta desde a praza antes de entrar nos corredores do mercado. Para combinar compra e paseo, visita os postos primeiro e deixa María Pita para a saída.",
+    "es": "Mira la cubierta desde la plaza antes de entrar en los pasillos del mercado. Para combinar compra y paseo, visita primero los puestos y deja María Pita para la salida.",
+    "en": "See the roof from the square before going into the market aisles. To combine shopping with a walk, visit the stalls first and save María Pita for afterwards."
+  },
+  "estadio-de-riazor": {
+    "gl": "Garda o número de porta da entrada antes de saír da praia. Se só ves o exterior, sitúate no paseo para abarcar o estadio sen meterte no fluxo de entrada.",
+    "es": "Guarda el número de puerta de la entrada antes de salir de la playa. Si solo ves el exterior, sitúate en el paseo para abarcar el estadio sin entrar en el flujo de acceso.",
+    "en": "Save your ticket’s gate number before leaving the beach. For an exterior view, stay on the promenade to frame the stadium away from entering crowds."
+  },
+  "castelo-de-santa-cruz": {
+    "gl": "Pon Porto de Santa Cruz como chegada e toma a pasarela desde o paseo. Distingue a volta exterior pola illa da visita aos espazos que abre o CEIDA.",
+    "es": "Marca Porto de Santa Cruz como llegada y toma la pasarela desde el paseo. Distingue el recorrido exterior por la isla de la visita a los espacios que abre el CEIDA.",
+    "en": "Set Porto de Santa Cruz as your arrival point and take the footbridge from the promenade. Plan the island’s exterior walk separately from the rooms opened by CEIDA."
+  },
+  "kiosco-alfonso": {
+    "gl": "Se chegas entre as dúas quendas da sala, percorre os xardíns e volve á entrada pola tarde.",
+    "es": "Si llegas entre las dos franjas de la sala, recorre los jardines y vuelve a la entrada por la tarde.",
+    "en": "If you arrive between gallery sessions, walk through the gardens and return for the afternoon opening."
+  },
+  "fundacion-luis-seoane": {
+    "gl": "Combina a exposición cunha parada ao aire libre en San Carlos. Na fundación, dá prioridade á mostra que figura na programación da túa data.",
+    "es": "Combina la exposición con una parada al aire libre en San Carlos. En la fundación, da prioridad a la muestra que figura en la agenda de tu fecha.",
+    "en": "Pair the exhibition with an outdoor stop at San Carlos. At the foundation, start with the show scheduled for the day of your visit."
+  },
+  "muncyt": {
+    "gl": "Se vas en familia, comeza polos obxectos de maior tamaño e deixa as vitrinas para a segunda parte. A saída pode continuar pola beiramar de Riazor.",
+    "es": "Si vas en familia, empieza por los objetos de mayor tamaño y deja las vitrinas para la segunda parte. Al salir puedes continuar por el paseo de Riazor.",
+    "en": "With family, start with the largest objects and save the display cases for the second half. After leaving, continue along the Riazor waterfront."
+  },
+  "mega": {
+    "gl": "Escolle o tipo de entrada pola actividade incluída e usa o número 6 da rúa como referencia. Para combinar con Ágora, separa a hora do museo da seguinte actividade.",
+    "es": "Elige el tipo de entrada por la actividad incluida y usa el número 6 de la calle como referencia. Para combinar con Ágora, deja margen entre el museo y la siguiente actividad.",
+    "en": "Choose your ticket by the activity it includes and use number 6 as your landmark. Leave time between your museum slot and any event at Ágora."
+  },
+  "fundacion-barrie": {
+    "gl": "Usa o número 9 do Cantón Grande para entrar. Se a sala está entre quendas, fai primeiro o percorrido curto polo Obelisco e os xardíns.",
+    "es": "Usa el número 9 del Cantón Grande para entrar. Si la sala está entre franjas, haz primero el recorrido corto por el Obelisco y los jardines.",
+    "en": "Enter at Cantón Grande 9. Between gallery sessions, do the short walk past the Obelisk and the gardens first."
+  },
+  "sede-afundacion": {
+    "gl": "Antes de cruzar aos xardíns, localiza o número 8. Se vas a unha charla, segue a hora da actividade, que pode ser distinta da apertura das exposicións.",
+    "es": "Antes de cruzar a los jardines, localiza el número 8. Si vas a una charla, sigue la hora de la actividad, que puede ser distinta de la apertura de las exposiciones.",
+    "en": "Locate number 8 before crossing to the gardens. For a talk, follow its scheduled start time, which can differ from gallery opening hours."
+  },
+  "arquivo-reino-galicia": {
+    "gl": "Se vas consultar documentos, prepara a referencia no catálogo. Se a túa parada é exterior, combina a fachada da praza de Carlos I co miradoiro de San Carlos.",
+    "es": "Si vas a consultar documentos, prepara la referencia en el catálogo. Si tu parada es exterior, combina la fachada de la plaza de Carlos I con el mirador de San Carlos.",
+    "en": "If consulting documents, prepare the catalogue reference. For an outdoor stop, pair the Praza de Carlos I facade with the San Carlos viewpoint."
+  },
+  "igrexa-san-xurxo": {
+    "gl": "Pasa de María Pita á praza do Marqués de San Martín para ver as torres de fronte. Se hai culto, segue cara a Azcárraga despois da parada exterior.",
+    "es": "Pasa de María Pita a la plaza del Marqués de San Martín para ver las torres de frente. Si hay culto, sigue hacia Azcárraga tras la parada exterior.",
+    "en": "From María Pita, cross to Praza do Marqués de San Martín for a head-on view of the towers. During a service, continue to Azcárraga after your exterior stop."
+  },
+  "convento-santo-domingo": {
+    "gl": "A praza de Santo Domingo permite ver o conxunto desde fóra. Remata en San Carlos se buscas un miradoiro aberto despois da parada relixiosa.",
+    "es": "La plaza de Santo Domingo permite ver el conjunto desde fuera. Termina en San Carlos si buscas un mirador abierto después de la parada religiosa.",
+    "en": "See the complex from Praza de Santo Domingo. Finish at San Carlos if you want an open viewpoint after the church stop."
+  },
+  "praza-azcarraga": {
+    "gl": "Entre Santiago e a colexiata, usa a fonte como punto de encontro. Con pouco tempo, cruza a praza pola parte central e segue cara a San Carlos.",
+    "es": "Entre Santiago y la colegiata, usa la fuente como punto de encuentro. Con poco tiempo, cruza la plaza por el centro y sigue hacia San Carlos.",
+    "en": "Between Santiago and the collegiate church, use the fountain as your meeting point. If time is short, cross the centre of the square and continue to San Carlos."
+  },
+  "palacio-capitania": {
+    "gl": "Desde Azcárraga, entra na praza da Constitución e mira o palacio antes de baixar ao Parrote. Para unha visita interior, usa a información oficial de grupos.",
+    "es": "Desde Azcárraga, entra en la plaza de la Constitución y mira el palacio antes de bajar al Parrote. Para una visita interior, usa la información oficial de grupos.",
+    "en": "From Azcárraga, enter Praza da Constitución and look at the palace before heading down to O Parrote. For interior visits, use the official group visitor information."
+  },
+  "galerias-marina": {
+    "gl": "Usa primeiro o lado do porto para a vista de conxunto. Se chove, fai a segunda parte do paseo baixo os soportais cara a María Pita.",
+    "es": "Usa primero el lado del puerto para la vista de conjunto. Si llueve, haz la segunda parte del paseo bajo los soportales hacia María Pita.",
+    "en": "Start on the harbour side for the broad view. If it rains, do the second part of the walk under the arcades towards María Pita."
+  },
+  "mercado-praza-lugo": {
+    "gl": "Chega pola mañá e entra desde a praza, no número 30. Para evitar retroceder, sae cara á rúa Juan Flórez despois de percorrer os postos.",
+    "es": "Llega por la mañana y entra desde la plaza, en el número 30. Para evitar retroceder, sal hacia la calle Juan Flórez después de recorrer los puestos.",
+    "en": "Arrive in the morning and enter from number 30 on the square. After seeing the stalls, leave towards Rúa Juan Flórez to avoid doubling back."
+  },
+  "mercado-monte-alto": {
+    "gl": "Desde Campo da Leña, toma Forcarei como destino para a compra da mañá. Deixa a baixada a San Amaro para despois de saír do mercado.",
+    "es": "Desde Campo da Leña, toma Forcarei como destino para la compra de la mañana. Deja la bajada a San Amaro para después de salir del mercado.",
+    "en": "From Campo da Leña, set Forcarei as your destination for morning shopping. Save the downhill walk to San Amaro until after the market."
+  },
+  "parque-adolfo-suarez": {
+    "gl": "Desde San Pedro de Visma, escolle unha cota da ladeira antes de decidir se segues a Bens. Para unha visita breve, volve polo mesmo acceso.",
+    "es": "Desde San Pedro de Visma, elige una altura de la ladera antes de decidir si sigues a Bens. Para una visita breve, vuelve por el mismo acceso.",
+    "en": "From San Pedro de Visma, pick a level on the hillside before deciding whether to continue to Bens. For a brief visit, return by the same entrance."
+  },
+  "parque-san-diego": {
+    "gl": "Se só tes tempo para unha volta, fai primeiro o estanque e volve a Alberto García Ferreiro. Para seguir cara a Oza, garda a volta alta para o principio.",
+    "es": "Si solo tienes tiempo para una vuelta, haz primero el estanque y regresa a Alberto García Ferreiro. Para seguir hacia Oza, deja el recorrido alto para el principio.",
+    "en": "For a short loop, visit the pond first and return to Alberto García Ferreiro. If continuing to Oza, do the upper section at the start."
+  },
+  "parque-viono": {
+    "gl": "Entra desde Revolución Francesa e usa os camiños principais para escoller a zona de xogos ou céspede antes de seguir cara á Sagrada Familia.",
+    "es": "Entra desde Revolución Francesa y usa los caminos principales para elegir la zona de juegos o césped antes de seguir hacia la Sagrada Familia.",
+    "en": "Enter from Revolución Francesa and follow the main paths to choose between the playground and lawns before continuing towards Sagrada Familia."
+  },
+  "parque-europa": {
+    "gl": "Se tes entrada para o Fórum, localiza primeiro o edificio desde Río Monelos. Deixa a volta polo dragón para a espera ou a saída.",
+    "es": "Si tienes entrada para el Fórum, localiza primero el edificio desde Río Monelos. Deja el paseo hasta el dragón para la espera o la salida.",
+    "en": "With a Fórum ticket, locate the building from Río Monelos first. Save the walk to the dragon for while you wait or after the show."
+  },
+  "coliseum": {
+    "gl": "Antes de cruzar a explanada, identifica o sector e a porta da túa entrada. Planifica a volta desde o propio recinto para non depender dunha saída que queda no lado contrario.",
+    "es": "Antes de cruzar la explanada, identifica el sector y la puerta de tu entrada. Planifica la vuelta desde el recinto para evitar salir por el lado contrario.",
+    "en": "Before crossing the forecourt, identify your ticket’s section and gate. Plan the return from the venue so you can choose the right side to leave from."
+  },
+  "forum-metropolitano": {
+    "gl": "Se a actividade é nunha sala concreta, usa o nome da sala para orientarte no interior. O Parque Europa é unha boa espera antes da apertura de portas.",
+    "es": "Si la actividad tiene sala asignada, usa su nombre para orientarte dentro. El Parque Europa es un buen lugar para esperar antes de que abran las puertas.",
+    "en": "Use the room name on your booking to navigate inside. Parque Europa is a good place to wait before doors open."
+  },
+  "centro-agora": {
+    "gl": "En Gramela, busca a entrada principal e separa o horario da biblioteca do da actividade que vas ver. Deixa o paseo pola Agra do Orzán para a saída.",
+    "es": "En Gramela, busca la entrada principal y separa el horario de la biblioteca del de la actividad. Deja el paseo por Agra do Orzán para la salida.",
+    "en": "On Gramela, find the main entrance and distinguish library hours from your event time. Save the walk through Agra do Orzán for afterwards."
+  },
+  "praia-santa-cristina": {
+    "gl": "Se vas co tempo xusto, comeza polo paseo de Perillo e mira as dúas caras do areal antes de baixar. Volve ao punto de entrada para o regreso.",
+    "es": "Si vas con poco tiempo, empieza por el paseo de Perillo y mira los dos lados del arenal antes de bajar. Regresa por el punto de entrada.",
+    "en": "With limited time, start along the Perillo promenade and see both sides of the spit before going down. Return to your original access point."
+  },
+  "praia-bastiagueiro": {
+    "gl": "Desde a avenida, escolle un acceso sinalizado. Se a ondada condiciona o baño, mantén a parada no paseo e usa un lateral para ver toda a baía.",
+    "es": "Desde la avenida, elige un acceso señalizado. Si el oleaje condiciona el baño, haz la parada en el paseo y usa un lateral para ver toda la bahía.",
+    "en": "Choose a marked access from the avenue. If surf limits bathing, stay on the promenade and use one end for a view across the bay."
+  },
+  "praia-mera": {
+    "gl": "Vai primeiro ao paseo da enseada para situar a praia. Se queres engadir os faros, toma o paseo da praia como primeira parada e enlaza despois coa rúa dos Faros.",
+    "es": "Ve primero al paseo de la ensenada para situar la playa. Si quieres añadir los faros, haz del paseo la primera parada y enlaza después con la calle de los Faros.",
+    "en": "Start on the cove promenade to get your bearings. To add the lighthouses, make the promenade your first stop and continue to Rúa dos Faros."
+  },
+  "faros-mera": {
+    "gl": "Comeza na rúa dos Faros e conta a Aula do Mar como parada separada do paseo exterior. Coa aula pechada, aínda podes comparar as dúas torres desde o camiño.",
+    "es": "Empieza en la calle de los Faros y cuenta el Aula do Mar como parada separada del paseo exterior. Con el aula cerrada, aún puedes comparar las dos torres desde el camino.",
+    "en": "Begin on Rúa dos Faros and treat Aula do Mar as a separate stop. When it is closed, you can still compare the two towers from the path."
+  },
+  "seixo-branco": {
+    "gl": "Garda o acceso de Canide antes de comezar e volve polo mesmo sendeiro para a versión curta. Detente no camiño para mirar a veta de cuarzo.",
+    "es": "Guarda el acceso de Canide antes de empezar y vuelve por el mismo sendero para la versión corta. Detente en el camino para ver la veta de cuarzo.",
+    "en": "Save the Canide access before starting. For a shorter visit, retrace the same path and stop on the trail to see the quartz vein."
+  },
+  "praia-santa-cruz": {
+    "gl": "Fai primeiro a parada na praia e decide desde o paseo se cruzas á illa. A pasarela do castelo é unha extensión da visita polo bordo da enseada.",
+    "es": "Haz primero la parada en la playa y decide desde el paseo si cruzas a la isla. La pasarela del castillo amplía la visita por el borde de la ensenada.",
+    "en": "Stop at the beach first and decide from the promenade whether to cross to the island. The castle footbridge is a natural extension of the cove walk."
+  },
+  "praia-barranan": {
+    "gl": "Comeza no paseo litoral e usa os pasos habilitados sobre a duna. Para apreciar a vexetación, fai a primeira parada antes de baixar á area.",
+    "es": "Empieza en el paseo litoral y usa los pasos habilitados sobre la duna. Para apreciar la vegetación, haz la primera parada antes de bajar a la arena.",
+    "en": "Start on the coastal promenade and use the designated dune crossings. Stop before going down to the sand to see the vegetation."
+  },
+  "praia-sabon": {
+    "gl": "Busca Alba ou Sabón no mapa e identifica o acceso do paseo antes de baixar. Cunha visita curta, mira desde arriba a liña de marea e volve polo litoral.",
+    "es": "Busca Alba o Sabón en el mapa e identifica el acceso del paseo antes de bajar. En una visita corta, mira desde arriba la línea de marea y vuelve por el litoral.",
+    "en": "Look for Alba or Sabón on the map and find the promenade access before going down. For a short stop, see the tide line from above and return along the coast."
+  },
+  "praia-valcovo": {
+    "gl": "Pon Valcovo como acceso no mapa e detente arriba antes de baixar. Desde ese punto podes comparar os dous extremos da enseada.",
+    "es": "Marca Valcovo como acceso en el mapa y detente arriba antes de bajar. Desde ese punto puedes comparar los dos extremos de la ensenada.",
+    "en": "Set Valcovo as the access point on your map and stop at the top before going down. From there you can compare both ends of the cove."
+  },
+  "pazo-marinan": {
+    "gl": "Se vas aos xardíns, comeza polos parterres preto do pazo e segue cara á ría. Organiza a entrada ao interior como unha visita separada.",
+    "es": "Si vas a los jardines, empieza por los parterres cerca del pazo y sigue hacia la ría. Organiza la entrada al interior como una visita aparte.",
+    "en": "For the gardens, start with the beds near the manor and continue towards the estuary. Plan interior access as a separate visit."
+  },
+  "casa-cornide": {
+    "gl": "Desde a colexiata, afástate ata ter o adro e a esquina curva no campo de visión. Continúa cara a Azcárraga sen ocupar o paso da rúa Damas.",
+    "es": "Desde la colegiata, retrocede hasta ver el atrio y la esquina curva. Continúa hacia Azcárraga sin ocupar el paso de la calle Damas.",
+    "en": "From the collegiate church, step back until you can see both the forecourt and rounded corner. Continue to Azcárraga without blocking Rúa Damas."
+  },
+  "igrexa-san-nicolas": {
+    "gl": "Achega desde a rúa Real e usa a praza para observar a fachada enteira. Despois, continúa cara á praza de España se segues a pé.",
+    "es": "Acércate desde la calle Real y usa la plaza para observar la fachada completa. Después, continúa hacia la plaza de España si sigues a pie.",
+    "en": "Approach from Rúa Real and use the square to see the entire facade. Continue to Praza de España if you are staying on foot."
+  },
+  "igrexa-san-andres": {
+    "gl": "Desde Pontevedra, localiza o número 32 e mira a igrexa desde a outra beirarrúa. Para unha segunda parada exterior, continúa ao Obelisco dos Cantóns.",
+    "es": "Desde Pontevedra, localiza el número 32 y mira la iglesia desde la acera de enfrente. Para una segunda parada exterior, continúa al Obelisco de los Cantones.",
+    "en": "From Praza de Pontevedra, locate number 32 and view the church from the opposite pavement. For another outdoor stop, continue to the Cantons Obelisk."
+  }
+}
